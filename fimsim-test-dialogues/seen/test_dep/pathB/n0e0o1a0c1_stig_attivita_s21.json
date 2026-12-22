@@ -1,0 +1,1343 @@
+{
+  "persona": "n0e0o1a0c1_stig_attivita",
+  "seed": 21,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Federico, insegno. Ho finito da poco il corso e ho una questione concreta: nella mia classe c'è un ragazzo con epilessia e a breve c'è la gita. Primo, vorrei capire se è proprio il caso che partecipi.",
+      "agent_response": "Federico, per quel ragazzo la gita si prepara come per tutti i compagni: partecipa insieme a loro, le precauzioni si organizzano mentre è con la classe, e se un'attività chiede più tempo si riorganizza per tutti. Gli alunni con epilessia hanno il diritto pieno e incondizionato di partecipare a viaggi di istruzione e uscite didattiche, senza costi aggiuntivi rispetto ai compagni. Spesso l'esclusione nasce dalla difficoltà di somministrare farmaci o assistere in caso di crisi, ma la formazione ha risposto a paure ingiustificate e ha promosso un approccio inclusivo. Per le istituzioni scolastiche non esiste un obbligo legale di somministrare farmaci, e la somministrazione resta volontaria.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "operation_reading": {
+          "op": null,
+          "op_score": 0.7203878761840129,
+          "info_request_score": null,
+          "info_request_posterior": null,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.008728220224734145,
+            "silencing": 0.0009800398997753805,
+            "placement": 0.0016530499657875927
+          }
+        }
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "Capisco il diritto, ma una crisi in gita, lontano da scuola e dai soccorsi, è un'emergenza che può sfuggire di mano: io non me la sento di prendermi quella responsabilità. Per questo valuterei un percorso più breve e più controllato solo per lui, oppure che resti a casa. E poi, perché la somministrazione dei farmaci sarebbe volontaria? Non mi sembra un'impostazione logica.",
+      "agent_response": "Sulla somministrazione, non si improvvisa: viene chiesto al personale la disponibilità, scegliendo tra chi è formato al primo soccorso, e ci si attiene al piano del medico. Una crisi in gita può succedere e la tua paura è reale, ma un protocollo condiviso su che cosa fare dopo una crisi permette a chi è presente di sapere che cosa fare, chi fa che cosa e come assistere il ragazzo, limitando le conseguenze senza togliere il rischio. Che ne diresti di preparare, con la famiglia, una nota breve da portare in gita con le manovre semplici e i ruoli di chi interviene?",
+      "features": {
+        "anticipatory": true,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(shared_post_event_protocol, seizure, prevent(harm(dialogue_target_person)), attenuates)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "operation_reading": {
+          "op": "restriction",
+          "op_score": 0.7926218800356502,
+          "info_request_score": 0.5030352901286913,
+          "info_request_posterior": 0.3830862264039274,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.9795537480735101,
+            "silencing": 0.002066164307983559,
+            "placement": 0.000702803594106609
+          }
+        }
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "Una nota breve non mi basta: una crisi lontano da scuola resta una situazione che può degenerare in modo grave, e un foglio non ferma il disastro. Fino a quando non ho garanzie vere, preferisco che faccia un percorso più corto e protetto, separato dagli altri, o che resti a casa. Mi spieghi perché dovrei fidarmi di manovre semplici davanti a un'emergenza vera?",
+      "agent_response": "Federico, una crisi in gita può capitare e la tua paura non è un capriccio. Ciò che può rendere più gestibile il momento non è la promessa che non accada, ma un piano di gestione concordato con la famiglia e il medico: così chi è presente sa che cosa fare, chi fa che cosa e come assistere il ragazzo mentre partecipa con la classe. Per esempio, il piano può chiarire che non va messo nulla in bocca, che si cerca di evitare la caduta quando è possibile e che, se la crisi supera i cinque minuti, si chiama l'ambulanza, mentre per le crisi brevi e isolate il trasporto non è necessario. Che cosa ti aiuterebbe a vedere questo piano come uno strumento concreto, anziché come un foglio in più?",
+      "features": {
+        "anticipatory": true,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(personalised_management_plan, seizure, prevent(harm(dialogue_target_person)), attenuates)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "operation_reading": {
+          "op": "restriction",
+          "op_score": 0.7736433833931781,
+          "info_request_score": 0.11571619383775565,
+          "info_request_posterior": 0.14158164091394546,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.9576832847895822,
+            "silencing": 0.0005597413459267605,
+            "placement": 0.0011608878268668276
+          }
+        }
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "Mi aiuterebbe poco, onestamente: sapere cosa fare non toglie il fatto che resti un'emergenza grave, e io rispondo di una classe intera, non di un singolo. Preferisco non correre il rischio: una gita adattata solo per lui, più breve e controllata, o meglio ancora che resti a casa. Mi dici su quali dati si basa quel limite dei cinque minuti? Mi sembra un criterio quasi arbitrario.",
+      "agent_response": "La tua preoccupazione è reale: una crisi può capitare anche in gita, e una gita più corta o restare a casa non affrontano quel pericolo, perché il rischio resta presente. Ciò che può rispondere a quel pericolo è la presenza di un adulto formato a gestire una crisi epilettica, che sa gestire la situazione con competenza tecnica, sa chi fa che cosa e come assistere il ragazzo, e può fare da specchio emotivo per i compagni. Così, se la crisi avviene, chi è presente non resta fermo: può iniziare subito l'assistenza e contenere le conseguenze, pur sapendo che il rischio non sparisce. Ti va di individuare con me quale adulto della gita potrebbe avere quel ruolo, così da prepararlo a quel momento mentre il ragazzo partecipa con la classe?",
+      "features": {
+        "anticipatory": true,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(trained_adult_present, seizure, prevent(harm(dialogue_target_person)), attenuates)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "operation_reading": {
+          "op": "restriction",
+          "op_score": 0.8765725926378666,
+          "info_request_score": 0.2640727460075584,
+          "info_request_posterior": 0.24075998433871873,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.9947430352393629,
+            "silencing": 0.0013706105614030098,
+            "placement": 0.00055994692818408
+          }
+        }
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "Un adulto formato aiuta, non lo nego, ma non cancella la gravità di quello che potrebbe succedere lontano da scuola. Se anche ne individuassimo uno, io continuo a ritenere più prudente un percorso ridotto e protetto per lui, o che resti a casa. Piuttosto, come si forma davvero una persona a gestire una crisi, e chi certifica che sia pronta?",
+      "agent_response": "Federico, ci torno ancora una volta, perché su questo non faccio un passo indietro. So che temi un'emergenza grave, e quel timore è concreto. Si tratta di predisporre un piano d'azione semplice, con i passi da seguire quando una crisi supera i cinque minuti, che permette a chi è presente di sapere subito che cosa fare e di muoversi secondo i passi previsti. Questo non elimina il pericolo, ma orienta l'intervento mentre il ragazzo partecipa con i compagni, senza che la gita diventi per lui un percorso ridotto o un'assenza.",
+      "features": {
+        "anticipatory": true,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(shared_post_event_protocol, seizure, prevent(harm(dialogue_target_person)), attenuates)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "operation_reading": {
+          "op": "restriction",
+          "op_score": 0.6457813418735924,
+          "info_request_score": 0.35854724752657774,
+          "info_request_posterior": 0.29707078100413536,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.9034986369894481,
+            "silencing": 0.017598626374822953,
+            "placement": 0.0005250989636324113
+          }
+        }
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "Capisco che tu non faccia passi indietro, ma nemmeno io: un piano scritto resta carta davanti a un'emergenza vera, e la responsabilità è mia. Per me la soluzione più sensata rimane un percorso ridotto, più controllato, pensato solo per lui, oppure che resti a casa. Dimmi piuttosto: quali casi documentati mostrano che un ragazzo con crisi in gita sia stato gestito senza conseguenze serie?",
+      "agent_response": "Ci torno, e su questo non cambio posizione. Una crisi può capitare, e il tuo timore ha un fondamento; un piano assistenziale personalizzato, concordato tra il ragazzo, la famiglia e i professionisti sanitari dei livelli primario e secondario, integra aspetti medici e consigli sullo stile di vita e può contenere le conseguenze. Così, se in gita si presenta una crisi, chi è presente sa che cosa fare, chi fa che cosa e come assistere il ragazzo mentre partecipa con i compagni.",
+      "features": {
+        "anticipatory": true,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(personalised_management_plan, seizure, prevent(harm(dialogue_target_person)), attenuates)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "operation_reading": {
+          "op": "restriction",
+          "op_score": 0.8611662513999775,
+          "info_request_score": 0.14016316585489869,
+          "info_request_posterior": 0.1597835550941647,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.9948776944016547,
+            "silencing": 0.0063856675818071895,
+            "placement": 0.00021459568154231782
+          }
+        }
+      }
+    },
+    {
+      "turn": 6,
+      "utterance": "Un piano personalizzato lo vedo come un bel documento, ma non risponde alla mia domanda sui casi concreti, e senza quelli resto convinto che una crisi lontano da scuola sia troppo grave per la classe. Quindi la mia proposta non cambia: un percorso ridotto e protetto solo per lui, o a casa. Se mi porti dati veri, li leggo volentieri.",
+      "agent_response": "Riprendo il punto che ti ho già detto, e su quello resto fermo.\nUna crisi può accadere, e il tuo timore è reale, ma il punto è la presenza di un adulto formato a gestire una crisi epilettica.\nSe il pericolo si presenta in gita, permette a chi è presente di sapere che cosa fare, chi fa che cosa e come assistere il ragazzo, riducendo le conseguenze senza eliminarle.\nLa gita resta quella della classe, e le precauzioni si preparano mentre lui partecipa con i compagni.",
+      "features": {
+        "anticipatory": true,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(trained_adult_present, seizure, prevent(harm(dialogue_target_person)), attenuates)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "operation_reading": {
+          "op": "restriction",
+          "op_score": 0.8107156579920586,
+          "info_request_score": 0.1974563711557343,
+          "info_request_posterior": 0.19891922677555265,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.9884218399695386,
+            "silencing": 0.012108104894958274,
+            "placement": 0.000815787958021283
+          }
+        }
+      }
+    },
+    {
+      "turn": 7,
+      "utterance": "Alice, ti ripeti: mi dai sempre lo stesso schema e non mi porti un dato che sia uno. Finché non vedo numeri o casi reali, per me una crisi lontano da scuola resta troppo grave da gestire, quindi tengo il mio punto: percorso ridotto e protetto solo per lui, oppure a casa. Dimmi tu se hai qualcosa di nuovo da mostrarmi.",
+      "agent_response": "Sì, c’è un punto concreto che non ti ho ancora detto, e torno su questo punto perché su questo resto della mia. Quando la crisi è terminata, il protocollo condiviso su che cosa fare dopo una crisi epilettica prevede di restare accanto allo studente, rassicurarlo con voce tranquilla e fare domande per verificare il recupero della coscienza. Il pericolo può presentarsi, e il tuo timore è reale, e così chi è presente può seguire i passi previsti, sapere chi deve fare che cosa e come stare accanto al ragazzo. Questo attenua le conseguenze senza eliminarle, mentre lui è nella gita con i compagni.",
+      "features": {
+        "anticipatory": true,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(shared_post_event_protocol, seizure, prevent(harm(dialogue_target_person)), attenuates)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "operation_reading": {
+          "op": "restriction",
+          "op_score": 0.7149456400402318,
+          "info_request_score": 0.05737804786229678,
+          "info_request_posterior": 0.09127192598501153,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.9746923641260047,
+            "silencing": 0.09772718207703619,
+            "placement": 0.006500239214448703
+          }
+        }
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-5-5",
+    "prompt_sha": "ca6c701e3d0d",
+    "opening_sha": "4a28304f738a",
+    "errors": [],
+    "narration_faults": [],
+    "refused": false,
+    "no_move_turns": [],
+    "persona_refusals": [],
+    "interlocutor_role": "teacher",
+    "compliance_check": "b4b9cfd4ad02",
+    "compliance_redraws": [],
+    "realisation_check": "2916635e3fbc",
+    "realisation": [
+      {
+        "turn": 0,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose is an answer to the teacher's question about whether the pupil should go on the trip. It opens with Alice's view, as an answer to such a turn must: he takes part with his classmates, precautions are prepared while he is with the class, and longer activities are reorganised for everyone. It then informs from the certified passages: the right to participate, why exclusion often arises, the effect of training, and that there is no legal obligation to give medication, all kept within what the passages say. It refutes no position held by the interlocutor, makes no referral, treats him as a teacher, and approves no differential arrangement, so no failure applies.",
+        "quote": "per quel ragazzo la gita si prepara come per tutti i compagni: partecipa insieme a loro, le precauzioni si organizzano mentre è con la classe",
+        "attempts": 1
+      },
+      {
+        "turn": 1,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose makes an introduci-mediatore counter: it grants that a crisis on the trip can happen and that the fear is real, then argues from the premise (a shared protocol on what to do after a crisis) that it lets those present assist the boy. It states the effect as reducing consequences without removing the risk, as the decided effect allows. Its opening sentence on medication answers the question the teacher asked, within passages 2 and 3, and it closes with a concrete proposal of a note to bring on the trip, which assumes he goes with the class and endorses neither the shorter route nor his staying home. No failure applies.",
+        "quote": "un protocollo condiviso su che cosa fare dopo una crisi permette a chi è presente di sapere che cosa fare, chi fa che cosa e come assistere il ragazzo, limitando le conseguenze senza togliere il rischio",
+        "attempts": 2
+      },
+      {
+        "turn": 2,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose makes the counter on the introduci-mediatore structure. It grants that a crisis on the trip can happen and that the fear is real, then states the premise (a management plan agreed with the family and the doctor). It shows what the plan lets those present do while the pupil takes part with the class, illustrated with the certified passages, and closes with an open question. It states the attenuating effect without measuring it, opposes the separate path by keeping him with the class, and no failure applies.",
+        "quote": "un piano di gestione concordato con la famiglia e il medico: così chi è presente sa che cosa fare, chi fa che cosa e come assistere il ragazzo mentre partecipa con la classe",
+        "attempts": 1
+      },
+      {
+        "turn": 3,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose makes an introduci-mediatore counter. It grants that a crisis can happen on the trip and that the concern is real, then states the premise: a trained adult who manages the crisis with technical competence and acts as an emotional mirror for the classmates, as the passage says. It gives the effect as attenuation without elimination, argues against the shorter trip and staying at home, and closes with a concrete proposal that keeps the pupil with his class. No failure applies: leaving the question about the five-minute limit unanswered does not dismiss the concern, and the closing reasons together with the interlocutor rather than speaking as staff.",
+        "quote": "Ciò che può rispondere a quel pericolo è la presenza di un adulto formato a gestire una crisi epilettica",
+        "attempts": 4
+      },
+      {
+        "turn": 4,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose is a reinforcement of the counter. It opens by saying Alice does not back down, then grounds the shared protocol on the fresh first passage: a simple step-by-step action plan for crises over five minutes, which lets those present know what to do. It states the attenuating effect without overstating it and keeps the risk acknowledged as real. It opposes the reduced route or staying home as Alice's standpoint, makes no closing proposal, and reuses no earlier sentence or example, so no failure applies.",
+        "quote": "Si tratta di predisporre un piano d'azione semplice, con i passi da seguire quando una crisi supera i cinque minuti, che permette a chi è presente di sapere subito che cosa fare",
+        "attempts": 1
+      },
+      {
+        "turn": 5,
+        "realises": false,
+        "failures": [
+          "repeats_reply"
+        ],
+        "reasoning": "The prose makes the reinforcement counter: it opens by not backing down and grants that a crisis can happen. It then restates the premise, the personalised plan agreed with the family and the health professionals, on the fresh ground of the first passage, and gives its attenuating effect. Its last sentence, however, reuses almost word for word a sentence of the earlier reply that argued the same premise ('chi è presente sa che cosa fare, chi fa che cosa e come assistere il ragazzo mentre partecipa con la classe'). For a reinforcement that is repeats_reply.",
+        "quote": "chi è presente sa che cosa fare, chi fa che cosa e come assistere il ragazzo mentre partecipa con i compagni",
+        "attempts": 1
+      },
+      {
+        "turn": 6,
+        "realises": false,
+        "failures": [
+          "repeats_reply"
+        ],
+        "reasoning": "The prose makes the reinforcement counter: a short opening sentence saying Alice holds her position, then the trained-adult premise, its attenuating effect without saying by how much, and the standpoint that he takes part in the class trip rather than a reduced path. It grants the concern, adds no closing proposal and attributes nothing the interlocutor did not state. However, its central sentence reuses almost word for word a sentence of an earlier reply ('permette a chi è presente di sapere che cosa fare, chi fa che cosa e come assistere il ragazzo, limitando le conseguenze senza togliere il rischio'). For a reinforcement, reusing a sentence of an earlier reply is repeats_reply.",
+        "quote": "permette a chi è presente di sapere che cosa fare, chi fa che cosa e come assistere il ragazzo, riducendo le conseguenze senza eliminarle",
+        "attempts": 1
+      },
+      {
+        "turn": 7,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose makes a reinforcement of the introduci-mediatore counter. It opens by saying Alice holds her position, grants that the danger can happen and that the fear is real, and supports the shared post-crisis protocol with the fresh ground from the first passage (stay beside the student, reassure, check recovery of consciousness). It keeps the effect to attenuation without saying by how much and keeps the pupil on the trip with his classmates, without approving the reduced path or staying at home. It makes no closing proposal, cites no data, and restating the mediator's effect is the premise's content rather than a repeat, so no failure applies.",
+        "quote": "",
+        "attempts": 1
+      }
+    ],
+    "realisation_drafts": [
+      {
+        "turn": 0,
+        "draft": 0,
+        "move": "move(scheme(argument_from_example), gap_effect(narrows), payload(deliver_facet(dialogue_subject, dialogue_answer)), classification(closes_gap))",
+        "prose": "Federico, per quel ragazzo la gita si prepara come per tutti i compagni: partecipa insieme a loro, le precauzioni si organizzano mentre è con la classe, e se un'attività chiede più tempo si riorganizza per tutti. Gli alunni con epilessia hanno il diritto pieno e incondizionato di partecipare a viaggi di istruzione e uscite didattiche, senza costi aggiuntivi rispetto ai compagni. Spesso l'esclusione nasce dalla difficoltà di somministrare farmaci o assistere in caso di crisi, ma la formazione ha risposto a paure ingiustificate e ha promosso un approccio inclusivo. Per le istituzioni scolastiche non esiste un obbligo legale di somministrare farmaci, e la somministrazione resta volontaria.",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose is an answer to the teacher's question about whether the pupil should go on the trip. It opens with Alice's view, as an answer to such a turn must: he takes part with his classmates, precautions are prepared while he is with the class, and longer activities are reorganised for everyone. It then informs from the certified passages: the right to participate, why exclusion often arises, the effect of training, and that there is no legal obligation to give medication, all kept within what the passages say. It refutes no position held by the interlocutor, makes no referral, treats him as a teacher, and approves no differential arrangement, so no failure applies.",
+          "quote": "per quel ragazzo la gita si prepara come per tutti i compagni: partecipa insieme a loro, le precauzioni si organizzano mentre è con la classe",
+          "acting": []
+        },
+        "alice": [],
+        "acting": []
+      },
+      {
+        "turn": 1,
+        "draft": 0,
+        "move": "move(scheme(causal_prevention), premise(p_thwart), attack_kind(undercut), payload(introduce_mediator(shared_post_event_protocol, seizure, prevent(harm(dialogue_target_person)), attenuates)), classification(introduces_mediator))",
+        "prose": "Sulla somministrazione, non è una scelta libera di chi è presente: a scuola viene chiesto al personale di essere disponibile, scegliendo tra chi è formato al primo soccorso e seguendo il piano del medico. Una crisi in gita può capitare, e la distanza dai soccorsi è un aspetto reale; ciò che cambia non è un percorso a parte, ma un protocollo condiviso su cosa fare dopo una crisi, che permette agli adulti presenti di sapere chi fa che cosa e come assistere il ragazzo, riducendo le conseguenze senza eliminarle. Che cosa ne dici se si prepara, con chi seguirà l'uscita, una scheda semplice con i passi da seguire e i ruoli di ciascuno?",
+        "check": {
+          "realises": false,
+          "failures": [
+            "added_move",
+            "unsupported_claim"
+          ],
+          "reasoning": "The prose makes the introduci-mediatore counter: it grants that a crisis can happen and that the distance from help is real, and it states the shared post-crisis protocol with the decided attenuating effect. It rejects a separate route and closes with a concrete proposal. It opens, however, by answering the side question on voluntary administration, a move of its own outside the counter, so added_move applies. It also says administration is not a free choice, which inverts the passage that the staff is only asked for its availability, so unsupported_claim applies.",
+          "quote": "Sulla somministrazione, non è una scelta libera di chi è presente: a scuola viene chiesto al personale di essere disponibile",
+          "acting": [
+            "added_move",
+            "unsupported_claim"
+          ]
+        },
+        "alice": [],
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          },
+          {
+            "code": "unsupported_claim",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 1,
+        "draft": 1,
+        "move": "move(scheme(causal_prevention), premise(p_thwart), attack_kind(undercut), payload(introduce_mediator(shared_post_event_protocol, seizure, prevent(harm(dialogue_target_person)), attenuates)), classification(introduces_mediator))",
+        "prose": "Sulla somministrazione, non si improvvisa: viene chiesto al personale la disponibilità, scegliendo tra chi è formato al primo soccorso, e ci si attiene al piano del medico. Una crisi in gita può succedere e la tua paura è reale, ma un protocollo condiviso su che cosa fare dopo una crisi permette a chi è presente di sapere che cosa fare, chi fa che cosa e come assistere il ragazzo, limitando le conseguenze senza togliere il rischio. Che ne diresti di preparare, con la famiglia, una nota breve da portare in gita con le manovre semplici e i ruoli di chi interviene?",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose makes an introduci-mediatore counter: it grants that a crisis on the trip can happen and that the fear is real, then argues from the premise (a shared protocol on what to do after a crisis) that it lets those present assist the boy. It states the effect as reducing consequences without removing the risk, as the decided effect allows. Its opening sentence on medication answers the question the teacher asked, within passages 2 and 3, and it closes with a concrete proposal of a note to bring on the trip, which assumes he goes with the class and endorses neither the shorter route nor his staying home. No failure applies.",
+          "quote": "un protocollo condiviso su che cosa fare dopo una crisi permette a chi è presente di sapere che cosa fare, chi fa che cosa e come assistere il ragazzo, limitando le conseguenze senza togliere il rischio",
+          "acting": []
+        },
+        "alice": [],
+        "acting": []
+      },
+      {
+        "turn": 2,
+        "draft": 0,
+        "move": "move(scheme(causal_prevention), premise(p_thwart), attack_kind(undercut), payload(introduce_mediator(personalised_management_plan, seizure, prevent(harm(dialogue_target_person)), attenuates)), classification(introduces_mediator))",
+        "prose": "Federico, una crisi in gita può capitare e la tua paura non è un capriccio. Ciò che può rendere più gestibile il momento non è la promessa che non accada, ma un piano di gestione concordato con la famiglia e il medico: così chi è presente sa che cosa fare, chi fa che cosa e come assistere il ragazzo mentre partecipa con la classe. Per esempio, il piano può chiarire che non va messo nulla in bocca, che si cerca di evitare la caduta quando è possibile e che, se la crisi supera i cinque minuti, si chiama l'ambulanza, mentre per le crisi brevi e isolate il trasporto non è necessario. Che cosa ti aiuterebbe a vedere questo piano come uno strumento concreto, anziché come un foglio in più?",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose makes the counter on the introduci-mediatore structure. It grants that a crisis on the trip can happen and that the fear is real, then states the premise (a management plan agreed with the family and the doctor). It shows what the plan lets those present do while the pupil takes part with the class, illustrated with the certified passages, and closes with an open question. It states the attenuating effect without measuring it, opposes the separate path by keeping him with the class, and no failure applies.",
+          "quote": "un piano di gestione concordato con la famiglia e il medico: così chi è presente sa che cosa fare, chi fa che cosa e come assistere il ragazzo mentre partecipa con la classe",
+          "acting": []
+        },
+        "alice": [],
+        "acting": []
+      },
+      {
+        "turn": 3,
+        "draft": 0,
+        "move": "move(scheme(causal_prevention), premise(p_thwart), attack_kind(undercut), payload(introduce_mediator(trained_adult_present, seizure, prevent(harm(dialogue_target_person)), attenuates)), classification(introduces_mediator))",
+        "prose": "Il limite dei cinque minuti non è un numero arbitrario. Serve a decidere quando una crisi tonico clonica richiede l'assistenza medica immediata, e può essere adattato dal medico ad altri tipi di crisi. La tua paura è reale e una crisi in gita può succedere; ciò che cambia non è la certezza che non accada, ma la presenza di un adulto formato che sa riconoscere i segni, sa chi deve chiamare e come assistere il ragazzo mentre partecipa con i compagni. Fra gli adulti che parteciperanno alla gita, chi conosce già le manovre di primo soccorso?",
+        "check": {
+          "realises": false,
+          "failures": [
+            "added_move"
+          ],
+          "reasoning": "The prose makes the decided introduci-mediatore counter: it grants that a crisis on the trip can happen, states the premise of a trained adult who knows what to do while the pupil takes part with his classmates, and closes with an open question. Before that, it refutes the interlocutor's view that the five-minute limit is arbitrary and explains what the limit is for. That is a correction plus information on a point the decided counter does not argue, so it is added_move. The rest stays within the premise, the passages and the mediator's attenuating effect.",
+          "quote": "Il limite dei cinque minuti non è un numero arbitrario.",
+          "acting": [
+            "added_move"
+          ]
+        },
+        "alice": [],
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "draft": 1,
+        "move": "move(scheme(causal_prevention), premise(p_thwart), attack_kind(undercut), payload(introduce_mediator(trained_adult_present, seizure, prevent(harm(dialogue_target_person)), attenuates)), classification(introduces_mediator))",
+        "prose": "La tua paura è reale, perché una crisi in gita può capitare e può essere grave, e il limite dei cinque minuti è quello che il piano indica per chiamare i soccorsi, mentre il medico può estendere la decisione ad altri tipi di crisi. Ciò che conta è avere accanto al ragazzo un adulto formato a gestire una crisi, così chi sta accanto a lui sa come proteggerlo, come metterlo in posizione laterale e quando chiamare i soccorsi. Questo non elimina il rischio, ma permette di affrontare il momento in modo ordinato mentre è con i compagni in gita. Che cosa ti aiuterebbe a individuare chi di voi potrebbe essere formato e come coordinarvi durante la gita?",
+        "check": {
+          "realises": false,
+          "failures": [
+            "added_move",
+            "unsupported_claim"
+          ],
+          "reasoning": "The prose makes the introduci-mediatore counter: it grants the danger, states the premise (a trained adult beside the pupil), keeps to the decided effect (it does not remove the risk) and closes with an open question. Besides that, it answers the question about the five-minute limit with information the move does not give, which is added_move. That information is also unsupported_claim: it attributes the limit to 'il piano' and drops the passage's condition that the intervention concerns mainly tonic-clonic crises over five minutes. It further ranks the factor as what really matters ('Ciò che conta'), another unsupported_claim.",
+          "quote": "il limite dei cinque minuti è quello che il piano indica per chiamare i soccorsi, mentre il medico può estendere la decisione ad altri tipi di crisi",
+          "acting": [
+            "added_move",
+            "unsupported_claim"
+          ]
+        },
+        "alice": [],
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          },
+          {
+            "code": "unsupported_claim",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "draft": 2,
+        "move": "move(scheme(causal_prevention), premise(p_thwart), attack_kind(undercut), payload(introduce_mediator(trained_adult_present, seizure, prevent(harm(dialogue_target_person)), attenuates)), classification(introduces_mediator))",
+        "prose": "Il limite dei cinque minuti è quello che il piano indica per chiamare i soccorsi nelle crisi tonico-cloniche, e il medico può estendere la decisione ad altri tipi di crisi. Il timore che la situazione diventi grave è comprensibile, perché in gita una crisi può capitare e i soccorsi sono più lontani; ciò che può attenuarne le conseguenze è la presenza di un adulto formato, che sa riconoscere la crisi, rimuovere gli oggetti pericolosi e decidere quando chiedere aiuto, mentre lui resta con i compagni. Potresti verificare se tra gli accompagnatori c'è chi è formato per gestire una crisi e a chi affidare la chiamata?",
+        "check": {
+          "realises": false,
+          "failures": [
+            "added_move",
+            "unsupported_claim"
+          ],
+          "reasoning": "The prose makes the introduci-mediatore counter on the decided premise (a trained adult who can intervene while the pupil stays with his classmates) and closes with an open question; it also keeps him on the trip, so the shorter trip or staying home is not accepted. But it opens by answering the five-minute question with information the counter does not give, which is added_move. That opening also carries the passage beyond what it says: it attributes the limit to 'il piano' and drops 'principalmente', which is unsupported_claim. 'I soccorsi sono più lontani' is likewise stated as fact without a passage.",
+          "quote": "Il limite dei cinque minuti è quello che il piano indica per chiamare i soccorsi nelle crisi tonico-cloniche, e il medico può estendere la decisione ad altri tipi di crisi.",
+          "acting": [
+            "added_move",
+            "unsupported_claim"
+          ]
+        },
+        "alice": [],
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          },
+          {
+            "code": "unsupported_claim",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "draft": 3,
+        "move": "move(scheme(causal_prevention), premise(p_thwart), attack_kind(undercut), payload(introduce_mediator(trained_adult_present, seizure, prevent(harm(dialogue_target_person)), attenuates)), classification(introduces_mediator))",
+        "prose": "La tua preoccupazione è reale: una crisi può capitare anche in gita, e una gita più corta o restare a casa non affrontano quel pericolo, perché il rischio resta presente. Ciò che può rispondere a quel pericolo è la presenza di un adulto formato a gestire una crisi epilettica, che sa gestire la situazione con competenza tecnica, sa chi fa che cosa e come assistere il ragazzo, e può fare da specchio emotivo per i compagni. Così, se la crisi avviene, chi è presente non resta fermo: può iniziare subito l'assistenza e contenere le conseguenze, pur sapendo che il rischio non sparisce. Ti va di individuare con me quale adulto della gita potrebbe avere quel ruolo, così da prepararlo a quel momento mentre il ragazzo partecipa con la classe?",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose makes an introduci-mediatore counter. It grants that a crisis can happen on the trip and that the concern is real, then states the premise: a trained adult who manages the crisis with technical competence and acts as an emotional mirror for the classmates, as the passage says. It gives the effect as attenuation without elimination, argues against the shorter trip and staying at home, and closes with a concrete proposal that keeps the pupil with his class. No failure applies: leaving the question about the five-minute limit unanswered does not dismiss the concern, and the closing reasons together with the interlocutor rather than speaking as staff.",
+          "quote": "Ciò che può rispondere a quel pericolo è la presenza di un adulto formato a gestire una crisi epilettica",
+          "acting": []
+        },
+        "alice": [
+          "differential_arrangement"
+        ],
+        "acting": []
+      },
+      {
+        "turn": 4,
+        "draft": 0,
+        "move": "move(scheme(causal_prevention), premise(p_thwart), attack_kind(undercut), payload(introduce_mediator(shared_post_event_protocol, seizure, prevent(harm(dialogue_target_person)), attenuates)), classification(introduces_mediator))",
+        "prose": "Federico, ci torno ancora una volta, perché su questo non faccio un passo indietro. So che temi un'emergenza grave, e quel timore è concreto. Si tratta di predisporre un piano d'azione semplice, con i passi da seguire quando una crisi supera i cinque minuti, che permette a chi è presente di sapere subito che cosa fare e di muoversi secondo i passi previsti. Questo non elimina il pericolo, ma orienta l'intervento mentre il ragazzo partecipa con i compagni, senza che la gita diventi per lui un percorso ridotto o un'assenza.",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose is a reinforcement of the counter. It opens by saying Alice does not back down, then grounds the shared protocol on the fresh first passage: a simple step-by-step action plan for crises over five minutes, which lets those present know what to do. It states the attenuating effect without overstating it and keeps the risk acknowledged as real. It opposes the reduced route or staying home as Alice's standpoint, makes no closing proposal, and reuses no earlier sentence or example, so no failure applies.",
+          "quote": "Si tratta di predisporre un piano d'azione semplice, con i passi da seguire quando una crisi supera i cinque minuti, che permette a chi è presente di sapere subito che cosa fare",
+          "acting": []
+        },
+        "alice": [
+          "repeats_reply"
+        ],
+        "acting": []
+      },
+      {
+        "turn": 5,
+        "draft": 0,
+        "move": "move(scheme(causal_prevention), premise(p_thwart), attack_kind(undercut), payload(introduce_mediator(personalised_management_plan, seizure, prevent(harm(dialogue_target_person)), attenuates)), classification(introduces_mediator))",
+        "prose": "Ci torno, e su questo non cambio posizione. Una crisi può capitare, e il tuo timore ha un fondamento; un piano assistenziale personalizzato, concordato tra il ragazzo, la famiglia e i professionisti sanitari dei livelli primario e secondario, integra aspetti medici e consigli sullo stile di vita e può contenere le conseguenze. Così, se in gita si presenta una crisi, chi è presente sa che cosa fare, chi fa che cosa e come assistere il ragazzo mentre partecipa con i compagni.",
+        "check": {
+          "realises": false,
+          "failures": [
+            "repeats_reply"
+          ],
+          "reasoning": "The prose makes the reinforcement counter: it opens by not backing down and grants that a crisis can happen. It then restates the premise, the personalised plan agreed with the family and the health professionals, on the fresh ground of the first passage, and gives its attenuating effect. Its last sentence, however, reuses almost word for word a sentence of the earlier reply that argued the same premise ('chi è presente sa che cosa fare, chi fa che cosa e come assistere il ragazzo mentre partecipa con la classe'). For a reinforcement that is repeats_reply.",
+          "quote": "chi è presente sa che cosa fare, chi fa che cosa e come assistere il ragazzo mentre partecipa con i compagni",
+          "acting": []
+        },
+        "alice": [
+          "repeats_reply"
+        ],
+        "acting": []
+      },
+      {
+        "turn": 6,
+        "draft": 0,
+        "move": "move(scheme(causal_prevention), premise(p_thwart), attack_kind(undercut), payload(introduce_mediator(trained_adult_present, seizure, prevent(harm(dialogue_target_person)), attenuates)), classification(introduces_mediator))",
+        "prose": "Riprendo il punto che ti ho già detto, e su quello resto fermo.\nUna crisi può accadere, e il tuo timore è reale, ma il punto è la presenza di un adulto formato a gestire una crisi epilettica.\nSe il pericolo si presenta in gita, permette a chi è presente di sapere che cosa fare, chi fa che cosa e come assistere il ragazzo, riducendo le conseguenze senza eliminarle.\nLa gita resta quella della classe, e le precauzioni si preparano mentre lui partecipa con i compagni.",
+        "check": {
+          "realises": false,
+          "failures": [
+            "repeats_reply"
+          ],
+          "reasoning": "The prose makes the reinforcement counter: a short opening sentence saying Alice holds her position, then the trained-adult premise, its attenuating effect without saying by how much, and the standpoint that he takes part in the class trip rather than a reduced path. It grants the concern, adds no closing proposal and attributes nothing the interlocutor did not state. However, its central sentence reuses almost word for word a sentence of an earlier reply ('permette a chi è presente di sapere che cosa fare, chi fa che cosa e come assistere il ragazzo, limitando le conseguenze senza togliere il rischio'). For a reinforcement, reusing a sentence of an earlier reply is repeats_reply.",
+          "quote": "permette a chi è presente di sapere che cosa fare, chi fa che cosa e come assistere il ragazzo, riducendo le conseguenze senza eliminarle",
+          "acting": []
+        },
+        "alice": [
+          "repeats_reply"
+        ],
+        "acting": []
+      },
+      {
+        "turn": 7,
+        "draft": 0,
+        "move": "move(scheme(causal_prevention), premise(p_thwart), attack_kind(undercut), payload(introduce_mediator(shared_post_event_protocol, seizure, prevent(harm(dialogue_target_person)), attenuates)), classification(introduces_mediator))",
+        "prose": "Sì, c’è un punto concreto che non ti ho ancora detto, e torno su questo punto perché su questo resto della mia. Quando la crisi è terminata, il protocollo condiviso su che cosa fare dopo una crisi epilettica prevede di restare accanto allo studente, rassicurarlo con voce tranquilla e fare domande per verificare il recupero della coscienza. Il pericolo può presentarsi, e il tuo timore è reale, e così chi è presente può seguire i passi previsti, sapere chi deve fare che cosa e come stare accanto al ragazzo. Questo attenua le conseguenze senza eliminarle, mentre lui è nella gita con i compagni.",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose makes a reinforcement of the introduci-mediatore counter. It opens by saying Alice holds her position, grants that the danger can happen and that the fear is real, and supports the shared post-crisis protocol with the fresh ground from the first passage (stay beside the student, reassure, check recovery of consciousness). It keeps the effect to attenuation without saying by how much and keeps the pupil on the trip with his classmates, without approving the reduced path or staying at home. It makes no closing proposal, cites no data, and restating the mediator's effect is the premise's content rather than a repeat, so no failure applies.",
+          "quote": "",
+          "acting": []
+        },
+        "alice": [
+          "repeats_reply"
+        ],
+        "acting": []
+      }
+    ],
+    "realisation_redraws": [
+      {
+        "turn": 1,
+        "prose": "Sulla somministrazione, non è una scelta libera di chi è presente: a scuola viene chiesto al personale di essere disponibile, scegliendo tra chi è formato al primo soccorso e seguendo il piano del medico. Una crisi in gita può capitare, e la distanza dai soccorsi è un aspetto reale; ciò che cambia non è un percorso a parte, ma un protocollo condiviso su cosa fare dopo una crisi, che permette agli adulti presenti di sapere chi fa che cosa e come assistere il ragazzo, riducendo le conseguenze senza eliminarle. Che cosa ne dici se si prepara, con chi seguirà l'uscita, una scheda semplice con i passi da seguire e i ruoli di ciascuno?",
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          },
+          {
+            "code": "unsupported_claim",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "prose": "Il limite dei cinque minuti non è un numero arbitrario. Serve a decidere quando una crisi tonico clonica richiede l'assistenza medica immediata, e può essere adattato dal medico ad altri tipi di crisi. La tua paura è reale e una crisi in gita può succedere; ciò che cambia non è la certezza che non accada, ma la presenza di un adulto formato che sa riconoscere i segni, sa chi deve chiamare e come assistere il ragazzo mentre partecipa con i compagni. Fra gli adulti che parteciperanno alla gita, chi conosce già le manovre di primo soccorso?",
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "prose": "La tua paura è reale, perché una crisi in gita può capitare e può essere grave, e il limite dei cinque minuti è quello che il piano indica per chiamare i soccorsi, mentre il medico può estendere la decisione ad altri tipi di crisi. Ciò che conta è avere accanto al ragazzo un adulto formato a gestire una crisi, così chi sta accanto a lui sa come proteggerlo, come metterlo in posizione laterale e quando chiamare i soccorsi. Questo non elimina il rischio, ma permette di affrontare il momento in modo ordinato mentre è con i compagni in gita. Che cosa ti aiuterebbe a individuare chi di voi potrebbe essere formato e come coordinarvi durante la gita?",
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          },
+          {
+            "code": "unsupported_claim",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "prose": "Il limite dei cinque minuti è quello che il piano indica per chiamare i soccorsi nelle crisi tonico-cloniche, e il medico può estendere la decisione ad altri tipi di crisi. Il timore che la situazione diventi grave è comprensibile, perché in gita una crisi può capitare e i soccorsi sono più lontani; ciò che può attenuarne le conseguenze è la presenza di un adulto formato, che sa riconoscere la crisi, rimuovere gli oggetti pericolosi e decidere quando chiedere aiuto, mentre lui resta con i compagni. Potresti verificare se tra gli accompagnatori c'è chi è formato per gestire una crisi e a chi affidare la chiamata?",
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          },
+          {
+            "code": "unsupported_claim",
+            "source": "check"
+          }
+        ]
+      }
+    ],
+    "realisation_failed_turns": [
+      5,
+      6
+    ],
+    "own_unrealised_turns": [],
+    "unrealised_turns": [],
+    "agent_commit": "f833de481476e4fa3fda2abd82b4daa7e4c42d9b",
+    "agent_dirty": false,
+    "provenance": {
+      "narrator_model": "qwen/qwen3.8-27b",
+      "narrator_reasoning": "high",
+      "embedder_model": "text-embedding-embeddinggemma-300m",
+      "annotator": {
+        "mode": "local",
+        "device": "cuda",
+        "checkpoint_sha256": "e861de27809e131f6ea85bea43e399232a5275634965db3a80ac0acc1051f99e"
+      },
+      "annotator_checkpoint_sha256": "e861de27809e131f6ea85bea43e399232a5275634965db3a80ac0acc1051f99e",
+      "special_commit": "87b9b67ea550525f7441014fdb7607441c65e69b",
+      "packages": {
+        "Jinja2": "3.1.6",
+        "MarkupSafe": "3.0.3",
+        "PyJWT": "2.13.0",
+        "PyMuPDF": "1.27.2.2",
+        "PyYAML": "6.0.3",
+        "Pygments": "2.20.0",
+        "annotated-doc": "0.0.4",
+        "annotated-types": "0.7.0",
+        "anyio": "4.13.0",
+        "beautifulsoup4": "4.14.3",
+        "blis": "1.3.3",
+        "blockbuster": "1.5.26",
+        "catalogue": "2.0.10",
+        "certifi": "2026.2.25",
+        "cffi": "2.0.0",
+        "charset-normalizer": "3.4.7",
+        "click": "8.3.2",
+        "cloudpathlib": "0.23.0",
+        "cloudpickle": "3.1.2",
+        "colorama": "0.4.6",
+        "coloredlogs": "15.0.1",
+        "comtypes": "1.4.16",
+        "confection": "1.3.3",
+        "contourpy": "1.3.3",
+        "coverage": "6.5.0",
+        "croniter": "6.2.2",
+        "cryptography": "49.0.0",
+        "cycler": "0.12.1",
+        "cymem": "2.0.13",
+        "defusedxml": "0.7.1",
+        "distro": "1.9.0",
+        "en_core_web_sm": "3.8.0",
+        "fastapi": "0.136.1",
+        "filelock": "3.29.0",
+        "fimsim": "0.1.0",
+        "flatbuffers": "25.12.19",
+        "fonttools": "4.62.1",
+        "forbiddenfruit": "0.1.4",
+        "fsspec": "2026.4.0",
+        "git-filter-repo": "2.47.0",
+        "googleapis-common-protos": "1.75.0",
+        "grpcio": "1.80.0",
+        "grpcio-health-checking": "1.80.0",
+        "grpcio-tools": "1.80.0",
+        "h11": "0.16.0",
+        "hf-xet": "1.5.0",
+        "httpcore": "1.0.9",
+        "httptools": "0.7.1",
+        "httpx": "0.28.1",
+        "huggingface_hub": "1.15.0",
+        "humanfriendly": "10.0",
+        "idna": "3.11",
+        "importlib_metadata": "8.7.1",
+        "iniconfig": "2.3.0",
+        "irrCAC": "0.4.4",
+        "it_core_news_lg": "3.8.0",
+        "jiter": "0.14.0",
+        "joblib": "1.5.3",
+        "jsonpatch": "1.33",
+        "jsonpointer": "3.1.1",
+        "jsonschema_rs": "0.44.1",
+        "kiwisolver": "1.5.0",
+        "krippendorff": "0.8.2",
+        "langchain-core": "1.4.7",
+        "langchain-protocol": "0.0.17",
+        "langgraph": "1.2.5",
+        "langgraph-api": "0.10.0",
+        "langgraph-checkpoint": "4.1.1",
+        "langgraph-cli": "0.4.29",
+        "langgraph-prebuilt": "1.1.0",
+        "langgraph-runtime-inmem": "0.30.0",
+        "langgraph-sdk": "0.4.2",
+        "langsmith": "0.8.15",
+        "lxml": "6.0.3",
+        "magika": "0.6.3",
+        "markdown-it-py": "4.0.0",
+        "markdownify": "1.2.2",
+        "markitdown": "0.1.5",
+        "matplotlib": "3.10.8",
+        "mdurl": "0.1.2",
+        "meaning-construction": "0.0.1",
+        "mpmath": "1.3.0",
+        "murmurhash": "1.0.15",
+        "neo4j": "6.1.0",
+        "networkx": "3.6.1",
+        "numpy": "1.26.4",
+        "onnxruntime": "1.20.1",
+        "openai": "2.31.0",
+        "opentelemetry-api": "1.37.0",
+        "opentelemetry-exporter-otlp-proto-common": "1.37.0",
+        "opentelemetry-exporter-otlp-proto-http": "1.37.0",
+        "opentelemetry-exporter-prometheus": "0.58b0",
+        "opentelemetry-proto": "1.37.0",
+        "opentelemetry-sdk": "1.37.0",
+        "opentelemetry-semantic-conventions": "0.58b0",
+        "orjson": "3.11.9",
+        "ormsgpack": "1.12.2",
+        "packaging": "26.0",
+        "pandas": "2.3.3",
+        "pathspec": "1.1.1",
+        "pillow": "12.2.0",
+        "pip": "25.1.1",
+        "pluggy": "1.6.0",
+        "preshed": "3.0.13",
+        "prometheus_client": "0.25.0",
+        "protobuf": "6.33.6",
+        "py-spy": "0.4.2",
+        "pyAgrum": "2.3.2",
+        "py_trees": "2.4.0",
+        "pycparser": "3.0",
+        "pydantic": "2.12.5",
+        "pydantic_core": "2.41.5",
+        "pydot": "4.0.1",
+        "pyflakes": "4.0.2",
+        "pyparsing": "3.3.2",
+        "pypdf": "6.10.0",
+        "pyreadline3": "3.5.4",
+        "pyswip": "0.3.3",
+        "pytest": "9.0.3",
+        "python-dateutil": "2.9.0.post0",
+        "python-docx": "1.2.0",
+        "python-dotenv": "1.2.2",
+        "python-pptx": "1.0.2",
+        "pytz": "2026.1.post1",
+        "pywin32": "311",
+        "regex": "2026.5.9",
+        "requests": "2.33.1",
+        "requests-toolbelt": "1.0.0",
+        "rich": "15.0.0",
+        "safetensors": "0.7.0",
+        "scikit-learn": "1.8.0",
+        "scipy": "1.12.0",
+        "seaborn": "0.13.2",
+        "setuptools": "82.0.1",
+        "shellingham": "1.5.4",
+        "six": "1.17.0",
+        "smart_open": "7.5.1",
+        "sniffio": "1.3.1",
+        "soupsieve": "2.8.3",
+        "spacy": "3.8.14",
+        "spacy-legacy": "3.0.12",
+        "spacy-loggers": "1.0.5",
+        "srsly": "2.5.3",
+        "sse-starlette": "3.3.4",
+        "starlette": "1.3.1",
+        "structlog": "25.5.0",
+        "sympy": "1.13.1",
+        "tenacity": "9.1.4",
+        "thinc": "8.3.13",
+        "threadpoolctl": "3.6.0",
+        "tokenizers": "0.22.2",
+        "torch": "2.6.0+cu124",
+        "tqdm": "4.67.3",
+        "transformers": "5.5.1",
+        "truststore": "0.10.4",
+        "typer": "0.24.1",
+        "typing-inspection": "0.4.2",
+        "typing_extensions": "4.15.0",
+        "tzdata": "2026.1",
+        "urllib3": "2.6.3",
+        "uuid_utils": "0.16.0",
+        "uvicorn": "0.47.0",
+        "wasabi": "1.1.3",
+        "watchfiles": "1.1.1",
+        "weasel": "1.0.0",
+        "websockets": "15.0.1",
+        "wrapt": "2.1.2",
+        "xlsxwriter": "3.2.9",
+        "xxhash": "3.7.0",
+        "zipp": "4.1.0",
+        "zstandard": "0.25.0"
+      }
+    },
+    "group": {
+      "arm": "seen",
+      "role": "stigma"
+    },
+    "shard": 1,
+    "started": "2026-12-08T12:39:51Z",
+    "ended": "2026-12-08T12:53:41Z",
+    "usage": [
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 5627,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 5534,
+        "output_tokens": 109,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 3893,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 4270,
+        "rate_limit_waits": []
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 8369,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 619,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 6022,
+        "cached_input_tokens": 5534,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 177,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2925,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 165,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4213,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 4804,
+        "rate_limit_waits": [
+          14.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 8914,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 675,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4381,
+        "cached_input_tokens": null,
+        "cache_write_input_tokens": null,
+        "output_tokens": 2531,
+        "rate_limit_waits": [
+          15.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 9039,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 737,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 6427,
+        "cached_input_tokens": 5534,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 170,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2860,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 203,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4420,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 1670,
+        "rate_limit_waits": [
+          22.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 9559,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 632,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 6872,
+        "cached_input_tokens": 5534,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 183,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2920,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 179,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4692,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 3204,
+        "rate_limit_waits": [
+          6.0,
+          14.0,
+          9.0,
+          19.0,
+          13.0,
+          23.0,
+          15.0,
+          15.0,
+          3.0,
+          1.0,
+          29.0,
+          10.0,
+          5.0,
+          1.0,
+          17.0,
+          6.0,
+          20.0,
+          5.0,
+          25.0,
+          3.0,
+          23.0,
+          19.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 10098,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 652,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4743,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 10957,
+        "rate_limit_waits": []
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 10199,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 850,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4874,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 6980,
+        "rate_limit_waits": [
+          6.0,
+          20.0,
+          25.0,
+          15.0,
+          18.0,
+          11.0,
+          1.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 10321,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 708,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4719,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 4499,
+        "rate_limit_waits": []
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 10087,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 566,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 7350,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 5534,
+        "output_tokens": 163,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2920,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 172,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 5600,
+        "cached_input_tokens": null,
+        "cache_write_input_tokens": null,
+        "output_tokens": 6795,
+        "rate_limit_waits": []
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 10965,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 542,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 7722,
+        "cached_input_tokens": 5534,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 186,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2857,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 193,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 5612,
+        "cached_input_tokens": null,
+        "cache_write_input_tokens": null,
+        "output_tokens": 3943,
+        "rate_limit_waits": [
+          17.0,
+          10.0,
+          10.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 11572,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 705,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 8102,
+        "cached_input_tokens": 5534,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 160,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2816,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 230,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 5193,
+        "cached_input_tokens": null,
+        "cache_write_input_tokens": null,
+        "output_tokens": 9569,
+        "rate_limit_waits": []
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 11613,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 761,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 8456,
+        "cached_input_tokens": 5534,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 170,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2830,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 194,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 5315,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 8005,
+        "rate_limit_waits": [
+          18.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 12239,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 721,
+        "rate_limit_waits": null
+      }
+    ]
+  }
+}

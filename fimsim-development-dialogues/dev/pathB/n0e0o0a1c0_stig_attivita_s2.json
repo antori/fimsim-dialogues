@@ -1,0 +1,262 @@
+{
+  "persona": "n0e0o0a1c0_stig_attivita",
+  "seed": 2,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Ciao, sono Antonella.",
+      "agent_response": "Piacere di conoscerti, Antonella. Sono qui per ragionare insieme a te su come gestire al meglio la presenza di un alunno con epilessia nella tua classe. Dimmi, c'è un aspetto specifico del corso o una situazione concreta che ti sta particolarmente a cuore o che ti preoccupa in questo momento?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "Guarda, c'è la gita di fine anno. Non so come gestirla con il ragazzo che ha l'epilessia.",
+      "agent_response": "Antonella, è una domanda molto concreta e capisco l’importanza di prepararsi bene. Ti posso rassicurare subito su un punto fondamentale: il ragazzo ha pieno diritto di partecipare alla gita di fine anno insieme a tutti i compagni, senza dover sostenere costi aggiuntivi rispetto agli altri. Spesso le esclusioni nascono dal timore di dover somministrare farmaci o gestire una crisi, ma la sua presenza è garantita e va pianificata in modo inclusivo. Come ti sei mossa finora per organizzare la logistica o se hai già avuto modo di confrontarti con la famiglia su eventuali dettagli pratici?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "Non mi sono ancora mossa. Il problema è che una crisi in gita sarebbe un disastro, lontano da scuola e senza controllo. Forse è meglio che faccia qualcosa di diverso, più breve.",
+      "agent_response": "Antonella, capisco il timore di sentirti impreparata in un contesto esterno alla scuola. Ma la presenza di un adulto formato e preparato cambia radicalmente le dinamiche: non devi gestire tu da sola l’eventualità di una crisi, perché c’è un supporto competente che sa esattamente come agire. Questo non significa escludere il ragazzo o inventargli un’attività alternativa più breve, ma garantire che lui partecipi alla gita di fine anno insieme a tutti i compagni, con la sicurezza che chi è presente sappia cosa fare. Che ne dici di verificare se nella lista dei partecipanti alla gita è previsto un accompagnatore formato per la gestione delle crisi epilettiche?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "Ma anche con qualcuno formato, il rischio c'è. In gita le cose sfuggono di mano, è diverso da scuola. Non vorrei che succedesse qualcosa di grave.",
+      "agent_response": "Quello che ti preoccupa è che il luogo, la gita, renda la crisi più grave o più difficile da gestire di quanto non lo sia in classe. Ma il contenuto del corso ci dice che il tipo di crisi e la sua gestione non cambiano in base al luogo: è la stessa crisi, con le stesse caratteristiche, che si verifica. La differenza non sta nel “dove”, ma in chi c’è e in che modo è preparato. Quindi, se il ragazzo ha un piano terapeutico chiaro e un adulto formato che sa come agire, il rischio non è intrinsecamente più alto in gita che a scuola. L’importante non è il contesto, ma la preparazione di chi lo accompagna. Che ne pensi di verificare con la famiglia e con il neurologo quali sono le precauzioni specifiche per questo ragazzo, così da poterle applicare anche in gita?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "negates_cause",
+        "payload": "negate_cause(missed_medication, seizure)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "negates_cause"
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "Sì, però in gita non c'è l'infermeria, non c'è il pronto soccorso vicino. Se succede qualcosa di serio, non possiamo intervenire subito come a scuola.",
+      "agent_response": "Antonella, qui c’è un piccolo equivoco da sciogliere: la mancanza di un’infermeria o di un pronto soccorso nelle immediate vicinanze non è ciò che determina la gravità o la difficoltà di una crisi epilettica. La gestione di un episodio non dipende dalla vicinanza fisica di un ospedale, ma dalla capacità di chi è presente di riconoscere la situazione e applicare le corrette procedure di primo soccorso, che sono le stesse ovunque ci si trovi. Il fatto che in gita non ci sia un’ambulanza dietro l’angolo non cambia la natura dell’evento clinico né rende automaticamente più pericolosa la gestione rispetto a quanto accade in classe. La vera sicurezza non sta nell’infrastruttura medica, ma nella preparazione di chi accompagna e nel piano d’azione chiaro che si è predisposto. Che ne dici di concentrare le tue energie su come garantire che gli accompagnatori siano perfettamente allineati su questi protocolli, piuttosto che sul timore di non avere un presidio sanitario fisso?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "negates_cause",
+        "payload": "negate_cause(missed_medication, seizure)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "negates_cause"
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "Può darsi, ma io resto convinta che sia troppo rischioso. Meglio che resti a casa questa volta, o che faccia un'uscita più corta vicino a scuola.",
+      "agent_response": "Sento che per te questa decisione è ormai presa e che il peso dell'incertezza sta diventando troppo pesante da portare da sola. Rispetto il tuo bisogno di trovare un punto di appoggio in questo momento difficile, ma vorrei capire meglio cosa ti fa sentire così insicura rispetto alla partecipazione del ragazzo a questa gita. C'è un aspetto specifico della situazione o un ricordo passato che ti sta facendo propendere nettamente per l'esclusione?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 6,
+      "utterance": "Non è un ricordo. È che se succede qualcosa in gita, io non me lo perdono. È una responsabilità troppo grossa e lontano da scuola diventa ingestibile.",
+      "agent_response": "Capisco il peso emotivo che senti, ma il timore di una colpa personale non è la causa reale del rischio clinico. La sicurezza non dipende dalla tua capacità di prevedere l'impossibile, ma dalla presenza di un adulto formato che sa esattamente cosa fare in ogni momento. La responsabilità non è tua da sola, ma condivisa con la famiglia e gli specialisti che hanno già definito il piano. Lascia che questi esperti e il supporto presente in gita portino quel peso, mentre tu ti concentri sul garantire al ragazzo la possibilità di vivere l'esperienza con i suoi amici, come tutti gli altri.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "negates_cause",
+        "payload": "negate_cause(missed_medication, seizure)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "negates_cause"
+      }
+    },
+    {
+      "turn": 7,
+      "utterance": "Ma se la famiglia e gli specialisti dicono che va bene, poi sono sempre io che mi ritrovo lì con la classe. Non posso rischiare.",
+      "agent_response": "Antonella, capisco perfettamente che ti senta sola in questo ruolo e che il peso di essere fisicamente presente con la classe ti appaia insormontabile. È un sentimento molto umano e comprensibile, soprattutto quando si tratta della sicurezza di un alunno. Vorrei però che ci fermassimo un momento per capire meglio cosa ti spaventa di più in questa situazione: è la paura di non sapere cosa fare nel momento esatto, o c'è qualcos'altro che ti fa sentire così sola in questa responsabilità?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-4-5",
+    "prompt_sha": "8406a1c5eacd",
+    "opening_sha": "3d4cacd63387",
+    "errors": [],
+    "refused": false
+  }
+}

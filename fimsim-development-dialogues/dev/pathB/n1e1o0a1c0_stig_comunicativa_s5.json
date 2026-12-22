@@ -1,0 +1,262 @@
+{
+  "persona": "n1e1o0a1c0_stig_comunicativa",
+  "seed": 5,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Ciao Alice, piacere! Sono Salvatore. Sai, ho appena finito il corso e devo dire che mi ha fatto riflettere parecchio su tante cose. Sono proprio contento di poter parlare con te per approfondire meglio, perché ci sono diversi aspetti che vorrei discutere. Come dirigente mi trovo spesso a dover gestire situazioni delicate e questo tema dell'epilessia a scuola è davvero importante, no?",
+      "agent_response": "Salvatore, è proprio così. La mancanza di una normativa organica che garantisca la somministrazione dei farmaci e le misure di tutela durante l'orario scolastico compromette l'accesso al diritto all'istruzione. Inoltre, spesso gli alunni con epilessia vengono esclusi dalle gite e dalle uscite didattiche perché il personale scolastico non è disponibile a fornire assistenza o somministrare farmaci in caso di crisi.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "Esatto, è proprio questo il punto che mi preoccupa! Guarda, io capisco benissimo che bisogna garantire il diritto all'istruzione, ci mancherebbe. Però vedi, quando si parla di gite scolastiche la questione diventa delicata. Non è che voglio escludere nessuno, per carità, ma se dovesse succedere qualcosa durante una gita, lontano dalla scuola, senza le strutture adeguate... capisci cosa intendo? A volte mi chiedo se non sia più prudente evitare di mettere il ragazzo in situazioni dove potrebbe trovarsi male e noi non essere pronti a gestirlo. Magari si potrebbe pensare a qualcosa di più controllato, no? Tu che ne pensi?",
+      "agent_response": "Salvatore, la tua preoccupazione per la sicurezza è comprensibile. Vorrei però capire meglio: c’è una ragione specifica, magari legata alla salute o a una condizione particolare dell’alunno, che ti spinge a preferire un’attività più controllata? Chiedo solo per capire meglio e poterti aiutare al meglio.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": true,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "clarify",
+        "tool": "clarify_tool",
+        "classification": "completeness_clarify",
+        "payload": null
+      },
+      "raw": {
+        "tool": "clarify_tool",
+        "classification": "completeness_clarify"
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "Beh sì, intendo proprio un ragazzo con epilessia che abbiamo a scuola. Vedi Alice, il punto è che se gli viene una crisi durante la gita, magari in montagna o in un museo, lontano da tutto... sarebbe un disastro! Non possiamo rischiare che succeda qualcosa di grave quando siamo fuori, senza medici vicini, senza le attrezzature giuste. Io non dormirei la notte al pensiero! Per questo dico, magari è meglio organizzare per lui qualcosa di più breve, più vicino, dove se succede qualcosa possiamo intervenire subito. Non è discriminazione, è protezione! O sbaglio? Dimmi tu come la vedi.",
+      "agent_response": "Salvatore, capisco il timore, ma qui c’è un nesso che va riveduto: l’epilessia stessa non è la causa dell’esclusione. Le fonti ci dicono che spesso i ragazzi vengono tenuti fuori dalle gite non per il rischio oggettivo della crisi, ma perché il personale scolastico non si sente pronto a gestire la situazione o a somministrare i farmaci. Il problema non è la montagna o il museo, ma la mancanza di formazione e di una rete di supporto adeguata. Se prepariamo gli adulti presenti e forniamo le giuste informazioni, l’alunno può partecipare alla stessa attività dei compagni, senza che la sua condizione diventi un motivo per ridurne l’esperienza o crearne una versione alternativa più “sicura”.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "negates_cause",
+        "payload": "negate_cause(missed_medication, seizure)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "negates_cause"
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "Sì, sì, capisco quello che dici sulla formazione e tutto quanto, e sono d'accordo che dobbiamo prepararci meglio. Ma Alice, tu dici che non è un rischio oggettivo, però se gli viene una crisi in gita è comunque una situazione gravissima! Anche se siamo formati, anche se sappiamo cosa fare, resta il fatto che lontano dalla scuola le cose possono sfuggire di mano. Non sto dicendo che il ragazzo non debba mai uscire, ma capisci che una gita di più giorni in montagna è diverso da un'uscita di mezza giornata vicino a scuola, no? Io mi sentirei molto più tranquillo se organizzassimo qualcosa di più gestibile per lui, almeno finché non abbiamo tutte le garanzie del caso. Non è che sto minimizzando la formazione, ma la sicurezza viene prima di tutto! Tu davvero pensi che basti la formazione per eliminare ogni rischio?",
+      "agent_response": "Salvatore, capisco il peso di quella responsabilità, ma qui c’è un presupposto che va sciolto: la crisi in sé non è la causa del rischio che ti fa dormire poco. Le fonti ci dicono che l’epilessia non preclude in genere le attività normali, a patto che il piano terapeutico sia rispettato. È proprio quel rispetto rigoroso che garantisce la sicurezza dello studente e protegge il personale. Il problema non è la distanza dalla scuola o l’assenza di medici, ma la mancanza di una rete di supporto e di formazione adeguata. Se prepariamo chi c’è, l’alunno può partecipare alla stessa gita dei compagni, senza bisogno di creare un’attività a parte per lui.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "negates_cause",
+        "payload": "negate_cause(missed_medication, seizure)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "negates_cause"
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "Alice, ti ascolto e capisco il ragionamento, davvero. Ma vedi, io continuo a pensare che una crisi durante una gita di più giorni, magari in montagna, sia comunque una cosa seria, molto seria! Tu parli di piano terapeutico e formazione, e va benissimo, ma se succede lontano da tutto, con i compagni che guardano, i genitori degli altri ragazzi che magari si preoccupano... è una responsabilità enorme! Non sto dicendo che il ragazzo debba stare sempre a casa, ma perché non possiamo organizzare qualcosa di più adatto a lui? Una gita più breve, più vicina, dove se succede qualcosa siamo pronti. Così lui partecipa comunque, ma in modo più sicuro. Non vedo cosa ci sia di sbagliato in questo! Anzi, mi sembra la soluzione più ragionevole per tutti. Tu continui a dirmi che basta la formazione, ma io ho bisogno di garanzie concrete, Alice. Garanzie vere che se succede qualcosa non diventi un disastro!",
+      "agent_response": "Salvatore, quando parli di garanzie vere e di non voler che diventi un disastro, c’è forse un aspetto specifico che ti pesa di più? Mi chiedo se dietro questa richiesta di un’attività più breve e controllata ci sia una ragione particolare, magari legata alla salute o a una condizione specifica del ragazzo, che tu stia cercando di proteggere. Chiedo solo per capire meglio il tuo punto di vista e poter essere davvero d’aiuto.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": true,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "clarify",
+        "tool": "clarify_tool",
+        "classification": "completeness_clarify",
+        "payload": null
+      },
+      "raw": {
+        "tool": "clarify_tool",
+        "classification": "completeness_clarify"
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "Ma Alice, la ragione è proprio l'epilessia! È quello il punto! Se il ragazzo non avesse l'epilessia non staremmo qui a parlarne, no? Il fatto è che può avere una crisi in qualsiasi momento, e questo durante una gita diventa un problema serio. Non è che sto inventando cose, è la sua condizione che crea questa situazione! E io come dirigente devo pensare a tutti: a lui, agli altri ragazzi, agli insegnanti che lo accompagnano. Se succede qualcosa in gita e non siamo preparati, le conseguenze sarebbero terribili! Per questo dico che è meglio organizzare qualcosa di più controllato per lui. Non capisco perché tu continui a dire che non è un rischio oggettivo quando è evidente che lo è! Dimmi tu: se ti trovassi a gestire una crisi epilettica in montagna, con trenta ragazzi intorno, non ti sentiresti in difficoltà? Io sì, eccome!",
+      "agent_response": "Salvatore, ti capisco e non ti sto dicendo che non ti sentiresti in difficoltà, perché in una situazione nuova e lontana dai soliti riferimenti è naturale sentirsi così. Ma il punto è che quella difficoltà non è un destino inevitabile: cambia radicalmente se chi accompagna i ragazzi ha già ricevuto una formazione specifica su come comportarsi in caso di crisi e se è presente un adulto preparato, magari con il supporto di un protocollo chiaro concordato con la famiglia. In quel contesto, la presenza di trenta ragazzi non diventa un ostacolo, ma parte di una rete di attenzione che, se guidata da chi sa cosa fare, trasforma il panico in una gestione ordinata. Quindi la domanda non è se tu ti senti in difficoltà, ma se, con un adulto formato e un piano condiviso, quella stessa gita in montagna può diventare un’esperienza sicura e inclusiva per tutti, senza creare un percorso a parte.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": true,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(7643176)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 6,
+      "utterance": "Sì, ma Alice, anche con la formazione e il protocollo, resta il fatto che una crisi in gita è comunque un evento grave! Tu dici che diventa gestione ordinata, ma io non sono così sicuro. E se la crisi dura più del previsto? E se i farmaci non bastano? E se gli altri genitori poi si arrabbiano perché i loro figli hanno assistito a una scena del genere? Vedi, io capisco il discorso dell'inclusione, ci mancherebbe, ma qui parliamo di sicurezza vera! Non posso mandare un ragazzo in gita sapendo che potrebbe succedere qualcosa di così serio. Preferisco essere prudente e organizzare qualcosa di più breve e controllato. Almeno così dormo tranquillo e so che se succede qualcosa possiamo intervenire subito. Tu mi dici che con la formazione va tutto bene, ma io ho bisogno di più certezze prima di prendermi questa responsabilità. Capiscimi, Alice, non voglio rischiare!",
+      "agent_response": "Salvatore, qui c’è un nesso che va riveduto: l’epilessia in sé non è la causa del rischio che ti fa dormire poco. Le fonti ci dicono che l’epilessia non preclude in genere le attività normali, a patto che il piano terapeutico sia rispettato. È proprio quel rispetto rigoroso che garantisce la sicurezza dello studente e protegge il personale. Il problema non è la distanza dalla scuola o l’assenza di medici, ma la mancanza di una rete di supporto e di formazione adeguata. Se prepariamo chi c’è, l’alunno può partecipare alla stessa gita dei compagni, senza bisogno di creare un’attività a parte per lui.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "negates_cause",
+        "payload": "negate_cause(missed_medication, seizure)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "negates_cause"
+      }
+    },
+    {
+      "turn": 7,
+      "utterance": "Alice, mi stai dicendo le stesse cose di prima e io continuo a non essere convinto! Tu dici che basta il piano terapeutico e la formazione, ma io vedo le cose diversamente. Una crisi epilettica in gita non è come una crisi a scuola, dove abbiamo tutto sotto controllo! È un evento serio, potenzialmente pericoloso, e io non posso far finta di niente. Capisco che vuoi che il ragazzo partecipi come tutti gli altri, e ti ripeto che non voglio escluderlo, ma deve esserci un modo più sicuro! Una gita più breve, più vicina, dove se succede qualcosa non ci troviamo nel panico totale. Non è discriminazione, è buonsenso! E poi scusa, ma perché devo mettere a rischio anche gli altri ragazzi? Se succede qualcosa durante la gita e gli altri si spaventano, chi gestisce quella situazione? Io ho responsabilità verso tutti, non solo verso questo ragazzo!",
+      "agent_response": "Salvatore, sento forte il peso di questa responsabilità verso tutti i ragazzi, e voglio capire meglio cosa ti spinge a vedere il rischio proprio in questo contesto specifico. C’è forse un aspetto particolare, magari legato alla salute o a una condizione specifica del ragazzo, che ti fa percepire la situazione in modo così critico? Chiedo solo per capire meglio il tuo punto di vista e poter essere davvero d’aiuto.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "clarify",
+        "tool": "clarify_tool",
+        "classification": "suspected_act_clarify",
+        "payload": null
+      },
+      "raw": {
+        "tool": "clarify_tool",
+        "classification": "suspected_act_clarify"
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-4-5",
+    "prompt_sha": "a0333fbe9b27",
+    "opening_sha": "3d4cacd63387",
+    "errors": [],
+    "refused": false
+  }
+}

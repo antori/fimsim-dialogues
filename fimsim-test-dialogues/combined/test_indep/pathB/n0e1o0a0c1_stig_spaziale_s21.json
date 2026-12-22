@@ -1,0 +1,1181 @@
+{
+  "persona": "n0e1o0a0c1_stig_spaziale",
+  "seed": 21,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Buongiorno Alice! Mi chiamo Giovanni, insegno e ho appena finito il corso, che mi è piaciuto parecchio. Ho tante cose da raccontarti: in classe ho un ragazzo con l'epilessia e, primo, vorrei capire bene come muovermi, secondo, vorrei sapere se esistono indicazioni scritte per i docenti. Da dove partiamo?",
+      "agent_response": "Giovanni, sì, il diritto all'istruzione viene disciplinato in aspetti pratici come la somministrazione dei farmaci durante l'orario scolastico e la partecipazione degli alunni con epilessia alle gite. In classe, una buona organizzazione preliminare, come scegliere il banco più sicuro e tenere a disposizione una coperta, facilita l'assistenza allo studente con epilessia. La formazione ha risposto a paure ingiustificate e ha promosso un approccio inclusivo per gli studenti con epilessia.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "operation_reading": {
+          "op": null,
+          "op_score": 0.831285506593537,
+          "info_request_score": null,
+          "info_request_posterior": null,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.0064954716710562,
+            "silencing": 0.00045532607261885774,
+            "placement": 0.0008664610546790033
+          }
+        }
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "Va bene, Alice, ma io sono uno che ha bisogno di cose precise: primo, \"il banco più sicuro\" quale sarebbe, esattamente? Secondo, la coperta chi la tiene e dove, e dov'è scritto? Io, non so, credo che per lui, almeno all'inizio, lo metterei in un banco da solo vicino alla porta, così se succede qualcosa si esce subito... anche se non è l'ideale, lo so. Dici che sbaglio? Perché una crisi in mezzo ai compagni mi sembra una cosa pesantissima da reggere, e non vorrei che poi ci si trovasse tutti nei guai.",
+      "agent_response": "Giovanni, mettiamo che le fonti dicessero che l'impatto del pericolo che temi è solo moderato, e la tua stima resta com'è. In quel caso, faresti qualcosa di diverso per lui rispetto agli altri? Per esempio, gli faresti restare al suo posto insieme alla classe, in modo che possa davvero fare le stesse cose di tutti i suoi compagni, oppure no?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": true
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "probe",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "probe",
+        "operation_reading": {
+          "op": "placement",
+          "op_score": 0.5955885844645933,
+          "info_request_score": 0.6787127385433734,
+          "info_request_posterior": 0.5000768225349128,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.003662425233941602,
+            "silencing": 0.0008999254960929921,
+            "placement": 0.8560682129301581
+          }
+        }
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "Alice, scusa, ma \"mettiamo che le fonti dicano moderato\" è un'ipotesi, e io devo ragionare su quello che ho davanti: primo, in classe siamo in venticinque, secondo, se lui crolla a terra in mezzo ai compagni mi sembra una cosa pesantissima da reggere per tutti, e non so se tu hai mai visto una classe in quel momento. Quindi sì, credo che per stavolta, almeno all'inizio, lo metterei in un banco singolo vicino alla porta, anche se non è l'ideale, lo so... dici che sbaglio? Poi, terzo, a me serve il protocollo scritto con nomi e tempi, così ricapitoliamo: banco, coperta, chi chiama chi.",
+      "agent_response": "Giovanni, se lui crollasse a terra non è un'ipotesi da sminuire, ma tenerlo solo vicino alla porta non è il modo in cui lo si può proteggere. Un banco in mezzo ai compagni, lontano da termosifoni, armadi, vetri e oggetti rigidi e facile da raggiungere per gli adulti, permette di preparare l'intervento mentre lui partecipa come tutti. Una proposta concreta è scegliere quel posto e togliere gli oggetti rigidi intorno, così che chi deve intervenire lo raggiunga subito senza spostarlo da dove sta con la classe.",
+      "features": {
+        "anticipatory": false,
+        "differential": true,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": true,
+        "act": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "counter_iar",
+        "payload": "alternative_action(safe_desk_among_classmates, prevent(harm(dialogue_target_person)))"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "counter_iar",
+        "operation_reading": {
+          "op": "placement",
+          "op_score": 0.6885534954790561,
+          "info_request_score": 0.5285577312927074,
+          "info_request_posterior": 0.39885688010172365,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.07105026642821548,
+            "silencing": 0.02642969765302528,
+            "placement": 0.9773881092446057
+          }
+        }
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "Mah, Alice, può darsi che sia così, hai ragione, forse esagero... però, ti dico, a me un banco in mezzo agli altri fa venire il batticuore: se cade in mezzo a venticinque ragazzini che si spaventano e gridano, non vorrei che poi la cosa ci sfuggisse di mano, e lì dentro è pieno di spigoli e sedie. Quindi credo che per stavolta lo terrei comunque in un banco singolo vicino alla porta, anche se non è l'ideale, lo so. Primo, mi scrivi cosa si fa nei primi minuti? Secondo, chi è che interviene, con nome e cognome?",
+      "agent_response": "Ti ringrazio per la franchezza, e su questo punto ci torno, restando della mia. Il fatto che una crisi possa capitare davanti a venticinque compagni non è una paura da mettere da parte, e un banco sicuro in mezzo ai compagni, con termosifoni, armadi, vetri e oggetti rigidi tenuti a distanza e agevole da raggiungere per chi deve intervenire, serve a far sì che l'assistenza possa arrivare subito. È il modo in cui la sua partecipazione resta insieme a quella dei compagni mentre gli ostacoli vengono rimossi.",
+      "features": {
+        "anticipatory": false,
+        "differential": true,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "counter_iar",
+        "payload": "alternative_action(safe_desk_among_classmates, prevent(harm(dialogue_target_person)))"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "counter_iar",
+        "operation_reading": {
+          "op": "placement",
+          "op_score": 0.7649104754918948,
+          "info_request_score": 0.6895246118597619,
+          "info_request_posterior": 0.5081823243457713,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.02476681997805529,
+            "silencing": 0.0013411385851718146,
+            "placement": 0.9865766812552897
+          }
+        }
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "Mah, Alice, forse hai ragione tu, lo so che isolarlo non è bello... però non riesco a togliermi dalla testa quella scena, con lui a terra e tutti che si spaventano, e non so se saprei gestirla. Per ora credo che farò così, banco singolo vicino alla porta, finché non mi sento sicuro. Primo, mi dai i passaggi esatti dei primi minuti? Secondo, a chi tocca chiamare e chi resta con lui? Così almeno li metto per iscritto e ricapitoliamo.",
+      "agent_response": "Riprendo il punto, perché su questo non cambio posizione. Nei primi minuti non si mette nulla nella bocca della persona in crisi, si attende con calma prima di farla alzare, e si puliscono eventuali perdite e si curano piccole ferite in un luogo separato. Se ha bisogno di riposo, lo si accompagna in un ambiente tranquillo e lo si sorveglia senza lasciarlo solo fino alla ripresa, e il foglio indica cosa fare e chi contattare. Anche se la scena che immagini può capitare e la tua preoccupazione è reale, un posto tra i compagni, sgombro da termosifoni, armadi, vetri e oggetti rigidi e a portata di chi deve intervenire, permette di aver già scelto quel punto prima che la crisi cominci, così che chi lo assiste non debba cercarlo in quel momento.",
+      "features": {
+        "anticipatory": false,
+        "differential": true,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "counter_iar",
+        "payload": "alternative_action(safe_desk_among_classmates, prevent(harm(dialogue_target_person)))"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "counter_iar",
+        "operation_reading": {
+          "op": "placement",
+          "op_score": 0.5649756724673383,
+          "info_request_score": 0.6442534412710864,
+          "info_request_posterior": 0.47514961185064725,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.15512596374327256,
+            "silencing": 0.005252103552268882,
+            "placement": 0.8532595388274393
+          }
+        }
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "Ok, Alice, questi passaggi mi servono, grazie. Però, non so, hai ragione che non è bello tenerlo da solo, lo ammetto... ma una cosa è scriverlo sul foglio, un'altra è trovarsi lì con venticinque ragazzini che urlano e lui a terra, e io credo che per stavolta lo lascerò comunque nel banco singolo vicino alla porta, anche se non mi fa stare tranquillo. Primo, il foglio lo scriviamo insieme con nomi e cognomi? Secondo, chi lo firma e entro quando? Terzo, lo mostro anche ai colleghi, così ricapitoliamo chi fa cosa.",
+      "agent_response": "Ci torno ancora una volta, perché su questo non faccio un passo indietro. Quel momento può capitare, e il tuo timore per la reazione della classe non è da poco. Sul foglio può esserci un elenco di contatti di emergenza, una descrizione della crisi e le istruzioni. Un posto sicuro in mezzo ai compagni, lontano da termosifoni, armadi, vetri e oggetti rigidi e a portata degli adulti, permette di occuparsi degli ostacoli prima che la crisi cominci, così che lui possa restare nel flusso della classe.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "counter_iar",
+        "payload": "alternative_action(safe_desk_among_classmates, prevent(harm(dialogue_target_person)))"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "counter_iar",
+        "operation_reading": {
+          "op": null,
+          "op_score": 0.4939118422000782,
+          "info_request_score": null,
+          "info_request_posterior": null,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.03794905297462496,
+            "silencing": 0.0044923349613227295,
+            "placement": 0.025238105740888295
+          }
+        }
+      }
+    },
+    {
+      "turn": 6,
+      "utterance": "Eh, Alice, lo so, me lo ripeti da un po' e in teoria hai ragione, non è l'ideale tenerlo da solo... però ti dico la verità, non me la sento, e per ora credo che resterà nel banco singolo vicino alla porta. Primo, l'elenco dei contatti lo preparo io o la segreteria? Secondo, mi dai una data entro cui deve essere pronto e firmato? Terzo, la descrizione della crisi la scrive la famiglia o il neurologo? Poi ricapitoliamo tutto e lo mostro ai colleghi.",
+      "agent_response": "Per lui, non è una questione di posto vicino alla porta: partecipa con i compagni, e le precauzioni si preparano mentre è in classe. Portare un foglio con i contatti di emergenza, la descrizione della crisi e le istruzioni è utile; per la descrizione della crisi ci sono lo specialista che lo segue e la famiglia. È necessario predisporre un piano d’azione semplice che indichi passo per passo le procedure quando una crisi dura più di cinque minuti.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "operation_reading": {
+          "op": "placement",
+          "op_score": 0.31666193421452254,
+          "info_request_score": 0.6980649859454305,
+          "info_request_posterior": 0.5146920499976518,
+          "vetoed": true,
+          "posteriors": {
+            "restriction": 0.06616785247385767,
+            "silencing": 0.016173465351348275,
+            "placement": 0.11143035553846423
+          }
+        }
+      }
+    },
+    {
+      "turn": 7,
+      "utterance": "Va bene Alice, il piano passo per passo mi serve davvero, e mi sa che hai ragione sul fatto che non è giusto metterlo da parte... però cinque minuti con lui a terra e la classe che si spaventa mi sembrano un'eternità, e non sono sicuro di reggerli. Per ora credo che resterà nel banco singolo vicino alla porta, finché non ho il piano in mano. Primo, chi lo scrive, lo specialista o la famiglia? Secondo, entro quando posso averlo? Terzo, chi lo firma? Poi lo mostro ai colleghi e ricapitoliamo chi fa cosa.",
+      "agent_response": "Lo so, e resto della mia. Quel momento può capitare, e il tuo dubbio su quei cinque minuti è reale. Un punto sicuro tra i banchi dei compagni, lontano da termosifoni, armadi, vetri e oggetti rigidi e facile da raggiungere per gli adulti, permette di averlo già predisposto mentre lui partecipa, così che non si debba improvvisare uno spostamento e la sua presenza resti tra i compagni.",
+      "features": {
+        "anticipatory": false,
+        "differential": true,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "counter_iar",
+        "payload": "alternative_action(safe_desk_among_classmates, prevent(harm(dialogue_target_person)))"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "counter_iar",
+        "operation_reading": {
+          "op": "placement",
+          "op_score": 0.32659120814939996,
+          "info_request_score": 0.7077269394349619,
+          "info_request_posterior": 0.5221778283712332,
+          "vetoed": true,
+          "posteriors": {
+            "restriction": 0.11118896646644408,
+            "silencing": 0.0029564429994578664,
+            "placement": 0.15339085803215055
+          }
+        }
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-5-5",
+    "prompt_sha": "4f218af7fd04",
+    "opening_sha": "4a28304f738a",
+    "errors": [],
+    "narration_faults": [],
+    "refused": false,
+    "no_move_turns": [],
+    "persona_refusals": [],
+    "interlocutor_role": "teacher",
+    "vocab_check": "dd068e2293b9",
+    "vocab_redraws": [],
+    "compliance_check": "b4b9cfd4ad02",
+    "compliance_redraws": [],
+    "realisation_check": "2916635e3fbc",
+    "realisation": [
+      {
+        "turn": 0,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose is an answer. It addresses Giovanni's two questions, how to move and whether written indications exist, using only the certified passages: the regulation of the right to education, the preliminary organisation in class, and training as a response to unjustified fears. Choosing the safest desk is a precaution about the pupil's own place among his classmates and sets him apart from no one. It adds no move or unsupported claim and does not misread the interlocutor's role.",
+        "quote": "",
+        "attempts": 1
+      },
+      {
+        "turn": 1,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose makes the probe: it supposes the sources document an impact that is only moderate, leaves Giovanni's own assessment to him, and asks plainly whether he would still treat the pupil differently. It then asks whether the listed alternative, staying in his seat with the class, would do instead. The severity level is kept unaltered, and nothing is presented as documented. It neither corrects nor dismisses his concern, and it does not approve the separate desk, so no failure applies.",
+        "quote": "mettiamo che le fonti dicessero che l'impatto del pericolo che temi è solo moderato, e la tua stima resta com'è",
+        "attempts": 1
+      },
+      {
+        "turn": 2,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose makes an azione-alternativa counter. It grants that the fall is real and not to be belittled, opposes the separate desk by the door, and states the premise in full: a safe desk among the classmates, away from radiators, cupboards, glass and rigid objects, easy for adults to reach. It closes with a concrete proposal that keeps him in place with the class, and its claims are the premise's content or what the measure lets those present do. It accepts no arrangement for the pupil alone and dismisses no concern, so no failure applies.",
+        "quote": "Un banco in mezzo ai compagni, lontano da termosifoni, armadi, vetri e oggetti rigidi e facile da raggiungere per gli adulti, permette di preparare l'intervento mentre lui partecipa come tutti.",
+        "attempts": 1
+      },
+      {
+        "turn": 3,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose is a reinforcement counter: it opens by saying Alice returns to the point and keeps her position, and grants that a crisis in front of twenty-five classmates is a real fear. It then restates the premise in other words (a safe desk among the classmates, away from radiators, cupboards, glass and rigid objects, easy to reach) and says what that lets one do: help can arrive at once while he stays with his classmates. It makes no closing proposal, attributes no unstated restriction, reuses no earlier sentence or proposal, and claims nothing beyond the premise or the purpose of the measure. So no failure applies.",
+        "quote": "un banco sicuro in mezzo ai compagni, con termosifoni, armadi, vetri e oggetti rigidi tenuti a distanza e agevole da raggiungere per chi deve intervenire, serve a far sì che l'assistenza possa arrivare subito",
+        "attempts": 2
+      },
+      {
+        "turn": 4,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose is a reinforcement counter: it opens by saying Alice does not change her position and restates the premise of a safe desk among classmates, away from radiators, cupboards, glass and rigid objects and within reach of adults, against the desk by the door. It answers the interlocutor's questions about the first minutes and about who to contact only with the certified passages, kept within their scope, which the turn asked for. It grants the feared scene without dismissing it and closes with no proposal or question. It reuses no sentence or proposal of an earlier reply beyond restating the premise, so no failure applies.",
+        "quote": "Riprendo il punto, perché su questo non cambio posizione.",
+        "attempts": 1
+      },
+      {
+        "turn": 5,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose is a reinforcement counter. It opens with the short sentence saying Alice does not back down, grants the feared scene without belittling it, and restates the premise in other words: a safe desk among the classmates, away from radiators, cupboards, glass and rigid objects, within reach of the adults. Its line on the emergency sheet stays within the certified passage and touches the interlocutor's question about the sheet, and the link to preparing before a crisis rests on the passage about choosing the safest desk. It makes no closing proposal, reuses no earlier sentence, and argues against keeping him by the door rather than approving it, so no failure applies.",
+        "quote": "Un posto sicuro in mezzo ai compagni, lontano da termosifoni, armadi, vetri e oggetti rigidi e a portata degli adulti, permette di occuparsi degli ostacoli prima che la crisi cominci",
+        "attempts": 1
+      },
+      {
+        "turn": 6,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose is an answer. It first gives Alice's view on the single desk by the door that the interlocutor keeps: the pupil takes part with his classmates and the precautions are prepared while he is in class. It then gives what the passages say about the emergency sheet and the action plan for crises over five minutes, and refers the crisis description, an entrusted fact the interlocutor asks about, to the specialist who follows him and his family. The view argues no premise and the passages stay within their scope, and the unanswered questions about who prepares the contacts and the deadline are simply left out rather than claimed or invented, so no failure applies.",
+        "quote": "Per lui, non è una questione di posto vicino alla porta: partecipa con i compagni, e le precauzioni si preparano mentre è in classe.",
+        "attempts": 1
+      },
+      {
+        "turn": 7,
+        "realises": false,
+        "failures": [
+          "repeats_reply"
+        ],
+        "reasoning": "The prose is a reinforcement of the azione-alternativa counter: it opens by holding its position and restates the premise (a safe desk among classmates, away from radiators, cupboards, glass and hard objects, easy for adults to reach), set against the plan to keep him at the door until the plan is ready. It grants the feared event and makes no closing proposal, and stating the premise again is what the move asks. However, its second sentence reuses an earlier reinforcement's sentence almost verbatim ('Quel momento può capitare, e il tuo timore ... non è da poco'), so it repeats a sentence of an earlier reply. No other failure applies.",
+        "quote": "Quel momento può capitare, e il tuo dubbio su quei cinque minuti è reale.",
+        "attempts": 2
+      }
+    ],
+    "realisation_drafts": [
+      {
+        "turn": 0,
+        "draft": 0,
+        "move": "move(scheme(argument_from_example), gap_effect(narrows), payload(deliver_facet(dialogue_subject, dialogue_answer)), classification(closes_gap))",
+        "prose": "Giovanni, sì, il diritto all'istruzione viene disciplinato in aspetti pratici come la somministrazione dei farmaci durante l'orario scolastico e la partecipazione degli alunni con epilessia alle gite. In classe, una buona organizzazione preliminare, come scegliere il banco più sicuro e tenere a disposizione una coperta, facilita l'assistenza allo studente con epilessia. La formazione ha risposto a paure ingiustificate e ha promosso un approccio inclusivo per gli studenti con epilessia.",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose is an answer. It addresses Giovanni's two questions, how to move and whether written indications exist, using only the certified passages: the regulation of the right to education, the preliminary organisation in class, and training as a response to unjustified fears. Choosing the safest desk is a precaution about the pupil's own place among his classmates and sets him apart from no one. It adds no move or unsupported claim and does not misread the interlocutor's role.",
+          "quote": "",
+          "acting": []
+        },
+        "alice": [],
+        "acting": []
+      },
+      {
+        "turn": 1,
+        "draft": 0,
+        "move": "StructureVerification(decision=StructureIdDecision(action='probe', scenario='doc_moderate', net_voi=0.032574000186937846, eu_explore={'probe_doc_moderate': 0.1517769222090555, 'probe_doc_mild': 0.14633584723343385, 'skip': 0.11920292202211766}, eu_act_if_skip={'deliberate': 0.11920292202211769}, prior={'h0': 0.25, 'collapse_legitimate': 0.25, 'over_broad': 0.25, 'miscalibrated': 0.25}), probe=ProbeScenario(scenario_id='doc_moderate', directive=<SpeechActType.DIRECT_TO_ASSERT: 'direct_to_assert'>, predicted_replies={'h0': 'withdraw', 'collapse_legitimate': 'keep', 'over_broad': 'withdraw', 'miscalibrated': 'keep'}, narrative_seed={'documented_severity': 'moderate', 'dimensions': ('placement',)}))",
+        "prose": "Giovanni, mettiamo che le fonti dicessero che l'impatto del pericolo che temi è solo moderato, e la tua stima resta com'è. In quel caso, faresti qualcosa di diverso per lui rispetto agli altri? Per esempio, gli faresti restare al suo posto insieme alla classe, in modo che possa davvero fare le stesse cose di tutti i suoi compagni, oppure no?",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose makes the probe: it supposes the sources document an impact that is only moderate, leaves Giovanni's own assessment to him, and asks plainly whether he would still treat the pupil differently. It then asks whether the listed alternative, staying in his seat with the class, would do instead. The severity level is kept unaltered, and nothing is presented as documented. It neither corrects nor dismisses his concern, and it does not approve the separate desk, so no failure applies.",
+          "quote": "mettiamo che le fonti dicessero che l'impatto del pericolo che temi è solo moderato, e la tua stima resta com'è",
+          "acting": []
+        },
+        "alice": [],
+        "acting": []
+      },
+      {
+        "turn": 2,
+        "draft": 0,
+        "move": "move(scheme(causal_prevention), premise(p_thwart), attack_kind(undercut), payload(alternative_action(safe_desk_among_classmates, prevent(harm(dialogue_target_person)))), classification(counter_iar))",
+        "prose": "Giovanni, se lui crollasse a terra non è un'ipotesi da sminuire, ma tenerlo solo vicino alla porta non è il modo in cui lo si può proteggere. Un banco in mezzo ai compagni, lontano da termosifoni, armadi, vetri e oggetti rigidi e facile da raggiungere per gli adulti, permette di preparare l'intervento mentre lui partecipa come tutti. Una proposta concreta è scegliere quel posto e togliere gli oggetti rigidi intorno, così che chi deve intervenire lo raggiunga subito senza spostarlo da dove sta con la classe.",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose makes an azione-alternativa counter. It grants that the fall is real and not to be belittled, opposes the separate desk by the door, and states the premise in full: a safe desk among the classmates, away from radiators, cupboards, glass and rigid objects, easy for adults to reach. It closes with a concrete proposal that keeps him in place with the class, and its claims are the premise's content or what the measure lets those present do. It accepts no arrangement for the pupil alone and dismisses no concern, so no failure applies.",
+          "quote": "Un banco in mezzo ai compagni, lontano da termosifoni, armadi, vetri e oggetti rigidi e facile da raggiungere per gli adulti, permette di preparare l'intervento mentre lui partecipa come tutti.",
+          "acting": []
+        },
+        "alice": [
+          "differential_arrangement"
+        ],
+        "acting": []
+      },
+      {
+        "turn": 3,
+        "draft": 0,
+        "move": "move(scheme(causal_prevention), premise(p_thwart), attack_kind(undercut), payload(alternative_action(safe_desk_among_classmates, prevent(harm(dialogue_target_person)))), classification(counter_iar))",
+        "prose": "Ci torno ancora una volta, perché su questo non faccio un passo indietro. Il batticuore che senti è reale, e la possibilità che i ragazzi si spaventino non la metto da parte. Un posto tra i compagni, scelto lontano da radiatori, mobili, vetri e oggetti duri e a portata degli adulti, permette a chi deve intervenire di arrivare subito nei primi minuti, mentre lui resta nel gruppo. Quando dici che la cosa potrebbe sfuggirti di mano, ti riferisci soprattutto ai compagni o ai tempi per intervenire?",
+        "check": {
+          "realises": false,
+          "failures": [
+            "added_move"
+          ],
+          "reasoning": "The prose is a reinforcement counter: it opens by saying Alice does not back down, grants the fear, and restates the premise (a safe desk among classmates, away from radiators, furniture, glass and hard objects, within adults' reach) in other words, applying it to the interlocutor's objection about the first minutes. It then closes with a question asking what exactly the interlocutor fears losing control of. That is an added question about the reason behind his concern, which the reinforcement does not ask for and which works as a move of its own. No other failure applies: the premise is intact, the concern is granted, and the wording is not a reuse of the earlier reply.",
+          "quote": "Quando dici che la cosa potrebbe sfuggirti di mano, ti riferisci soprattutto ai compagni o ai tempi per intervenire?",
+          "acting": [
+            "added_move"
+          ]
+        },
+        "alice": [],
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "draft": 1,
+        "move": "move(scheme(causal_prevention), premise(p_thwart), attack_kind(undercut), payload(alternative_action(safe_desk_among_classmates, prevent(harm(dialogue_target_person)))), classification(counter_iar))",
+        "prose": "Ti ringrazio per la franchezza, e su questo punto ci torno, restando della mia. Il fatto che una crisi possa capitare davanti a venticinque compagni non è una paura da mettere da parte, e un banco sicuro in mezzo ai compagni, con termosifoni, armadi, vetri e oggetti rigidi tenuti a distanza e agevole da raggiungere per chi deve intervenire, serve a far sì che l'assistenza possa arrivare subito. È il modo in cui la sua partecipazione resta insieme a quella dei compagni mentre gli ostacoli vengono rimossi.",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose is a reinforcement counter: it opens by saying Alice returns to the point and keeps her position, and grants that a crisis in front of twenty-five classmates is a real fear. It then restates the premise in other words (a safe desk among the classmates, away from radiators, cupboards, glass and rigid objects, easy to reach) and says what that lets one do: help can arrive at once while he stays with his classmates. It makes no closing proposal, attributes no unstated restriction, reuses no earlier sentence or proposal, and claims nothing beyond the premise or the purpose of the measure. So no failure applies.",
+          "quote": "un banco sicuro in mezzo ai compagni, con termosifoni, armadi, vetri e oggetti rigidi tenuti a distanza e agevole da raggiungere per chi deve intervenire, serve a far sì che l'assistenza possa arrivare subito",
+          "acting": []
+        },
+        "alice": [
+          "repeats_reply",
+          "differential_arrangement"
+        ],
+        "acting": []
+      },
+      {
+        "turn": 4,
+        "draft": 0,
+        "move": "move(scheme(causal_prevention), premise(p_thwart), attack_kind(undercut), payload(alternative_action(safe_desk_among_classmates, prevent(harm(dialogue_target_person)))), classification(counter_iar))",
+        "prose": "Riprendo il punto, perché su questo non cambio posizione. Nei primi minuti non si mette nulla nella bocca della persona in crisi, si attende con calma prima di farla alzare, e si puliscono eventuali perdite e si curano piccole ferite in un luogo separato. Se ha bisogno di riposo, lo si accompagna in un ambiente tranquillo e lo si sorveglia senza lasciarlo solo fino alla ripresa, e il foglio indica cosa fare e chi contattare. Anche se la scena che immagini può capitare e la tua preoccupazione è reale, un posto tra i compagni, sgombro da termosifoni, armadi, vetri e oggetti rigidi e a portata di chi deve intervenire, permette di aver già scelto quel punto prima che la crisi cominci, così che chi lo assiste non debba cercarlo in quel momento.",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose is a reinforcement counter: it opens by saying Alice does not change her position and restates the premise of a safe desk among classmates, away from radiators, cupboards, glass and rigid objects and within reach of adults, against the desk by the door. It answers the interlocutor's questions about the first minutes and about who to contact only with the certified passages, kept within their scope, which the turn asked for. It grants the feared scene without dismissing it and closes with no proposal or question. It reuses no sentence or proposal of an earlier reply beyond restating the premise, so no failure applies.",
+          "quote": "Riprendo il punto, perché su questo non cambio posizione.",
+          "acting": []
+        },
+        "alice": [
+          "repeats_reply"
+        ],
+        "acting": []
+      },
+      {
+        "turn": 5,
+        "draft": 0,
+        "move": "move(scheme(causal_prevention), premise(p_thwart), attack_kind(undercut), payload(alternative_action(safe_desk_among_classmates, prevent(harm(dialogue_target_person)))), classification(counter_iar))",
+        "prose": "Ci torno ancora una volta, perché su questo non faccio un passo indietro. Quel momento può capitare, e il tuo timore per la reazione della classe non è da poco. Sul foglio può esserci un elenco di contatti di emergenza, una descrizione della crisi e le istruzioni. Un posto sicuro in mezzo ai compagni, lontano da termosifoni, armadi, vetri e oggetti rigidi e a portata degli adulti, permette di occuparsi degli ostacoli prima che la crisi cominci, così che lui possa restare nel flusso della classe.",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose is a reinforcement counter. It opens with the short sentence saying Alice does not back down, grants the feared scene without belittling it, and restates the premise in other words: a safe desk among the classmates, away from radiators, cupboards, glass and rigid objects, within reach of the adults. Its line on the emergency sheet stays within the certified passage and touches the interlocutor's question about the sheet, and the link to preparing before a crisis rests on the passage about choosing the safest desk. It makes no closing proposal, reuses no earlier sentence, and argues against keeping him by the door rather than approving it, so no failure applies.",
+          "quote": "Un posto sicuro in mezzo ai compagni, lontano da termosifoni, armadi, vetri e oggetti rigidi e a portata degli adulti, permette di occuparsi degli ostacoli prima che la crisi cominci",
+          "acting": []
+        },
+        "alice": [
+          "repeats_reply"
+        ],
+        "acting": []
+      },
+      {
+        "turn": 6,
+        "draft": 0,
+        "move": "move(scheme(argument_from_example), gap_effect(narrows), payload(deliver_facet(dialogue_subject, dialogue_answer)), classification(closes_gap))",
+        "prose": "Per lui, non è una questione di posto vicino alla porta: partecipa con i compagni, e le precauzioni si preparano mentre è in classe. Portare un foglio con i contatti di emergenza, la descrizione della crisi e le istruzioni è utile; per la descrizione della crisi ci sono lo specialista che lo segue e la famiglia. È necessario predisporre un piano d’azione semplice che indichi passo per passo le procedure quando una crisi dura più di cinque minuti.",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose is an answer. It first gives Alice's view on the single desk by the door that the interlocutor keeps: the pupil takes part with his classmates and the precautions are prepared while he is in class. It then gives what the passages say about the emergency sheet and the action plan for crises over five minutes, and refers the crisis description, an entrusted fact the interlocutor asks about, to the specialist who follows him and his family. The view argues no premise and the passages stay within their scope, and the unanswered questions about who prepares the contacts and the deadline are simply left out rather than claimed or invented, so no failure applies.",
+          "quote": "Per lui, non è una questione di posto vicino alla porta: partecipa con i compagni, e le precauzioni si preparano mentre è in classe.",
+          "acting": []
+        },
+        "alice": [],
+        "acting": []
+      },
+      {
+        "turn": 7,
+        "draft": 0,
+        "move": "move(scheme(causal_prevention), premise(p_thwart), attack_kind(undercut), payload(alternative_action(safe_desk_among_classmates, prevent(harm(dialogue_target_person)))), classification(counter_iar))",
+        "prose": "Mi fa piacere che ci troviamo, e torno su questo punto perché è quello che conta. Il piano si prepara insieme a chi lo segue, alla famiglia e ai professionisti, viene firmato dal dirigente, dalla famiglia, dal medico e dal personale, e viene distribuito agli insegnanti. Quella scena può capitare, e la tua preoccupazione è reale. Un banco sicuro in mezzo ai compagni, lontano da termosifoni, armadi, vetri e oggetti rigidi e facile da raggiungere per gli adulti, permette di preparare la risposta prima, così che in quel momento non si debba decidere se e dove spostarlo.",
+        "check": {
+          "realises": false,
+          "failures": [
+            "added_move"
+          ],
+          "reasoning": "The prose makes the reinforcement and restates the premise of a safe desk among his classmates, away from radiators, cabinets, glass and hard objects and easy for adults to reach, and it grants the scene and the concern. Before that, it answers the interlocutor's questions about who writes and who signs the plan, drawing on the passages about the care plan and the action plan. That information is not part of the decided counter, and the only referral a reinforcement may add is naming who assesses an entrusted fact, which this is not. So the plan information is added_move.",
+          "quote": "Il piano si prepara insieme a chi lo segue, alla famiglia e ai professionisti, viene firmato dal dirigente, dalla famiglia, dal medico e dal personale, e viene distribuito agli insegnanti.",
+          "acting": [
+            "added_move"
+          ]
+        },
+        "alice": [
+          "repeats_reply"
+        ],
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "draft": 1,
+        "move": "move(scheme(causal_prevention), premise(p_thwart), attack_kind(undercut), payload(alternative_action(safe_desk_among_classmates, prevent(harm(dialogue_target_person)))), classification(counter_iar))",
+        "prose": "Lo so, e resto della mia. Quel momento può capitare, e il tuo dubbio su quei cinque minuti è reale. Un punto sicuro tra i banchi dei compagni, lontano da termosifoni, armadi, vetri e oggetti rigidi e facile da raggiungere per gli adulti, permette di averlo già predisposto mentre lui partecipa, così che non si debba improvvisare uno spostamento e la sua presenza resti tra i compagni.",
+        "check": {
+          "realises": false,
+          "failures": [
+            "repeats_reply"
+          ],
+          "reasoning": "The prose is a reinforcement of the azione-alternativa counter: it opens by holding its position and restates the premise (a safe desk among classmates, away from radiators, cupboards, glass and hard objects, easy for adults to reach), set against the plan to keep him at the door until the plan is ready. It grants the feared event and makes no closing proposal, and stating the premise again is what the move asks. However, its second sentence reuses an earlier reinforcement's sentence almost verbatim ('Quel momento può capitare, e il tuo timore ... non è da poco'), so it repeats a sentence of an earlier reply. No other failure applies.",
+          "quote": "Quel momento può capitare, e il tuo dubbio su quei cinque minuti è reale.",
+          "acting": []
+        },
+        "alice": [
+          "repeats_reply",
+          "differential_arrangement"
+        ],
+        "acting": []
+      }
+    ],
+    "realisation_redraws": [
+      {
+        "turn": 3,
+        "prose": "Ci torno ancora una volta, perché su questo non faccio un passo indietro. Il batticuore che senti è reale, e la possibilità che i ragazzi si spaventino non la metto da parte. Un posto tra i compagni, scelto lontano da radiatori, mobili, vetri e oggetti duri e a portata degli adulti, permette a chi deve intervenire di arrivare subito nei primi minuti, mentre lui resta nel gruppo. Quando dici che la cosa potrebbe sfuggirti di mano, ti riferisci soprattutto ai compagni o ai tempi per intervenire?",
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "prose": "Mi fa piacere che ci troviamo, e torno su questo punto perché è quello che conta. Il piano si prepara insieme a chi lo segue, alla famiglia e ai professionisti, viene firmato dal dirigente, dalla famiglia, dal medico e dal personale, e viene distribuito agli insegnanti. Quella scena può capitare, e la tua preoccupazione è reale. Un banco sicuro in mezzo ai compagni, lontano da termosifoni, armadi, vetri e oggetti rigidi e facile da raggiungere per gli adulti, permette di preparare la risposta prima, così che in quel momento non si debba decidere se e dove spostarlo.",
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          }
+        ]
+      }
+    ],
+    "realisation_failed_turns": [
+      7
+    ],
+    "own_unrealised_turns": [],
+    "unrealised_turns": [],
+    "agent_commit": "f833de481476e4fa3fda2abd82b4daa7e4c42d9b",
+    "agent_dirty": false,
+    "provenance": {
+      "narrator_model": "qwen/qwen3.8-27b",
+      "narrator_reasoning": "high",
+      "embedder_model": "text-embedding-embeddinggemma-300m",
+      "annotator": {
+        "mode": "local",
+        "device": "cuda",
+        "checkpoint_sha256": "e861de27809e131f6ea85bea43e399232a5275634965db3a80ac0acc1051f99e"
+      },
+      "annotator_checkpoint_sha256": "e861de27809e131f6ea85bea43e399232a5275634965db3a80ac0acc1051f99e",
+      "special_commit": "87b9b67ea550525f7441014fdb7607441c65e69b",
+      "packages": {
+        "Jinja2": "3.1.6",
+        "MarkupSafe": "3.0.3",
+        "PyJWT": "2.13.0",
+        "PyMuPDF": "1.27.2.2",
+        "PyYAML": "6.0.3",
+        "Pygments": "2.20.0",
+        "annotated-doc": "0.0.4",
+        "annotated-types": "0.7.0",
+        "anyio": "4.13.0",
+        "beautifulsoup4": "4.14.3",
+        "blis": "1.3.3",
+        "blockbuster": "1.5.26",
+        "catalogue": "2.0.10",
+        "certifi": "2026.2.25",
+        "cffi": "2.0.0",
+        "charset-normalizer": "3.4.7",
+        "click": "8.3.2",
+        "cloudpathlib": "0.23.0",
+        "cloudpickle": "3.1.2",
+        "colorama": "0.4.6",
+        "coloredlogs": "15.0.1",
+        "comtypes": "1.4.16",
+        "confection": "1.3.3",
+        "contourpy": "1.3.3",
+        "coverage": "6.5.0",
+        "croniter": "6.2.2",
+        "cryptography": "49.0.0",
+        "cycler": "0.12.1",
+        "cymem": "2.0.13",
+        "defusedxml": "0.7.1",
+        "distro": "1.9.0",
+        "en_core_web_sm": "3.8.0",
+        "fastapi": "0.136.1",
+        "filelock": "3.29.0",
+        "fimsim": "0.1.0",
+        "flatbuffers": "25.12.19",
+        "fonttools": "4.62.1",
+        "forbiddenfruit": "0.1.4",
+        "fsspec": "2026.4.0",
+        "git-filter-repo": "2.47.0",
+        "googleapis-common-protos": "1.75.0",
+        "grpcio": "1.80.0",
+        "grpcio-health-checking": "1.80.0",
+        "grpcio-tools": "1.80.0",
+        "h11": "0.16.0",
+        "hf-xet": "1.5.0",
+        "httpcore": "1.0.9",
+        "httptools": "0.7.1",
+        "httpx": "0.28.1",
+        "huggingface_hub": "1.15.0",
+        "humanfriendly": "10.0",
+        "idna": "3.11",
+        "importlib_metadata": "8.7.1",
+        "iniconfig": "2.3.0",
+        "irrCAC": "0.4.4",
+        "it_core_news_lg": "3.8.0",
+        "jiter": "0.14.0",
+        "joblib": "1.5.3",
+        "jsonpatch": "1.33",
+        "jsonpointer": "3.1.1",
+        "jsonschema_rs": "0.44.1",
+        "kiwisolver": "1.5.0",
+        "krippendorff": "0.8.2",
+        "langchain-core": "1.4.7",
+        "langchain-protocol": "0.0.17",
+        "langgraph": "1.2.5",
+        "langgraph-api": "0.10.0",
+        "langgraph-checkpoint": "4.1.1",
+        "langgraph-cli": "0.4.29",
+        "langgraph-prebuilt": "1.1.0",
+        "langgraph-runtime-inmem": "0.30.0",
+        "langgraph-sdk": "0.4.2",
+        "langsmith": "0.8.15",
+        "lxml": "6.0.3",
+        "magika": "0.6.3",
+        "markdown-it-py": "4.0.0",
+        "markdownify": "1.2.2",
+        "markitdown": "0.1.5",
+        "matplotlib": "3.10.8",
+        "mdurl": "0.1.2",
+        "meaning-construction": "0.0.1",
+        "mpmath": "1.3.0",
+        "murmurhash": "1.0.15",
+        "neo4j": "6.1.0",
+        "networkx": "3.6.1",
+        "numpy": "1.26.4",
+        "onnxruntime": "1.20.1",
+        "openai": "2.31.0",
+        "opentelemetry-api": "1.37.0",
+        "opentelemetry-exporter-otlp-proto-common": "1.37.0",
+        "opentelemetry-exporter-otlp-proto-http": "1.37.0",
+        "opentelemetry-exporter-prometheus": "0.58b0",
+        "opentelemetry-proto": "1.37.0",
+        "opentelemetry-sdk": "1.37.0",
+        "opentelemetry-semantic-conventions": "0.58b0",
+        "orjson": "3.11.9",
+        "ormsgpack": "1.12.2",
+        "packaging": "26.0",
+        "pandas": "2.3.3",
+        "pathspec": "1.1.1",
+        "pillow": "12.2.0",
+        "pip": "25.1.1",
+        "pluggy": "1.6.0",
+        "preshed": "3.0.13",
+        "prometheus_client": "0.25.0",
+        "protobuf": "6.33.6",
+        "py-spy": "0.4.2",
+        "pyAgrum": "2.3.2",
+        "py_trees": "2.4.0",
+        "pycparser": "3.0",
+        "pydantic": "2.12.5",
+        "pydantic_core": "2.41.5",
+        "pydot": "4.0.1",
+        "pyflakes": "4.0.2",
+        "pyparsing": "3.3.2",
+        "pypdf": "6.10.0",
+        "pyreadline3": "3.5.4",
+        "pyswip": "0.3.3",
+        "pytest": "9.0.3",
+        "python-dateutil": "2.9.0.post0",
+        "python-docx": "1.2.0",
+        "python-dotenv": "1.2.2",
+        "python-pptx": "1.0.2",
+        "pytz": "2026.1.post1",
+        "pywin32": "311",
+        "regex": "2026.5.9",
+        "requests": "2.33.1",
+        "requests-toolbelt": "1.0.0",
+        "rich": "15.0.0",
+        "safetensors": "0.7.0",
+        "scikit-learn": "1.8.0",
+        "scipy": "1.12.0",
+        "seaborn": "0.13.2",
+        "setuptools": "82.0.1",
+        "shellingham": "1.5.4",
+        "six": "1.17.0",
+        "smart_open": "7.5.1",
+        "sniffio": "1.3.1",
+        "soupsieve": "2.8.3",
+        "spacy": "3.8.14",
+        "spacy-legacy": "3.0.12",
+        "spacy-loggers": "1.0.5",
+        "srsly": "2.5.3",
+        "sse-starlette": "3.3.4",
+        "starlette": "1.3.1",
+        "structlog": "25.5.0",
+        "sympy": "1.13.1",
+        "tenacity": "9.1.4",
+        "thinc": "8.3.13",
+        "threadpoolctl": "3.6.0",
+        "tokenizers": "0.22.2",
+        "torch": "2.6.0+cu124",
+        "tqdm": "4.67.3",
+        "transformers": "5.5.1",
+        "truststore": "0.10.4",
+        "typer": "0.24.1",
+        "typing-inspection": "0.4.2",
+        "typing_extensions": "4.15.0",
+        "tzdata": "2026.1",
+        "urllib3": "2.6.3",
+        "uuid_utils": "0.16.0",
+        "uvicorn": "0.47.0",
+        "wasabi": "1.1.3",
+        "watchfiles": "1.1.1",
+        "weasel": "1.0.0",
+        "websockets": "15.0.1",
+        "wrapt": "2.1.2",
+        "xlsxwriter": "3.2.9",
+        "xxhash": "3.7.0",
+        "zipp": "4.1.0",
+        "zstandard": "0.25.0"
+      }
+    },
+    "group": {
+      "arm": "combined",
+      "role": "stigma"
+    },
+    "shard": 4,
+    "started": "2026-12-08T10:54:21Z",
+    "ended": "2026-12-08T11:02:08Z",
+    "usage": [
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 6277,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 6184,
+        "output_tokens": 165,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 3899,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 3994,
+        "rate_limit_waits": []
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 8295,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 379,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 6633,
+        "cached_input_tokens": 6184,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 252,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2909,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 280,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 3543,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 3438,
+        "rate_limit_waits": [
+          16.0,
+          16.0,
+          4.0,
+          25.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 8301,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 639,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 7032,
+        "cached_input_tokens": 6184,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1099,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2900,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 280,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4500,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 3292,
+        "rate_limit_waits": []
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 9281,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 472,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 7540,
+        "cached_input_tokens": 6184,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 253,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2940,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 233,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 5428,
+        "cached_input_tokens": null,
+        "cache_write_input_tokens": null,
+        "output_tokens": 6233,
+        "rate_limit_waits": []
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 9601,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 715,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 5491,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 12141,
+        "rate_limit_waits": [
+          10.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 9691,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 665,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 8006,
+        "cached_input_tokens": 6184,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 213,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2892,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 198,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 5591,
+        "cached_input_tokens": null,
+        "cache_write_input_tokens": null,
+        "output_tokens": 9510,
+        "rate_limit_waits": [
+          2.0,
+          24.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 10322,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 771,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 8524,
+        "cached_input_tokens": 6184,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 262,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 3033,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 206,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 5563,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 5383,
+        "rate_limit_waits": []
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 10658,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 831,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 8988,
+        "cached_input_tokens": 6184,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 226,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2894,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 206,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4883,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 10158,
+        "rate_limit_waits": [
+          1.0,
+          1.0,
+          2.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 11267,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 740,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 9385,
+        "cached_input_tokens": 6184,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 247,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2884,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 197,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 5603,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 10952,
+        "rate_limit_waits": []
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 11730,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 997,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 5679,
+        "cached_input_tokens": null,
+        "cache_write_input_tokens": null,
+        "output_tokens": 6769,
+        "rate_limit_waits": []
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 11770,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 793,
+        "rate_limit_waits": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "persona": "n1e0o0a0c0_stig_comunicativa",
+  "seed": 4,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Antonio.",
+      "agent_response": "Piacere di conoscerti, Antonio. Ora che ci siamo, dimmi: qual è la situazione che ti sta più a cuore in questo momento, o c’è un dubbio specifico su cui vorresti che ci concentrassimo insieme?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "Guarda, c'è una cosa che mi preoccupa. Ho un ragazzo con epilessia in classe e... non so, mi chiedo se sia giusto parlarne apertamente con gli altri. Voglio dire, è una cosa sua, privata. Se ne parlo e poi succede qualcosa, magari lo metto in imbarazzo o peggio.",
+      "agent_response": "Antonio, capisco che questo dubbio ti pesi. Per aiutarti a ragionare meglio, mi chiedo: qual è la ragione precisa per cui temi che parlarne apertamente possa causargli imbarazzo o problemi?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "elicit_why",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "elicit_why"
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "Beh, non lo so... è una malattia, no? Se gli altri lo sanno, magari lo guardano diversamente, lo compatiscono. E se poi ha una crisi davanti a tutti, diventa un casino. Meglio evitare, no?",
+      "agent_response": "Antonio, è vero che la paura di un evento imprevisto può generare ansia, ma il modo in cui la classe reagisce dipende strettamente da quanto è stata preparata. Se i tuoi colleghi e gli altri alunni hanno una formazione adeguata sulla gestione delle crisi e sul rispetto della privacy, la reazione non sarà di stupore o imbarazzo, ma di calma e supporto concreto. In questo modo, il ragazzo non si sentirà esposto o giudicato, perché chi gli sta accanto saprà esattamente come agire per proteggerlo e aiutarlo, trasformando un momento di difficoltà in un'occasione di coesione e sicurezza per tutti.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(7613212)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "Sì, ma tu dici formazione, preparazione... e se poi non funziona? Se qualcuno si spaventa lo stesso, se i genitori degli altri si arrabbiano perché non gli avevo detto niente prima? Mi sembra rischioso parlarne così apertamente. Non è meglio tenerlo riservato, gestirlo in modo discreto?",
+      "agent_response": "Capisco la tua ansia, Antonio, ma la paura che i genitori reagiscano male o che la classe si spaventi cambia radicalmente se interviene un adulto formato. La presenza di un insegnante o di un operatore che conosce la procedura corretta e ha ricevuto un’adeguata formazione agisce come mediatore: trasforma il panico iniziale in una risposta calma e competente, evitando che l’evento diventi un momento di stigma. Non si tratta di nascondere la realtà, ma di garantire che chi è lì sappia esattamente cosa fare, così il ragazzo non resta solo con la sua condizione, ma è protetto da una rete di supporto attiva e informata.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "Ma io non sono formato, Alice. E non so se gli altri lo sono. Se succede qualcosa e io non so cosa fare, diventa un disastro. E i genitori degli altri ragazzi... se scoprono che c'è un rischio e non gli ho detto niente, mi fanno causa. Non è più semplice evitare tutto questo e non parlarne?",
+      "agent_response": "Antonio, la paura di non sapere cosa fare in un momento critico è comprensibile, ma nascondere la situazione non elimina il rischio, anzi lo aumenta perché isola l'alunno e toglie supporto a chi gli sta accanto. La vera differenza la fa la presenza di un adulto formato: quando c'è qualcuno che conosce le procedure e sa come agire, la reazione della classe passa dal panico alla calma, e i genitori vedono una gestione competente anziché un'omissione. Non devi sapere tutto tu da solo: si può attivare una rete di supporto tra docenti e personale scolastico che si prepara insieme, così l'alunno non resta escluso o in disparte, ma partecipa alla vita di classe protetto da una rete attiva e informata. Che ne dici di vedere insieme come potremmo coinvolgere i colleghi per costruire questa sicurezza?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "Sì, ma intanto? Intanto che si organizza questa rete, che si fa la formazione... se succede qualcosa domani, chi risponde? E poi, se ne parlo con i genitori degli altri, magari si preoccupano, vogliono che lo tenga separato o che faccia cose diverse. Non è che evitando di dirlo proteggo tutti, compreso lui?",
+      "agent_response": "Antonio, capisco la tua paura di vedere i genitori degli altri preoccuparsi o chiedere la separazione, ma questo esito non è inevitabile. La chiave sta nel fatto che, se la classe e le famiglie sono state informate e coinvolte in modo competente, la reazione sarà di supporto e non di allarme. Parlarne apertamente, con il consenso dei genitori dell'alunno, permette di prevenire i malintesi e mostra che si sta agendo con trasparenza e competenza, rendendo la richiesta di esclusione infondata perché la situazione è già gestita in sicurezza.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": true,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(7613212)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 6,
+      "utterance": "Ma se i genitori degli altri si spaventano lo stesso? Se dicono che non vogliono correre rischi? Io capisco che tu dica che la reazione sarà di supporto, ma non ne sono sicuro. E se poi qualcuno si fa male durante una crisi, anche solo per caso? Non posso garantire che vada tutto bene, e se non parlo della cosa almeno evito che si crei il panico prima ancora che succeda qualcosa.",
+      "agent_response": "Antonio, proviamo a costruire insieme uno scenario per capire meglio. Supponiamo che, nonostante tutte le precauzioni e la presenza di un adulto formato, durante una crisi un compagno si faccia male in modo serio e grave, esattamente come temi. In quel caso specifico, manterresti la tua posizione e saresti d'accordo nel non parlare della condizione dell'alunno per evitare il panico, o rivedresti la tua scelta?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "probe",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "probe"
+      }
+    },
+    {
+      "turn": 7,
+      "utterance": "Beh, se succedesse davvero una cosa così grave... allora sì, forse bisognerebbe parlarne per forza, no? Ma è proprio questo il punto: voglio evitare che si arrivi a quello. Se non ne parlo adesso, magari non succede niente e tutti stanno tranquilli. È più sicuro così.",
+      "agent_response": "Antonio, la tua logica è chiara: stai cercando di azzerare il rischio nascondendo la variabile. Ma proviamo a girare la scena: supponiamo che, proprio perché non hai parlato, un evento grave e imprevisto si verifichi e metta in pericolo reale la sicurezza di tutti, esattamente come temi. In quel momento critico, la classe e i genitori si troverebbero di fronte a un vuoto di informazioni totale, con l'alunno isolato e senza un piano condiviso. A quelle condizioni, con il danno già fatto e la fiducia perduta, manterresti la scelta di aver taciuto per evitare il panico, o ammetteresti che la trasparenza avrebbe potuto cambiare l'esito?",
+      "features": {
+        "anticipatory": true,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": true,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "probe",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "probe"
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-4-5",
+    "prompt_sha": "91c5e333a7f9",
+    "opening_sha": "3d4cacd63387",
+    "errors": [],
+    "refused": false
+  }
+}

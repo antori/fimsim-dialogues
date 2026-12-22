@@ -1,0 +1,262 @@
+{
+  "persona": "n1e1o0a0c1_stig_comunicativa",
+  "seed": 1,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Ciao Alice, sono Carla. Guarda, ho appena finito il MOOC e devo dirti che mi ha fatto riflettere parecchio. Ci sono un sacco di cose che vorrei chiarire, soprattutto su come gestire certe situazioni in classe. Sai, ho sempre pensato che parlare apertamente dell'epilessia potesse creare problemi, tipo mettere in imbarazzo il ragazzo o spaventare gli altri genitori. Ma forse mi sbaglio, non lo so. Comunque sono qui proprio per capire meglio, quindi dimmi pure da dove vuoi iniziare.",
+      "agent_response": "Carla, è bellissimo sentire che il corso ti ha fatto riflettere, e ti assicuro che non stai sbagliando: il tuo dubbio è molto comune. In realtà, i dati ci mostrano che parlare apertamente dell'epilessia aiuta a ridurre i pregiudizi e la discriminazione, e che nascondere la condizione spesso peggiora il benessere della persona. Inoltre, le difficoltà scolastiche nascono proprio dagli atteggiamenti non idonei di chi sta intorno al ragazzo, non dalla malattia in sé. Dimmi, qual è la situazione specifica in classe che ti preoccupa di più?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "Sì, capisco quello che dici sui dati, ma guarda, io ho un caso concreto in classe e lì le cose si complicano. C'è un ragazzo con epilessia e io sono davvero convinta che parlarne apertamente con la classe o con le altre famiglie potrebbe creare un casino enorme. Primo, i genitori degli altri ragazzi potrebbero allarmarsi inutilmente e iniziare a fare pressioni. Secondo, il ragazzo stesso potrebbe sentirsi esposto, etichettato, diverso dagli altri. Terzo, se dovesse avere una crisi davanti a tutti, sarebbe un'esperienza traumatica per l'intera classe, non credi? Io penso che sia meglio gestire la cosa con discrezione, magari informare solo me e il personale necessario, senza coinvolgere tutti. È una forma di protezione per lui, non di discriminazione. Tu cosa ne pensi davvero?",
+      "agent_response": "Carla, capisco che tu stia cercando di proteggerlo, ma la discrezione totale non è sempre la strada migliore per evitarne il disagio. Il fattore che cambia davvero le cose è la presenza di adulti formati e la preparazione della classe: quando chi è presente sa come reagire, la paura si trasforma in gestione e il rischio di un’esperienza traumatica per tutti diminuisce notevolmente. Invece di nascondere la sua condizione, che cosa ne pensi di organizzare un piccolo momento di informazione con i compagni, così che il ragazzo non si senta isolato e il gruppo sappia come sostenerlo?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "Mah, Alice, io non sono convinta per niente. Tu parli di formazione e preparazione, ma intanto che succede? Primo, chi mi garantisce che i compagni reagiranno bene e non lo prenderanno in giro o lo tratteranno come un alieno? Secondo, e se i genitori degli altri ragazzi vengono a sapere e iniziano a protestare dicendo che non vogliono i loro figli esposti a situazioni del genere? Terzo, anche ammesso che la classe sia preparata, se succede una crisi davanti a tutti resta comunque un evento che potrebbe segnare il ragazzo per sempre, farlo sentire umiliato. Non mi stai dando garanzie concrete, mi stai solo dicendo che 'potrebbe andare bene'. Io invece voglio certezze: protocolli scritti, responsabilità chiare, e soprattutto la sicurezza che non si crei un danno peggiore. Finché non ho tutto questo nero su bianco, preferisco mantenere la massima riservatezza. Non ti sembra più prudente?",
+      "agent_response": "Carla, capisco la tua esigenza di avere garanzie chiare, ma la sicurezza non nasce da un muro di silenzio, bensì da una preparazione concreta che cambia il modo in cui reagiscono gli altri. Quando il personale scolastico è formato per gestire la crisi con competenza tecnica e, allo stesso tempo, sa fungere da specchio emotivo per gli alunni, l'evento smette di essere un trauma collettivo e diventa una situazione gestita con calma. Non si tratta di scommettere sulla buona volontà dei compagni, ma di garantire che chi è presente sappia esattamente cosa fare, trasformando la paura in azione protettiva. Che ne dici di verificare insieme quali specifiche competenze tecniche e emotive possiamo attivare per rendere la classe un ambiente sicuro per tutti?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "Alice, mi stai dicendo belle parole, ma io ho bisogno di fatti concreti, non di teorie. Primo, chi forma il personale e quando? Secondo, quali sono esattamente queste competenze tecniche che dovrebbero avere e come faccio a verificare che le abbiano davvero acquisite? Terzo, tu continui a dire che l'evento 'smette di essere un trauma', ma io non ci credo: vedere un compagno in crisi epilettica resta comunque uno shock, formazione o no. E quarto, il punto vero è un altro: perché devo esporre questo ragazzo al rischio di essere visto in quello stato dai suoi compagni? Anche se tutti sanno reagire perfettamente, lui si sentirà comunque osservato, giudicato, diverso. La privacy non conta niente? Io continuo a pensare che tenerlo riservato sia la scelta più rispettosa nei suoi confronti, e finché non mi dimostri il contrario con prove concrete e non solo con buone intenzioni, resto della mia idea. Allora, queste prove ce le hai?",
+      "agent_response": "Carla, capisco perfettamente che tu cerchi certezze scritte, ma devo essere onesta con te: il contenuto del corso che ho a disposizione non contiene i dettagli operativi su chi forma il personale, quando e come si verificano le competenze, né protocolli specifici per la gestione delle crisi in classe. Per ottenere quelle garanzie concrete che ti servono, ti rimando direttamente al medico competente o agli specialisti di riferimento che possono guidarti nella stesura di un piano personalizzato e sicuro. Nel frattempo, possiamo continuare a ragionare insieme su come strutturare l'inclusione, sapendo però che le decisioni tecniche sulla salute e sulla sicurezza vanno lasciate in mani esperte.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "Ecco, vedi? Proprio questo è il punto! Tu mi dici di rivolgermi agli specialisti per avere garanzie concrete, e io sono d'accordissimo: voglio parlare col medico, voglio protocolli chiari, voglio sapere esattamente chi fa cosa e quando. Ma fino a quando non avrò tutto questo, fino a quando non avrò nero su bianco le procedure e le responsabilità, io non posso permettermi di parlare apertamente dell'epilessia con la classe o con le famiglie. Sarebbe irresponsabile da parte mia esporre il ragazzo e gli altri senza avere prima tutte le garanzie necessarie. Quindi la mia posizione resta questa: massima riservatezza finché non arrivano le certezze che mi servono. E comunque, anche quando arriveranno, continuo a pensare che rendere pubblica la sua condizione significhi metterlo sotto i riflettori in un modo che potrebbe danneggiarlo. La discrezione è protezione, non discriminazione. O no?",
+      "agent_response": "Carla, la riservatezza assoluta non è l'unico modo per proteggere l'alunno, e spesso finisce per isolarlo proprio quando ha bisogno di sentirsi parte del gruppo. Il vero fattore che cambia la dinamica non è il silenzio, ma la presenza di adulti formati che sanno gestire l'evento con competenza, trasformando un potenziale trauma in una situazione controllata. Se il personale sa esattamente cosa fare e come supportare emotivamente i compagni, il ragazzo non si ritrova solo sotto i riflettori, ma sostenuto da un ambiente preparato a reagire con calma. Che ne pensi di concentrarci su come costruire questa rete di supporto concreto, mantenendo al centro la sua piena partecipazione alle attività di classe?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "Alice, ma tu continui a ripetere le stesse cose! Io ti ho chiesto garanzie concrete e tu mi hai detto che non le hai, che devo rivolgermi agli specialisti. Benissimo, lo farò. Ma intanto, mentre aspetto queste benedette garanzie, il ragazzo che fa? Sta lì esposto al rischio che succeda qualcosa davanti a tutti senza che nessuno sia davvero preparato? No, guarda, io non posso accettarlo. Primo, finché non ho la formazione adeguata e i protocolli chiari, non posso garantire che la classe reagisca con calma: potrebbero andare nel panico, e sarebbe un disastro per tutti. Secondo, tu parli di 'rete di supporto', ma una rete si costruisce con tempo, risorse, persone formate, non con le chiacchiere. Terzo, e questo è il punto cruciale: anche con tutta la preparazione del mondo, vedere un compagno in crisi resta un evento scioccante, e io non voglio essere responsabile di aver esposto quel ragazzo a quell'umiliazione. Quindi sì, la discrezione resta la mia scelta finché non avrò tutto quello che serve. È così sbagliato voler proteggere un ragazzo?",
+      "agent_response": "Carla, capisco la paura che il panico dei compagni possa trasformare l’evento in un’umiliazione per il ragazzo, ma non è il silenzio a neutralizzare questo rischio, bensì la presenza di un adulto formato che sa gestire la situazione con competenza. Quando chi è lì sa esattamente cosa fare e come rassicurare il gruppo, la paura si dissolve e l’evento perde la sua carica di shock, permettendo al ragazzo di restare al centro della classe senza sentirsi giudicato. Non si tratta di esporlo al giudizio, ma di avere una figura di riferimento pronta ad agire, così che la sua partecipazione sia protetta dalla competenza di chi lo affianca. Che ne dici di immaginare insieme come questa presenza adulta possa creare uno scudo di sicurezza attorno a lui, permettendogli di vivere la scuola come tutti gli altri?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 6,
+      "utterance": "Ma Alice, sei tu che non mi ascolti! Io ti sto dicendo che ADESSO, in questo momento, quella figura adulta formata NON C'È! Tu mi hai appena detto che non hai i dettagli su chi forma, quando e come, e che devo rivolgermi agli specialisti. Benissimo, lo farò, ma ci vorrà tempo! E nel frattempo? Nel frattempo io dovrei far finta di niente e lasciare che si parli apertamente della sua epilessia sperando che vada tutto bene? No, assolutamente no. Primo, finché non avrò quella formazione, io NON sono quella figura competente che dici tu, quindi non posso garantire niente. Secondo, anche quando sarò formata, resta il fatto che una crisi davanti ai compagni è un evento che segna, che crea imbarazzo, che lo mette in una posizione di vulnerabilità estrema. Terzo, tu continui a parlare di 'scudo di sicurezza' e 'vivere la scuola come tutti gli altri', ma io vedo la realtà: un ragazzo che potrebbe essere esposto, giudicato, compatito. La discrezione lo protegge da tutto questo. Perché ti ostini a non capirlo?",
+      "agent_response": "Carla, hai perfettamente ragione: in questo preciso istante non c'è ancora un adulto formato presente, e la tua preoccupazione per il vuoto di competenze è fondata. Tuttavia, il rischio che il ragazzo venga esposto al giudizio o che la classe cada nel panico non dipende dall'assenza di una certificazione scritta, ma dal fatto che tu, in quanto insegnante, puoi già attivare da subito quella funzione mediatrice. La tua presenza attenta e la tua capacità di gestire emotivamente il gruppo cambiano immediatamente la dinamica: non è necessario aspettare che arrivi un esperto esterno per proteggere la sua dignità, perché è il tuo ruolo di guida a impedire che l'evento diventi uno stigma. La discrezione non serve a nasconderlo, ma la tua azione concreta di mediazione serve a prepararlo e i compagni a viverlo con normalità, garantendogli così la piena partecipazione senza che debba sentirsi diverso.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": true,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 7,
+      "utterance": "Alice, ma scusa, adesso mi stai dicendo che IO devo fare da mediatrice, che IO posso già attivare questa funzione protettiva, ma due minuti fa mi hai detto che servono adulti FORMATI con competenze tecniche ed emotive specifiche! Allora deciditi: o serve formazione specialistica o basta la mia buona volontà? Perché se mi stai dicendo che posso arrangiarmi con quello che ho, allora mi stai chiedendo di improvvisare su una cosa troppo seria. Primo, io NON ho le competenze per gestire una crisi epilettica, e se succede qualcosa mentre tutti guardano, sarò io la prima a non sapere cosa fare. Secondo, tu dici che la mia presenza impedisce lo stigma, ma come faccio a impedirlo se i compagni vedono il loro amico in uno stato di vulnerabilità estrema? Anche se io resto calma, loro potrebbero comunque spaventarsi, e il danno è fatto. Terzo, e questo è fondamentale: perché devo rischiare di esporre quel ragazzo a un'umiliazione pubblica quando posso evitarlo semplicemente mantenendo la riservatezza? Non è protezione questa? Spiegami dove sbaglio, davvero.",
+      "agent_response": "Carla, la tua onestà su ciò che non sai fare è la base per costruire una rete solida, non un ostacolo. Il punto non è che tu debba improvvisare le tecniche mediche, ma che la tua presenza attenta possa orientare i compagni verso la calma, mentre le competenze tecniche vengono effettivamente delegate a chi le possiede o a chi le acquisirà. La paura del giudizio non nasce dal fatto che l'evento avvenga, ma dal modo in cui il gruppo viene guidato a viverlo: se gli studenti vedono che l'insegnante gestisce la situazione con serenità e senza allarmismo, l'impatto emotivo si riduce drasticamente, evitando che il ragazzo diventi un oggetto di curiosità o pietà. Invece di nascondere la sua presenza per timore delle reazioni, possiamo pensare insieme a come strutturare un ambiente in cui la sua partecipazione sia normale e protetta, così che la classe impari a reagire con empatia e non con stupore.",
+      "features": {
+        "anticipatory": true,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-4-5",
+    "prompt_sha": "4fc07c0fa8c9",
+    "opening_sha": "3d4cacd63387",
+    "errors": [],
+    "refused": false
+  }
+}

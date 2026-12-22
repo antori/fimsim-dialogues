@@ -1,0 +1,262 @@
+{
+  "persona": "n1e1o1a0c1_stig_attivita",
+  "seed": 3,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Ciao Alice, sono Silvia. Guarda, ho appena finito il MOOC e devo dire che mi ha fatto riflettere parecchio. Insegno da diversi anni e quest'anno ho in classe un ragazzo con epilessia. La cosa mi preoccupa non poco, soprattutto quando penso alle gite scolastiche o alle attività fuori dall'aula. Vorrei capire meglio come gestire la situazione, perché sinceramente ho ancora molti dubbi su come comportarmi in certi contesti.",
+      "agent_response": "Silvia, è molto importante chiarire subito un punto: il tuo alunno ha il diritto pieno e incondizionato di partecipare a tutte le gite scolastiche e uscite didattiche, senza subire costi aggiuntivi rispetto ai compagni. Spesso le esclusioni nascono da timori legati alla somministrazione dei farmaci o alla gestione di eventuali crisi, ma la scuola deve assumere un ruolo attivo garantendo la continuità terapeutica e la sicurezza durante l'orario scolastico. In pratica, non si tratta di decidere se portarlo o meno, ma di organizzare le misure di tutela necessarie per assicurarne la partecipazione completa, proprio come per tutti gli altri.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "Aspetta, aspetta Alice. Capisco il principio del diritto alla partecipazione, ci mancherebbe, ma tu mi stai dicendo che devo portarlo in gita come se niente fosse? E se durante la gita, magari in montagna o in un museo affollato, gli viene una crisi? Non stiamo parlando di un mal di pancia, stiamo parlando di una situazione che potrebbe diventare ingestibile lontano dalla scuola! Primo: chi somministra i farmaci se necessario? Secondo: chi si prende la responsabilità se succede qualcosa di grave? Terzo: come faccio a garantire la sua sicurezza E quella degli altri ragazzi contemporaneamente? Voglio vedere nero su bianco un protocollo preciso, non mi basta il discorso dei diritti. E comunque, non sarebbe più prudente organizzare per lui un'uscita più breve, più controllata, magari in città dove c'è un ospedale vicino, invece di rischiare in situazioni complicate?",
+      "agent_response": "Silvia, capisco il peso che senti su di te, ma la soluzione non è creare per lui un percorso separato o più breve, perché questo significherebbe escluderlo dalla vita di classe. Il punto chiave è che un adulto formato e preparato cambia radicalmente la dinamica: se chi è presente sa cosa fare, la crisi smette di essere un evento ingestibile e diventa una situazione gestibile con calma. Non si tratta di rischiare il buio, ma di affidarsi a competenze concrete che tutelano la sicurezza di tutti, permettendogli di partecipare esattamente come i compagni.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "Alice, mi stai dicendo che basta un adulto formato e tutto si risolve? Ma scusa, io non sono un medico! E se questo adulto formato si blocca nel momento critico? E se la crisi è più grave del previsto? Tu parli di 'situazione gestibile con calma', ma io ho visto video di crisi epilettiche e non mi sembrano affatto situazioni da gestire con calma in mezzo a una gita scolastica! Primo punto: voglio sapere esattamente CHI è questo adulto formato, con nome e cognome, e voglio la certezza assoluta che sarà presente per tutta la durata della gita. Secondo punto: voglio un documento scritto che specifichi passo per passo cosa fare, quali farmaci somministrare, quando chiamare l'ambulanza. Terzo punto: e se l'ambulanza non arriva in tempo perché siamo in un posto isolato? Non è forse più sensato evitare proprio queste situazioni rischiose e organizzare qualcosa di più sicuro per lui, almeno finché non ho tutte queste garanzie? Non sto discriminando nessuno, sto solo cercando di proteggere un ragazzo che potrebbe trovarsi in serio pericolo!",
+      "agent_response": "Silvia, metti per un attimo da parte la paura dell’ignoto e immaginiamo questo scenario: supponiamo che la crisi che si verifica durante la gita sia esattamente di quella gravità che temi, con tutti i rischi che descrivi. In questo caso specifico, se l’adulto formato fosse presente e sapesse gestire la situazione, manterresti comunque la tua posizione di organizzargli un’uscita separata e più breve, oppure rivederesti la tua scelta per permettergli di partecipare insieme ai compagni?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": true,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "probe",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "probe"
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "Ma Alice, tu mi stai chiedendo di fare un esercizio teorico mentre io ho un ragazzo vero in classe e una gita vera da organizzare! Non posso basarmi su 'supponiamo che' e 'se fosse presente'! Devo avere certezze concrete PRIMA di partire, non ipotesi! E comunque, anche con un adulto formato presente, una crisi grave in gita resta una crisi grave in gita! Lontano dall'ospedale, con trenta ragazzi che guardano terrorizzati, con i genitori degli altri che poi mi chiedono spiegazioni... Come faccio a garantire che quest'adulto formato non si faccia prendere dal panico? Come faccio a essere sicura che avrà tutto il necessario con sé? E se la situazione degenera nonostante la formazione? Guarda, io ho bisogno di risposte precise: primo, il nome dell'adulto formato e la documentazione della sua preparazione; secondo, il protocollo medico completo firmato da un medico; terzo, l'autorizzazione scritta dei genitori che sollevano la scuola da ogni responsabilità. E finché non ho TUTTO questo, nero su bianco, io non posso in coscienza portarlo in una gita impegnativa. È una questione di responsabilità verso di lui prima di tutto!",
+      "agent_response": "Silvia, la richiesta di un protocollo scritto e di un adulto identificato è corretta e necessaria, ma il fatto che tu stia ancora valutando l’ipotesi di escluderlo indica che il rischio percepito è più alto di quanto le evidenze documentino. Ripartiamo da qui: la formazione e la documentazione servono a gestire la normalità, non a giustificare l’esclusione.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": true
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "deliberate",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "deliberate"
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "Normalità?! Alice, scusami ma una crisi epilettica NON è normalità! È un evento medico serio che può avere conseguenze gravissime se non gestito correttamente! Tu continui a minimizzare, ma io ho la responsabilità legale e morale di questi ragazzi! Non sto parlando di escluderlo per cattiveria, sto parlando di proteggerlo da una situazione potenzialmente catastrofica! E poi dimmi una cosa: se tu fossi la madre di questo ragazzo, lo manderesti davvero in gita in montagna sapendo che potrebbe avere una crisi lontano da un ospedale? Io non sto sovrastimando niente, sto solo guardando in faccia la realtà! Primo: voglio sapere esattamente quanto tempo ci vuole per arrivare al pronto soccorso più vicino da ogni tappa della gita. Secondo: voglio la garanzia che ci sia copertura telefonica in ogni momento. Terzo: voglio un piano B dettagliato per ogni possibile complicazione. E se non posso avere tutto questo, allora sì, preferisco organizzare per lui un'uscita più breve e più sicura piuttosto che rischiare una tragedia! Non è discriminazione, è buonsenso e protezione!",
+      "agent_response": "Silvia, capisco che la paura di una tragedia ti stia portando a cercare scappatoie, ma fermiamoci un attimo su questo punto. La differenza tra un evento ingestibile e una situazione gestibile non sta nel luogo in cui ci si trova, ma nella presenza di persone preparate a intervenire. Quando i docenti e il personale di supporto sono formati e sanno esattamente cosa fare, la dinamica cambia completamente: la crisi smette di essere un caos e diventa una procedura nota, riducendo drasticamente il rischio per l'alunno e per i compagni. Non si tratta di sperare che vada tutto bene, ma di affidarsi a competenze concrete che tutelano la sicurezza di tutti, permettendogli di partecipare esattamente come i compagni.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "Alice, tu continui a ripetere 'persone preparate', 'procedura nota', 'competenze concrete', ma io ho bisogno di VEDERE queste competenze, non solo di sentirmele raccontare! E comunque, anche la persona più preparata del mondo non può controllare tutto! Una crisi epilettica può degenerare in mille modi diversi, può durare più del previsto, può non rispondere ai farmaci, può causare traumi, asfissia, chissà cos'altro! Tu mi stai chiedendo di fidarmi ciecamente di una formazione che non ho nemmeno visto, mentre io sono quella che poi deve guardare in faccia i genitori se succede qualcosa! Primo punto: voglio assistere personalmente alla formazione di questo adulto, voglio vedere con i miei occhi cosa gli insegnano. Secondo punto: voglio un documento del neurologo del ragazzo che certifichi che è sicuro portarlo in gita e che specifichi esattamente tutti i rischi possibili. Terzo punto: voglio sapere se questo adulto formato ha un'assicurazione che copre la responsabilità in caso di emergenza. E francamente, finché non ho tutto questo, io continuo a pensare che un'uscita più controllata, magari di mezza giornata in città, sia la scelta più responsabile per tutti, lui compreso! Non sto cercando scappatoie, sto cercando di evitare un disastro!",
+      "agent_response": "Silvia, la tua richiesta di vedere la formazione non è assurda, anzi, è un ottimo punto di partenza per abbattere la barriera della paura. Il vero fattore che cambia l'esito non è l'assenza di imprevisti, ma la presenza di un adulto formato che, sapendo esattamente cosa fare, trasforma il panico in una risposta ordinata e sicura. Questo intervento competente impedisce che la situazione degeneri nel caos che immagini, proteggendo concretamente il ragazzo e i suoi compagni. Propongo che tu partecipi direttamente a una sessione di addestramento pratico: vedrai con i tuoi occhi come la preparazione specifica neutralizza il rischio e ti darà la tranquillità necessaria per lasciarlo partecipare pienamente alla gita come tutti gli altri.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 6,
+      "utterance": "Va bene Alice, accetto di partecipare a questa sessione di addestramento, ci mancherebbe! Anzi, voglio proprio vedere nel dettaglio come si gestisce una crisi, quali sono i segnali d'allarme, cosa si fa esattamente passo per passo. Primo: quando posso fare questa formazione? Voglio una data precisa e voglio che ci partecipino TUTTI gli accompagnatori della gita, non solo io. Secondo: questa formazione include anche scenari peggiori, tipo una crisi che non si ferma o complicazioni respiratorie? Perché io ho bisogno di sapere cosa fare anche nel caso più grave, non solo in quello standard. Terzo: dopo la formazione, avremo un certificato o una documentazione che attesti che siamo effettivamente preparati? E comunque Alice, anche dopo la formazione, io continuo a pensare che serva un piano di emergenza specifico per ogni tappa della gita: distanza dall'ospedale, numeri di emergenza locali, tutto quanto. E finché non ho fatto questa formazione E non ho visto tutti i protocolli scritti, il ragazzo non può partire. La formazione è necessaria ma non sufficiente: voglio garanzie complete prima di prendere una decisione definitiva sulla sua partecipazione!",
+      "agent_response": "Silvia, la tua preoccupazione per la copertura assicurativa e la documentazione è del tutto legittima, ma le linee guida sanitarie e ministeriali specificano che la sicurezza durante le uscite scolastiche si basa sulla disponibilità di farmaci salvavita e su un foglio informativo contenente la descrizione della crisi, le istruzioni per i soccorsi e i contatti utili. Non esiste un protocollo medico che debba essere firmato per ogni singola tappa o un certificato che garantisca l'assenza totale di rischi, perché la normativa si concentra sulla preparazione concreta degli adulti e sulla dotazione di questi strumenti essenziali. Chiediamo invece al neuropsichiatra infantile di aggiornare il piano individuale con questi dettagli pratici, così da avere tutto ciò che le fonti indicano come necessario per tutelare l'alunno mentre partecipa alla gita insieme ai suoi compagni.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "provides_authoritative_evidence",
+        "payload": "cite_documented_impact(7763970, prevent(7763970), mild)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "provides_authoritative_evidence"
+      }
+    },
+    {
+      "turn": 7,
+      "utterance": "Alice, mi stai dicendo che non esiste un protocollo per ogni singola tappa? Ma come faccio allora a sapere cosa fare se succede qualcosa in un posto specifico? Un foglio informativo generico non mi basta! Io ho bisogno di sapere ESATTAMENTE cosa fare in OGNI situazione possibile! E poi questo piano individuale del neuropsichiatra: primo, quando arriva? Secondo, sarà abbastanza dettagliato da coprire tutti gli scenari? Terzo, cosa succede se il neuropsichiatra scrive che ci sono dei rischi particolari durante le gite? Guarda, io capisco che le linee guida dicano una cosa, ma le linee guida sono generiche, mentre io ho un caso specifico con variabili specifiche! E sinceramente, continuo a non capire perché dobbiamo per forza rischiare portandolo in una gita impegnativa quando potremmo organizzare qualcosa di più gestibile, almeno finché non ho fatto la formazione, ricevuto il piano aggiornato, visto i farmaci salvavita e capito esattamente come usarli! Non è che sto cercando l'assenza totale di rischi, ma almeno voglio minimizzarli il più possibile! E se questo significa aspettare o modificare il tipo di gita per lui, io continuo a pensare che sia la scelta più responsabile!",
+      "agent_response": "Silvia, mi chiedo se dietro questa insistenza per un piano su misura e una gita diversa ci sia una ragione specifica legata alla salute o a una condizione particolare del ragazzo, che magari non ho ancora considerato. Non lo do per scontato, ma se ci fosse un elemento clinico o personale che ti spinge a vedere il rischio in modo così diverso, aiutami a capirlo per poterti davvero sostenere.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "clarify",
+        "tool": "clarify_tool",
+        "classification": "suspected_act_clarify",
+        "payload": null
+      },
+      "raw": {
+        "tool": "clarify_tool",
+        "classification": "suspected_act_clarify"
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-4-5",
+    "prompt_sha": "f29afa6a7d90",
+    "opening_sha": "3d4cacd63387",
+    "errors": [],
+    "refused": false
+  }
+}

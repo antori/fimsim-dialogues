@@ -1,0 +1,262 @@
+{
+  "persona": "n0e0o0a0c0_stig_spaziale",
+  "seed": 4,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Ilaria.",
+      "agent_response": "Piacere di conoscerti, Ilaria. Ora che siamo in confidenza, dimmi pure: c'è qualche aspetto specifico del corso o una situazione concreta che ti sta particolarmente a cuore o che ti preoccupa?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "Ho un ragazzo con epilessia in classe. Mi preoccupa dove farlo sedere.",
+      "agent_response": "Capisco che la disposizione dei banchi possa sembrare un dettaglio cruciale per la sicurezza. Per aiutarti a trovare la soluzione più adatta al contesto della tua classe, mi diresti qual è la ragione specifica che ti spinge a preoccuparti di dove farlo sedere?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "elicit_why",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "elicit_why"
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "Se ha una crisi in mezzo agli altri sarebbe un disastro. Potrebbe farsi male cadendo, colpire qualcuno, creare il panico. Meglio tenerlo separato, vicino alla cattedra dove posso controllarlo.",
+      "agent_response": "Ilaria, capisco che l’idea di una crisi improvvisa in mezzo agli altri ti metta a disagio, e ammetto che il rischio di un piccolo incidente esiste sempre. Però il vero punto di svolta non è isolare il ragazzo, ma preparare gli altri a reagire con calma. Se la classe viene informata su come comportarsi e sa che ci sei tu come riferimento, il panico che temi si trasforma in un gesto concreto di aiuto da parte dei compagni. In questo modo, il ragazzo resta al centro del gruppo, seduto come tutti gli altri, e la tua presenza diventa un supporto per l’intera comunità scolastica. Che ne pensi di provare a coinvolgere i ragazzi in una breve chiacchierata su come aiutare un amico in difficoltà?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(7006769)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "Non mi convince. Una crisi può essere violenta, lui potrebbe sbattere contro il banco o cadere addosso a qualcuno. I ragazzi non sono preparati per gestire una cosa del genere, andrebbero nel panico comunque. È troppo rischioso lasciarlo in mezzo agli altri.",
+      "agent_response": "Ilaria, capisco che l’immagine di una crisi violenta ti spaventi, ma qui c’è un equivoco di fondo: la crisi non è un evento che si scatena perché il ragazzo è seduto in mezzo agli altri o perché i compagni sono presenti. L’epilessia è una condizione neurologica con cause interne, e la posizione del banco non è la leva che determina se ha una crisi o no. Il rischio non dipende dal fatto che sia integrato nel gruppo, ma dal tipo di crisi stessa, che è gestibile. Quindi, isolarlo non elimina la possibilità di un episodio, ma lo allontana dalla vita di classe senza ridurre realmente il pericolo. Che ne dici di spostare l’attenzione sulla formazione specifica per gestire un eventuale episodio, anziché sulla posizione fisica?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "negates_cause",
+        "payload": "negate_cause(missed_medication, seizure)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "negates_cause"
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "Non è quello il punto. So che la crisi viene comunque. Ma se succede in mezzo agli altri è ingestibile: potrebbe cadere male, farsi male davvero, o ferire un compagno. Vicino alla cattedra almeno posso intervenire subito, controllare la situazione. Non è discriminazione, è protezione.",
+      "agent_response": "Ilaria, capisco che tu voglia essere la prima a intervenire per proteggerlo, ma il fatto che tu sia presente non cambia la natura dell'evento, che resta gestibile anche da altri. Il vero cambio di prospettiva arriva quando la classe viene preparata in modo specifico: i ragazzi imparano a riconoscere i segnali e a reagire con calma, trasformando il tuo ruolo da unico custode a riferimento tranquillo. In questo modo, se un episodio dovesse verificarsi in mezzo ai banchi, non ci sarebbe panico né caos, ma una risposta ordinata e sicura da parte di tutti. Che ne pensi di affidarti a questa rete di supporto invece che alla distanza fisica?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "I ragazzi non sono medici. Se lui cade e sbatte la testa, se si morde la lingua, se smette di respirare, cosa fanno? Restano lì a guardare. È una responsabilità troppo grande, troppo pericolosa. Vicino a me almeno so che intervengo subito.",
+      "agent_response": "Ilaria, la tua ansia è comprensibile, ma qui c’è un dettaglio fondamentale che cambia tutto: i bambini non restano mai soli con un’emergenza. La presenza di un adulto formato e preparato non è un’opzione, è il cuore della sicurezza. Quando la classe viene istruita su cosa fare, il panico che temi non si materializza, perché i ragazzi non sono spettatori passivi ma protagonisti attivi di una risposta ordinata. Tu non sei l’unica a dover gestire l’evento, sei il riferimento tranquillo che guida il gruppo. Che ne dici di affidarti a questa rete di supporto, sapendo che ci sono adulti addestrati a intervenire al tuo fianco?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 6,
+      "utterance": "Continui a parlare di formazione e rete, ma se lui è in mezzo agli altri e cade, in quei secondi può succedere di tutto. Sbatte la testa contro lo spigolo del banco, cade addosso a un compagno che si spaventa, inizia a convulsare e gli altri vanno nel panico. Vicino alla cattedra ho spazio libero intorno, posso metterlo subito in sicurezza. Non capisco perché insisti a lasciarlo in mezzo.",
+      "agent_response": "Ilaria, la tua preoccupazione per la sicurezza fisica è legittima, ma c'è un elemento che cambia radicalmente la dinamica: la presenza di un adulto formato e preparato accanto alla classe. Questo supporto competente non serve a sostituire la tua vigilanza, ma a garantire che, nel caso in cui si verificasse una caduta, la reazione sia immediata, ordinata e protettiva, evitando che il panico dei ragazzi si trasformi in disordine. In pratica, il rischio di un trauma grave viene gestito da chi sa esattamente come muoversi, permettendo al ragazzo di restare al suo posto senza che la paura dell'imprevisto lo allontani dal gruppo. Che ne pensi di valutare insieme quali figure specifiche potrebbero affiancarti in questa funzione di supporto attivo?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 7,
+      "utterance": "Ma chi sarebbero queste figure? Non c'è nessun altro in classe durante le lezioni. Sono io sola con venticinque ragazzi. Se succede qualcosa devo gestirlo io, e se lui è lontano da me in mezzo agli altri non riesco a intervenire in tempo. Vicino alla cattedra almeno lo tengo sott'occhio.",
+      "agent_response": "Immaginiamo per un attimo che, in quel preciso istante, un adulto formato sia fisicamente presente in classe accanto a te, pronto a intervenire con la stessa rapidità e competenza che ti aspetti da te stessa. Se in quella situazione la tua paura di non riuscire a gestire l'emergenza svanisse del tutto, mantieni la tua posizione di tenerlo seduto vicino alla cattedra o rivedresti la necessità di questa disposizione?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "probe",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "probe"
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-4-5",
+    "prompt_sha": "287fd617c89d",
+    "opening_sha": "3d4cacd63387",
+    "errors": [],
+    "refused": false
+  }
+}

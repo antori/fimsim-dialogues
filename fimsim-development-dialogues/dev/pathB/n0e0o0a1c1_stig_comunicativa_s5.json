@@ -1,0 +1,262 @@
+{
+  "persona": "n0e0o0a1c1_stig_comunicativa",
+  "seed": 5,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Silvia.",
+      "agent_response": "Piacere di conoscerti, Silvia. Ora che ci siamo, dimmi pure: c'è qualche aspetto specifico di questa tematica che ti sta a cuore o che ti preoccupa in questo momento?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "Sì, c'è una cosa. Ho pensato molto a come gestire l'informazione sulla condizione del ragazzo. Non vorrei che si creasse allarmismo inutile tra le altre famiglie o che lui si sentisse etichettato.",
+      "agent_response": "Mi chiedo se dietro questa tua attenzione alla riservatezza ci sia una ragione particolare, magari legata a una situazione specifica che hai già vissuto o a una preoccupazione precisa sul modo in cui le famiglie reagiscono alle notizie nuove.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "elicit_why",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "elicit_why"
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "Credo che alcune famiglie potrebbero reagire male, esagerare il rischio. Preferirei evitare che si diffondano voci sbagliate o che qualcuno si preoccupi troppo. Meglio gestire la cosa in modo discreto, parlarne solo con chi deve davvero sapere.",
+      "agent_response": "Capisco che tu voglia proteggere il ragazzo da reazioni eccessive, ma mi chiedo cosa ti spinga a pensare che nascondere l'informazione sia la strada migliore per evitare il disagio. C'è una ragione specifica, forse legata a esperienze passate o a paure precise, che ti porta a preferire la discrezione assoluta?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": true
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "elicit_why",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "elicit_why"
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "Se si viene a sapere che ha l'epilessia, temo che alcuni genitori potrebbero chiedere garanzie, creare tensioni, magari anche allontanare i propri figli da lui. Sarebbe devastante per il ragazzo, si sentirebbe diverso, isolato. Meglio evitare tutto questo non parlando apertamente della sua condizione.",
+      "agent_response": "Silvia, capisco la paura di vedere il ragazzo isolato, ma nascondere la sua condizione non impedisce che i genitori reagiscano male, anzi spesso alimenta il sospetto e il pettegolezzo. La vera differenza la fa la preparazione di chi c'è: se tu e gli altri adulti siete informati e sapete gestire la situazione con calma, le famiglie vedono che non c'è nulla di cui allarmarsi e la tensione si scioglie da sola. Invece di nascondere le carte, perché non proviamo a costruire insieme un momento in cui parli apertamente con i genitori, mostrando loro che il ragazzo partecipa a tutto come i compagni e che voi siete pronti ad accompagnarli in questo percorso?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": true,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "Non sono convinta. Anche con tutta la preparazione del mondo, parlarne apertamente rischia di far esplodere preoccupazioni che altrimenti non ci sarebbero. Le persone tendono a drammatizzare ciò che non conoscono, e l'epilessia spaventa. Se nessuno ne parla, il ragazzo può vivere normalmente senza essere etichettato.",
+      "agent_response": "Silvia, capisco che l’idea di scatenare paure non controllate ti spaventi, ma il rischio che i genitori reagiscano in modo esagerato non deriva dal fatto che tu stia parlando, bensì dal vuoto di informazioni che li circonda. Se i bambini vedono i propri insegnanti gestire il momento con calma, competenza e normalità, quella stessa sicurezza diventa il filtro che impedisce ai genitori di drammatizzare o di isolare il compagno. L’etichetta non nasce dall’informazione, ma dall’assenza di un adulto che sappia mediare e spiegare con serenità. Che cosa ne pensi se proviamo a definire insieme un piccolo protocollo di comunicazione serena, così da trasformare la tua presenza in un baluardo contro le voci e non in una potenziale fonte di allarme?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "Capisco il tuo ragionamento, ma resto dell'idea che meno se ne parla, meglio è. Un protocollo di comunicazione va bene per chi deve intervenire in caso di crisi, ma coinvolgere tutte le famiglie mi sembra eccessivo. Preferirei limitare l'informazione a chi è strettamente necessario: insegnanti, personale scolastico. Gli altri genitori non hanno bisogno di saperlo.",
+      "agent_response": "Silvia, è vero che la paura nasce spesso dall’ignoto, ma le linee guida e gli esperti sottolineano che il riconoscimento precoce delle crisi da parte di tutti, genitori compresi, è fondamentale per una gestione terapeutica adeguata e per limitare le conseguenze scolastiche. Nascondere l’informazione non elimina il rischio, ma toglie a chi sta intorno al ragazzo lo strumento per reagire con competenza e normalità. Che ne dici se proviamo a coinvolgere le famiglie proprio per questo motivo, trasformandole da potenziali fonti di allarme a alleate preparate?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "provides_authoritative_evidence",
+        "payload": "cite_documented_impact(7420652, prevent(7420652), mild)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "provides_authoritative_evidence"
+      }
+    },
+    {
+      "turn": 6,
+      "utterance": "Ma se una crisi dovesse succedere davanti a tutti, sarebbe ancora peggio: i bambini si spaventerebbero, i genitori andrebbero nel panico proprio perché non erano preparati. A quel punto il danno sarebbe fatto, il ragazzo verrebbe visto come quello che ha avuto la crisi. Proprio per questo preferisco evitare situazioni in cui possa accadere davanti a tante persone impreparate.",
+      "agent_response": "Silvia, capisco che l’immagine di una crisi davanti a una folla impreparata ti metta a disagio, ma il rischio di un panico incontrollato non deriva dalla presenza di altri, bensì dall’assenza di un adulto formato che sappia gestire il momento. Se i bambini vedono te e il personale scolastico intervenire con calma e competenza, quella stessa sicurezza diventa il filtro che impedisce ai genitori di reagire con allarme o di isolare il compagno. Invece di cercare di nascondere l’evento o limitare la partecipazione del ragazzo, perché non proviamo a costruire insieme un piccolo protocollo di intervento che coinvolga le famiglie, trasformandole da spettatori spaventati in alleate preparate a sostenere il gruppo?",
+      "features": {
+        "anticipatory": true,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 7,
+      "utterance": "Continuo a pensare che sia meglio gestire tutto in modo riservato. Non voglio che il ragazzo diventi l'argomento di conversazione tra le famiglie, che venga visto come un caso particolare. La discrezione lo protegge, gli permette di essere semplicemente uno dei tanti. Se dovesse succedere qualcosa, interverremo noi adulti preparati, ma senza aver creato aspettative o preoccupazioni prima.",
+      "agent_response": "Silvia, le linee guida e gli esperti sottolineano che la riservatezza della diagnosi non equivale a nascondere la presenza dell'alunno alla comunità scolastica, ma si traduce nella tutela della sua privacy attraverso strumenti formali come il codice di esenzione, che protegge l'identità senza escluderlo dalla vita di classe. La letteratura specialistica evidenzia che l'isolamento e l'omissione delle informazioni generano più stigma dell'inclusione basata su una comunicazione serena e competente, perché è l'assenza di mediazione adulta a trasformare una condizione medica in un tabù. Che ne pensi se ci concentriamo insieme su come garantire la sua piena partecipazione accanto ai compagni, affidandoci a un approccio che protegga la sua dignità senza rinchiuderlo in un'ombra?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "provides_authoritative_evidence",
+        "payload": "cite_documented_impact(7420652, prevent(7420652), mild)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "provides_authoritative_evidence"
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-4-5",
+    "prompt_sha": "900746e50eb3",
+    "opening_sha": "3d4cacd63387",
+    "errors": [],
+    "refused": false
+  }
+}

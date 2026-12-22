@@ -1,0 +1,262 @@
+{
+  "persona": "n1e1o0a1c0_stig_comunicativa",
+  "seed": 4,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Ciao Alice, piacere! Sono Salvatore. Sai, ho appena finito il corso e devo dire che mi ha fatto riflettere parecchio su tante cose. Ci sono stati momenti in cui mi sono proprio rivisto in certe situazioni descritte, e altri in cui ho pensato 'ecco, questo è esattamente quello che vorrei approfondire'. Sono contento di poter parlare con te, magari mi aiuti a mettere a fuoco meglio alcune questioni che mi girano per la testa da quando ho concluso il MOOC.",
+      "agent_response": "Salvatore, mi fa molto piacere che il corso ti abbia lasciato così tanto da pensare. Sono qui apposta per aiutarti a mettere ordine in queste riflessioni. Dimmi pure, su quale di queste questioni vorresti concentrarti per prima?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "Allora, vedi Alice, c'è una cosa che mi preoccupa davvero e su cui vorrei il tuo parere. A scuola abbiamo un ragazzo con epilessia e mi chiedo come gestire la comunicazione con gli altri genitori e con la classe. Sai, non vorrei creare allarmismi inutili o mettere il ragazzo in una posizione scomoda, ma allo stesso tempo mi sento un po' in difficoltà. Forse è meglio non dire niente a nessuno, gestire la cosa in modo discreto, solo tra noi adulti responsabili. Che ne pensi? È giusto parlarne apertamente oppure è meglio tutelare la privacy del ragazzo e della famiglia evitando di diffondere informazioni sulla sua condizione?",
+      "agent_response": "Salvatore, capisco la delicatezza del momento. Per aiutarti a ragionare meglio su questa scelta, mi chiedo: qual è la ragione principale per cui senti che il silenzio tra gli adulti sia la strada più sicura?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "elicit_why",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "elicit_why"
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "Guarda, la ragione principale è che temo le conseguenze se si venisse a sapere in giro. Sai com'è la gente, appena sente la parola 'epilessia' parte subito con le preoccupazioni esagerate, i timori, magari qualche genitore comincia a fare pressioni, a chiedere garanzie che non possiamo dare. E poi pensa al ragazzo stesso: se tutti sanno, diventa 'quello con l'epilessia', viene etichettato, magari i compagni cominciano a trattarlo diversamente. Insomma, se dovesse succedere qualcosa, una crisi davanti a tutti, sarebbe un disastro per lui, un'esperienza traumatica che si porterebbe dietro per anni. Meglio evitare tutto questo casino e gestire la cosa con discrezione, no? Almeno così lo proteggiamo davvero.",
+      "agent_response": "Salvatore, capisco la paura che la classe reagisca male o che il ragazzo venga etichettato, ed è vero che senza una guida adeguata le cose possono prendere una piega negativa. Il punto chiave, però, non è nascondere la sua condizione, ma formare chi è presente. Quando i compagni e gli altri adulti sanno cosa fare e hanno chiaro che l'epilessia non è contagiosa né un pericolo per gli altri, la reazione cambia radicalmente: si passa dal panico alla calma e si evita che il ragazzo diventi un oggetto di curiosità o timore. Invece di gestire tutto in silenzio, che spesso aumenta l'isolamento, potresti pensare a un breve momento di classe, magari con l'aiuto del coordinatore o degli specialisti, per spiegare in modo semplice e rispettoso come comportarsi in caso di crisi? Così la classe diventa un ambiente sicuro per tutti, e il ragazzo partecipa alle attività insieme ai compagni senza sentirsi diverso o escluso.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "Mah, Alice, capisco quello che dici sulla formazione e tutto quanto, ma non sono del tutto convinto. Cioè, tu dici che spiegare le cose aiuta, e magari è vero in teoria, ma nella pratica? Io vedo un rischio enorme: anche con la migliore spiegazione del mondo, se poi succede davvero una crisi davanti a tutta la classe, quello diventa un evento che nessuno dimentica. I ragazzi lo vedono in quella situazione, vulnerabile, fuori controllo... è un'immagine che resta, che segna. Non è come spiegare una formula matematica, qui parliamo di qualcosa che potrebbe traumatizzare sia lui che i compagni. E poi, sinceramente, anche se formiamo tutti, possiamo davvero garantire che nessuno andrà a casa a raccontare ai genitori creando un vespaio? Non sarebbe più saggio evitare proprio che si crei questa situazione, tenendo la cosa riservata tra chi deve davvero sapere?",
+      "agent_response": "Salvatore, è vero che un evento imprevisto può lasciare un’impressione forte, ma il modo in cui viene gestito cambia completamente l’esito. La differenza la fa la presenza di un adulto formato e competente: se chi è lì sa esattamente cosa fare e mantiene la calma, l’esperienza non diventa un trauma, ma un momento di normale gestione della classe. In questo modo si evita che i ragazzi vengano travolti dal panico o dall’ignoto, perché vedono un riferimento sicuro che guida la situazione. Che ne pensi di concentrare la tua energia non sul nascondere la realtà, ma sul prepararti e sul coinvolgere i colleghi per essere pronti a gestire qualsiasi evenienza con sicurezza?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": true,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "Alice, senti, apprezzo quello che mi stai dicendo sulla preparazione e sulla formazione, davvero. E capisco che avere adulti preparati faccia la differenza. Ma c'è una cosa che continua a girarmi in testa: anche con tutta la preparazione del mondo, anche se io e i colleghi sappiamo esattamente cosa fare, resta il fatto che assistere a una crisi epilettica è qualcosa di forte, di impattante. I ragazzi vedono un loro compagno in una situazione così particolare, così fuori dall'ordinario... come fai a garantirmi che questo non lasci un segno negativo? Come fai a essere sicura che dopo non lo guardino diversamente, che non cominci il passaparola, che la cosa non si ingigantisca? Io voglio proteggere questo ragazzo, capisci? E mi sembra che tenerlo al riparo da tutto questo, evitando che la sua condizione diventi di dominio pubblico, sia la forma più concreta di protezione. O sbaglio?",
+      "agent_response": "Salvatore, la tua intenzione di proteggerlo è nobile, ma il rischio che temi, vale a dire che i compagni lo guardino diversamente, si materializza proprio perché la sua condizione resta un mistero. Quando i ragazzi non sanno cosa aspettarsi, la fantasia fa il resto e l’ignoto diventa il vero terreno fertile per lo stigma. Invece, se introduciamo nella classe un adulto formato che saprà guidare la reazione del gruppo in caso di crisi, trasformiamo quel momento di forte impatto in un’esperienza di normalità e sicurezza. La presenza competente cambia la percezione: i compagni vedono un riferimento adulto che gestisce la situazione con calma, non un compagno in preda al panico o al disordine. Così, la conseguenza temuta non si avvera, perché la preparazione collettiva impedisce che l’evento diventi un trauma o un motivo di esclusione. Che ne pensi di affidarti a questa figura di riferimento per supportare la classe, lasciando che il ragazzo partecipi a tutte le attività insieme ai suoi compagni senza dover subire il peso del silenzio?",
+      "features": {
+        "anticipatory": true,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "Sì, ok, ma Alice, scusa se insisto: tu parli di 'normalità e sicurezza', di 'presenza competente', e va bene. Ma io ho bisogno di essere rassicurato concretamente. Chi è questa figura di riferimento? È sempre presente? Cosa succede se la crisi capita proprio quando questa persona non c'è? E soprattutto, possiamo davvero essere sicuri al cento per cento che i ragazzi, anche ben preparati, reagiranno bene? Perché vedi, io capisco la teoria, ma quando mi immagino la scena reale - la classe, il ragazzo che ha una crisi, i compagni che guardano - mi viene l'ansia. Non è che sto minimizzando la preparazione, eh, dico solo che vorrei avere più certezze prima di esporre il ragazzo e tutta la classe a questa situazione. E poi, sinceramente, se teniamo la cosa riservata, almeno evitiamo proprio il rischio che si crei quel momento così delicato davanti a tutti. Non è forse questa la soluzione più prudente?",
+      "agent_response": "Salvatore, la tua richiesta di certezze assolute è comprensibile, ma la realtà clinica ci dice che non esiste una garanzia al cento per cento che la crisi non accada o che la reazione sia perfetta. Le crisi possono presentarsi in modo imprevedibile, con sintomi che vanno da quelli più evidenti a quelli più silenziosi, e proprio questa imprevedibilità è un dato di fatto che non possiamo elidere. Non possiamo promettere che l’evento non accada, ma possiamo essere certi che, se gli adulti presenti sono formati per prendere decisioni rapide e strategiche anche sotto stress, la gestione sarà sicura e protettiva. La prudenza non deve significare nascondere la realtà, ma prepararsi concretamente a gestire l’imprevisto con competenza, così da proteggere davvero il ragazzo e la classe.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 6,
+      "utterance": "Ecco, vedi Alice, questo è proprio il punto che mi preoccupa! Tu stessa ammetti che non possiamo avere garanzie al cento per cento, che le crisi sono imprevedibili, che i sintomi possono essere vari. E allora come faccio io a stare tranquillo sapendo che in qualsiasi momento potrebbe succedere qualcosa davanti a tutta la classe? Capisco che gli adulti formati possano gestire la situazione, ma il fatto stesso che debba esserci una 'gestione' mi dice che stiamo parlando di un evento problematico, difficile. E se è così problematico e imprevedibile, perché rischiare che accada sotto gli occhi di tutti? Guarda, io non sto dicendo di non preparare nessuno o di non formarci, anzi! Ma forse potremmo formare chi deve sapere - io, i colleghi più stretti, il personale sanitario - e intanto evitare che il ragazzo si trovi in situazioni dove, se succede, diventa uno spettacolo per tutta la classe. È davvero così sbagliato voler evitare questo scenario?",
+      "agent_response": "Provo a farti un’ipotesi concreta per capire meglio cosa pesa nel tuo ragionamento. Supponiamo che, in uno scenario ipotetico, la crisi avvenga effettivamente con un impatto grave, proprio come temi, e che i compagni ne siano profondamente segnati, al punto da generare un clima di paura e isolamento che dura a lungo. In quel caso specifico, mantenresti la tua posizione di volerlo proteggere nascondendo la sua presenza o lo rivedresti, considerando che forse il rischio reale è legato più alla mancanza di informazioni che all’evento in sé?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "probe",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "probe"
+      }
+    },
+    {
+      "turn": 7,
+      "utterance": "Ma vedi Alice, il fatto che tu mi faccia questa domanda conferma esattamente quello che temo! Stai descrivendo uno scenario dove la crisi ha un impatto grave, i compagni sono segnati, si crea paura e isolamento... è proprio questo il disastro che voglio evitare! E tu mi chiedi se a quel punto cambierei idea? Ma a quel punto sarebbe troppo tardi! Il danno sarebbe fatto, il ragazzo avrebbe vissuto quell'esperienza terribile davanti a tutti, i compagni sarebbero traumatizzati. Non posso permettere che si arrivi a quello scenario. Capisci? È proprio per evitare che si verifichi quella situazione così grave che sto dicendo: meglio gestire tutto con discrezione, senza coinvolgere la classe. Così almeno siamo sicuri che quel disastro che hai descritto non succederà mai. E no, non credo che il problema sia la mancanza di informazioni: il problema è l'evento in sé, che è troppo forte, troppo impattante per dei ragazzi. Meglio proteggerli tutti, compreso lui, evitando proprio che si trovino in quella situazione.",
+      "agent_response": "Salvatore, capisco che quel scenario ti abbia ferito, ma voglio provare a rovesciare la prospettiva per capire meglio il tuo timore. Mettiamo che si scoprisse, con dati certi, che l’impatto emotivo sui compagni è sempre minimo e transitorio, e che il rischio reale di un danno grave o duraturo è praticamente nullo. In quel caso, con la certezza che il «disastro» non si verificherà mai, manterresti la tua scelta di tenerlo in disparte o rivedresti la tua posizione, sapendo che l’evento in sé non ha la gravità che ti fa paura?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": true,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "probe",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "probe"
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-4-5",
+    "prompt_sha": "a0333fbe9b27",
+    "opening_sha": "3d4cacd63387",
+    "errors": [],
+    "refused": false
+  }
+}

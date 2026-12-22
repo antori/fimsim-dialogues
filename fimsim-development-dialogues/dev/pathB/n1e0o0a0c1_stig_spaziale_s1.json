@@ -1,0 +1,262 @@
+{
+  "persona": "n1e0o0a0c1_stig_spaziale",
+  "seed": 1,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Francesca.",
+      "agent_response": "Grazie, Francesca. Ora che ci siamo presentati, dimmi: cosa ti preoccupa di più in questo momento riguardo alla gestione della classe o all'alunno con epilessia?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "Guardi, la cosa che mi preoccupa è dove farlo sedere in classe. Non vorrei che stesse in mezzo agli altri quando potrebbe avere una crisi. Sarebbe meglio tenerlo vicino alla cattedra, così l'insegnante lo può controllare meglio.",
+      "agent_response": "Francesca, capisco che tu voglia sentirti sicura, ma sedere l'alunno in disparte non è la soluzione. La differenza la fa la presenza di un adulto formato e preparato: se chi è in classe sa esattamente come comportarsi e cosa fare, la reazione dei compagni cambia completamente, passando dal panico alla calma. In quel caso, la crisi viene gestita con competenza e diventa un momento di apprendimento per tutti, senza che l'alunno debba essere isolato o trattato diversamente dai suoi pari. Che ne dici di pensare a come rendere la classe un luogo sicuro per tutti, invece che cercare un posto \"protetto\" per lui?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "Ma se succede qualcosa in mezzo agli altri bambini, come fa l'insegnante a intervenire subito? E se gli altri si spaventano? Voglio essere sicura che ci sia qualcuno pronto a gestire la situazione immediatamente, senza perdere tempo. Vicino alla cattedra sarebbe più controllato.",
+      "agent_response": "Francesca, proviamo a immaginare una situazione in cui, proprio in mezzo ai banchi, un alunno abbia una crisi di una gravità tale da richiedere un intervento immediato e critico. In quel caso specifico, come cambierebbe la tua idea sul dove farlo sedere?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "probe",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "probe"
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "Appunto, è proprio questo che dico io. Se succede una cosa del genere in mezzo agli altri, l'insegnante deve farsi largo tra i banchi, perdere tempo prezioso. Se sta vicino alla cattedra, l'accesso è immediato e si interviene subito. È questione di secondi.",
+      "agent_response": "Francesca, ti invito a ripartire dai dati oggettivi: le evidenze documentate mostrano che il rischio percepito è spesso più alto di quanto realmente accada. La preoccupazione per quei pochi secondi di accesso fisico sembra ingigantire un pericolo che, nella realtà scolastica, si gestisce in modo molto diverso da come lo immaginiamo. Rivediamo insieme i fatti su come avviene concretamente l'intervento in classe, perché la distanza fisica non è l'unico, né il più importante, fattore per la sicurezza dell'alunno.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": true
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "deliberate",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "deliberate"
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "Ma voi dite sempre che è gestibile, che non è grave. E se invece succede qualcosa di serio? Io non posso permettermi di rischiare. Preferisco essere prudente e tenerlo dove posso controllarlo meglio, piuttosto che scoprire dopo che avrei potuto fare di più.",
+      "agent_response": "Francesca, capisco la tua paura, ma qui c'è un errore di prospettiva: la posizione del banco non è la causa della sicurezza, né la sua assenza è la causa del rischio. La distanza fisica tra te e l'alunno non determina se l'intervento sarà tempestivo o meno, perché ciò che conta davvero è la preparazione di chi è presente e la capacità di riconoscere i segnali, non la vicinanza geometrica. Mettere l'alunno in disparte non elimina il pericolo, ma sposta solo l'attenzione su un dettaglio logistico che non risolve la questione di fondo.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "negates_cause",
+        "payload": "negate_cause(missed_medication, seizure)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "negates_cause"
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "D'accordo, ma io voglio comunque avere la certezza che l'insegnante possa arrivare da lui in pochi secondi. Non mi basta sapere che è preparato: voglio sapere esattamente quanto tempo ci mette a raggiungerlo se sta in mezzo ai banchi rispetto a se sta davanti. Datemi i numeri precisi.",
+      "agent_response": "Francesca, devo essere onesta con te: nel materiale che mi è stato fornito non ci sono dati precisi sui tempi di percorrenza fisica tra un banco e l'altro in una classe. Non posso inventare numeri che non esistono, perché sarebbe disonesto nei tuoi confronti. Quello che so con certezza è che la sicurezza non dipende dalla distanza fisica, ma dalla preparazione di chi è presente e dalla capacità di riconoscere i segnali. Se sei preoccupata per la gestione immediata, il passo più utile è parlare con lo specialista che segue l'alunno: lui può indicarti esattamente quali segnali osservare e quali azioni intraprendere, indipendentemente da dove il bambino sia seduto. Che ne dici di fissare un confronto con lui per definire insieme un piano di intervento chiaro e concreto?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 6,
+      "utterance": "Va bene, parlerò con lo specialista. Ma nel frattempo, fino a quando non avrò tutte le informazioni e le garanzie che mi servono, preferisco che stia vicino alla cattedra. È solo una precauzione temporanea, finché non ho il piano scritto e so esattamente cosa fare.",
+      "agent_response": "Francesca, capisco il bisogno di avere tutto sotto controllo prima di procedere, ma non possiamo trattare la sua posizione in classe come una variabile dipendente dalla nostra tranquillità. L'inclusione non è una fase successiva alla sicurezza, ma il contesto in cui la sicurezza stessa viene garantita: mentre aspettiamo il piano scritto, lui deve poter stare in mezzo ai compagni esattamente come tutti gli altri. La preparazione di chi è presente e la conoscenza dei segnali sono gli strumenti che ci permettono di gestire l'urgenza con la stessa efficacia in qualsiasi punto della stanza, senza bisogno di isolare l'alunno. Il piano che definiremo insieme allo specialista servirà proprio a dare a te e alla classe gli strumenti per intervenire con competenza, ovunque lui si trovi.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 7,
+      "utterance": "Ma se succede qualcosa prima che arrivi il piano? Se l'insegnante non sa ancora cosa fare e lui ha una crisi grave in mezzo agli altri? Non posso rischiare che si faccia male o che la situazione sfugga di mano. È meglio aspettare di avere tutto chiaro prima di metterlo con gli altri.",
+      "agent_response": "Francesca, ti rassicuro su un punto fondamentale: le crisi epilettiche non sono un'emergenza medica che richiede manovre complesse o interventi chirurgici immediati, ma eventi che, nella stragrande maggioranza dei casi, si risolvono da soli in pochi minuti. Il rischio che la situazione sfugga di mano o che l'alunno si faccia seriamente male per mancanza di un piano scritto è molto basso, perché la prima azione consiste semplicemente nel mantenere la calma, proteggere la testa e non mettere nulla in bocca, compiti che non richiedono anni di esperienza ma solo una corretta informazione di base. L'attesa di un documento perfetto per garantire la sua presenza in classe crea un vuoto di partecipazione che, paradossalmente, aumenta l'ansia e il senso di esclusione. Il contenuto certificato ci ricorda che gli insegnanti sono tenuti a prendere decisioni rapide e strategiche anche in condizioni di incertezza, e che la continuità dell'assistenza scolastica è un diritto fondamentale che non può essere sospeso in attesa di garanzie burocratiche. La vera sicurezza non sta nell'isolamento, ma nella consapevolezza che, con le nozioni basilari, tu e la classe siete già in grado di gestire l'evento con la stessa efficacia che avreste con un piano scritto, permettendogli di stare in mezzo ai compagni fin da subito.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-4-5",
+    "prompt_sha": "ca3a3a46ad3f",
+    "opening_sha": "3d4cacd63387",
+    "errors": [],
+    "refused": false
+  }
+}

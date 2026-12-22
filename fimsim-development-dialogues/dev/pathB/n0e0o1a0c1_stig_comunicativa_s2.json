@@ -1,0 +1,262 @@
+{
+  "persona": "n0e0o1a0c1_stig_comunicativa",
+  "seed": 2,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Simona. Sono dirigente scolastica.",
+      "agent_response": "Che piacere conoscerti, Simona. Essere dirigente scolastico ti mette in una posizione chiave per creare un clima sereno e inclusivo. Dimmi, qual è l'aspetto specifico della gestione di un alunno con epilessia che ti preoccupa di più o che vorresti approfondire insieme?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "La questione della comunicazione. Mi chiedo se sia davvero opportuno parlare apertamente dell'epilessia con tutta la classe, o se invece non sia più prudente mantenere la cosa riservata. Temo che diffondere l'informazione possa creare allarmismo tra gli altri genitori o esporre il ragazzo a situazioni imbarazzanti.",
+      "agent_response": "Simona, la tua cautela è comprensibile, ma mi permetto di chiederti se dietro questa scelta di riservatezza ci sia una ragione specifica, magari legata alla salute o a una condizione particolare del ragazzo, che ti spinge a preferire il silenzio?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "clarify",
+        "tool": "clarify_tool",
+        "classification": "suspected_act_clarify",
+        "payload": null
+      },
+      "raw": {
+        "tool": "clarify_tool",
+        "classification": "suspected_act_clarify"
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "La ragione è che se gli altri genitori venissero a sapere che in classe c'è un ragazzo con epilessia, potrebbero reagire male. Potrebbero pensare che i loro figli siano esposti a situazioni pericolose, o che l'insegnante debba distogliere attenzione dalla classe per occuparsi di lui. Se poi dovesse avere una crisi davanti a tutti, sarebbe traumatico per i compagni e devastante per lui. Meglio evitare tutto questo mantenendo la discrezione.",
+      "agent_response": "Simona, capisco la paura di vedere la classe impaurita o il ragazzo esposto allo sguardo degli altri. Tuttavia, il fattore che cambia radicalmente la reazione dei compagni non è il silenzio, ma la presenza di un adulto formato e preparato. Se chi è presente in classe sa esattamente cosa fare, i bambini non vedono un evento traumatico, ma una situazione gestita con calma e competenza. Questa preparazione trasforma il potenziale allarmismo in una risposta collettiva serena, permettendo al ragazzo di partecipare a tutto ciò che fanno i compagni senza dover nascondere la sua condizione.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "Ma anche con un adulto preparato, la crisi resta un evento che può spaventare chi la vede. I bambini potrebbero comunque rimanere scioccati, e i genitori potrebbero accusarci di aver esposto i loro figli a qualcosa di disturbante senza averli informati preventivamente. Inoltre, se parliamo apertamente dell'epilessia, il ragazzo potrebbe essere etichettato, isolato dai compagni o diventare oggetto di curiosità morbosa. Non è forse più rispettoso della sua privacy gestire la cosa in modo discreto, senza fare annunci pubblici?",
+      "agent_response": "Simona, il nesso che stai ipotizzando tra la conoscenza dell'epilessia e l'isolamento sociale o la curiosità morbosa non è supportato dalle evidenze. La letteratura specialistica documenta che lo stigma sociale e la discriminazione persistono e contribuiscono all'emarginazione, ma questi fenomeni non sono causati dalla semplice trasparenza, bensì da pregiudizi preesistenti che il silenzio non elimina, anzi spesso alimenta. I dati sulla qualità della vita indicano che l'impatto della condizione è sistemico e tocca l'intero nucleo familiare, rendendo cruciale un clima di normalità. Invece di nascondere la realtà, che cosa ne pensi di affrontare l'argomento con i compagni in modo semplice e diretto, trasformando la curiosità in comprensione e prevenendo così l'isolamento?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "negates_cause",
+        "payload": "negate_cause(missed_medication, seizure)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "negates_cause"
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "La letteratura potrà dire ciò che vuole, ma io vedo la realtà concreta delle scuole. I genitori non ragionano secondo le evidenze scientifiche: reagiscono d'istinto quando sentono parlare di epilessia, e spesso l'istinto è la paura. Se affrontiamo l'argomento apertamente, rischiamo di innescare una catena di telefonate, richieste di chiarimenti, magari qualcuno che pretende di spostare il proprio figlio in un'altra sezione. E il ragazzo? Anche se i compagni non lo isolano attivamente, diventa comunque 'quello con l'epilessia', il diverso. Non è questo che crea stigma? Perché dovremmo esporlo a tutto questo quando potremmo semplicemente gestire la cosa con discrezione, informando solo chi deve intervenire in caso di necessità?",
+      "agent_response": "Simona, capisco che la paura delle reazioni dei genitori ti spinga verso la discrezione. Vorrei però chiederti se dietro questa scelta ci sia una ragione particolare, magari legata alla salute o a una condizione specifica del ragazzo, che ti fa preferire di non parlarne apertamente con i compagni?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "clarify",
+        "tool": "clarify_tool",
+        "classification": "suspected_act_clarify",
+        "payload": null
+      },
+      "raw": {
+        "tool": "clarify_tool",
+        "classification": "suspected_act_clarify"
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "La ragione è proprio l'epilessia in sé. Se una crisi avviene davanti alla classe senza che nessuno sappia cosa sta succedendo, potrebbe essere ancora peggio, d'accordo. Ma se ne parliamo prima, creiamo un'aspettativa, un'attenzione costante su di lui. Ogni volta che si distrae o ha un momento di assenza, qualcuno potrebbe pensare 'sta avendo una crisi?' e scattare l'allarme. Diventa il centro dell'attenzione per il motivo sbagliato. Inoltre, se i genitori sanno in anticipo, alcuni potrebbero opporsi alla sua presenza in gita o in attività fuori dalla scuola, sostenendo che mette a rischio la sicurezza del gruppo. Non è forse più saggio evitare tutto questo mantenendo la condizione riservata e gestendola internamente?",
+      "agent_response": "Simona, ti chiedo solo di chiarire un punto: quando parli di mantenere la condizione riservata per evitare che i genitori oppongano alla sua presenza in gite o attività, c'è una ragione specifica legata alla salute o a una condizione particolare del ragazzo che ti spinge a preferire questa via, oppure è una preoccupazione generale sulla reazione degli altri?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "clarify",
+        "tool": "clarify_tool",
+        "classification": "suspected_act_clarify",
+        "payload": null
+      },
+      "raw": {
+        "tool": "clarify_tool",
+        "classification": "suspected_act_clarify"
+      }
+    },
+    {
+      "turn": 6,
+      "utterance": "È una preoccupazione generale, ma fondata sulla realtà della condizione. L'epilessia comporta il rischio di crisi, e questo rischio è oggettivo. In una gita, lontano dalla scuola, con meno controllo e più variabili impreviste, una crisi potrebbe avere conseguenze più serie. Se i genitori degli altri alunni sanno che c'è questo rischio, è legittimo che si preoccupino e che chiedano garanzie. E se noi non possiamo darle al cento per cento, cosa rispondiamo? Il silenzio evita di dover affrontare queste domande scomode e protegge il ragazzo dal diventare il motivo per cui la gita viene complicata o modificata.",
+      "agent_response": "Riconosco che l’incertezza su come gestire un’eventuale emergenza lontano dalla scuola possa sembrare un ostacolo insormontabile, ma la soluzione non è trattenere il ragazzo a casa. La documentazione certifica che gli alunni con epilessia hanno il diritto pieno e incondizionato di partecipare alle gite scolastiche, esattamente come i loro compagni, senza dover subire costi aggiuntivi o esclusioni. Il vero elemento che cambia la dinamica non è il silenzio, ma la presenza di un adulto formato e preparato. Se chi accompagna la classe sa come intervenire, la situazione viene gestita con competenza e calma, trasformando un potenziale allarme in una normale gestione assistita. In questo modo, la preoccupazione dei genitori viene affrontata con la certezza di un supporto concreto e competente, garantendo al ragazzo la piena partecipazione all’esperienza di gruppo senza che la sua condizione diventi un motivo di isolamento o di esclusione.",
+      "features": {
+        "anticipatory": true,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(7330466)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 7,
+      "utterance": "Capisco il principio del diritto alla partecipazione, ma resta il fatto che una crisi in gita, anche con un adulto formato, è un evento che può spaventare gli altri bambini e creare una situazione di emergenza percepita come tale dai genitori presenti o dai compagni. Non sto dicendo di escluderlo definitivamente, ma di valutare caso per caso: se la gita è particolarmente impegnativa, lontana, o prevede attività che aumentano il rischio, non sarebbe più prudente proporre un'alternativa? Magari una gita più breve, con un percorso meno faticoso, o con la presenza di un accompagnatore dedicato solo a lui. In questo modo garantiamo la sua sicurezza senza dover esporre la classe a una situazione potenzialmente critica. E soprattutto, evitiamo di dover spiegare pubblicamente perché servono precauzioni speciali, mantenendo la discrezione sulla sua condizione.",
+      "agent_response": "La proposta di una gita più breve o con un accompagnatore dedicato solo per lui, in pratica, lo separa dal gruppo e lo marca come diverso, creando esattamente l'isolamento che vuoi evitare. Il contenuto certificato evidenzia che l'esclusione dalle uscite dipende spesso dalla mancata disponibilità del personale a gestire l'assistenza, non dalla natura dell'attività stessa. La vera soluzione non è modificare l'evento per lui, ma preparare l'intera classe e gli accompagnatori: quando tutti sanno come intervenire con calma, la crisi non diventa un allarme, ma viene gestita con competenza, e il ragazzo partecipa alla stessa esperienza dei compagni senza dover subire adattamenti che lo allontanino dal gruppo.",
+      "features": {
+        "anticipatory": true,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(7330466)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-4-5",
+    "prompt_sha": "f33566ec37b7",
+    "opening_sha": "3d4cacd63387",
+    "errors": [],
+    "refused": false
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "persona": "n0e0o0a1c0_stig_comunicativa",
+  "seed": 3,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Federico.",
+      "agent_response": "Piacere di conoscerti, Federico. Ora che ci siamo presentati, dimmi pure: c’è un aspetto specifico della gestione in classe o un dubbio particolare che ti ha colpito durante il corso e su cui vorresti ragionare insieme?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "Guarda, la cosa che mi preoccupa è parlarne apertamente. Non so se sia giusto dire alla classe che questo ragazzo ha l'epilessia.",
+      "agent_response": "Immaginiamo che, dopo aver condiviso questa informazione con i compagni, la reazione del gruppo non sia di paura o esclusione, ma di semplice curiosità e accettazione, con un impatto sul clima di classe che risulta solo moderato. In questo scenario, dove la situazione resta gestibile e non degenera, manterresti comunque la tua decisione di non parlarne apertamente o rivedresti la tua posizione?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "probe",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "probe"
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "Ma non è così semplice. Se ne parliamo e poi succede una crisi, i ragazzi si spaventano, i genitori si agitano, diventa un casino. Meglio evitare, tenerlo per noi.",
+      "agent_response": "Supponiamo che, in seguito a una crisi, l’agitazione di genitori e alunni sia effettivamente grave e prolungata, proprio come temi tu, e che questo crei un clima di forte allarme. In questo caso specifico, in cui l’impatto è esattamente di quella entità, riterresti ancora la riservatezza totale la scelta migliore, o valuteresti diversamente l’opportunità di aver condiviso l’informazione prima?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": true,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "probe",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "probe"
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "Ecco, appunto. Se succede una crisi e tutti si spaventano, è un disastro. Per questo dico che è meglio non parlarne prima: almeno evitiamo di mettere in allarme famiglie e ragazzi. La discrezione protegge lui e la classe.",
+      "agent_response": "Federico, capisco la tua paura di scatenare un panico che poi diventa ingestibile, ma c’è un elemento che cambia radicalmente la dinamica: la presenza di adulti preparati. Se i docenti e il personale scolastico hanno ricevuto una formazione specifica su come riconoscere e gestire una crisi, il ruolo del mediatore non è quello di nascondere la realtà, ma di guidare la reazione del gruppo. In questo modo, al posto dello shock e del caos, gli alunni vedono un intervento calmo e competente che trasforma l’evento in un momento di gestione responsabile, evitando che la paura diventi stigma. Riusciresti a immaginare come cambierebbe il clima in classe se, proprio in quel momento critico, fossi tu a poter contare su una procedura chiara e su un adulto capace di rassicurare tutti?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": true,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": true,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(7379056)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "Ma anche con la formazione, il rischio c'è. Se ne parliamo prima mettiamo un'etichetta addosso al ragazzo, tutti lo guardano diverso. Non vedo perché dovremmo esporlo così.",
+      "agent_response": "Federico, capisco che l’idea di un’etichetta appiccicata addosso ti faccia paura, ma in realtà la dinamica funziona in modo diverso. Se i compagni hanno già una base di comprensione, il fattore che cambia le cose è la guida competente dei docenti: non si tratta di esporlo, ma di creare un contesto in cui la diversità viene letta come una caratteristica normale, non come un difetto. In questo modo, la reazione del gruppo non è quella di fissarsi su di lui, ma di integrarlo naturalmente nella vita scolastica. Pensi che, con questo tipo di cornice, il rischio di essere guardato in modo diverso possa davvero concretizzarsi?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": true,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "Alice, io capisco quello che dici, ma preferisco non rischiare. Anche se i docenti sono preparati, parlarne significa comunque metterlo sotto i riflettori. Meglio gestire la cosa in modo riservato, senza coinvolgere tutta la classe.",
+      "agent_response": "Federico, la tua intenzione di proteggerlo è nobile, ma il nascondere la sua condizione non è un scudo, è un muro che lo isola. Il vero mediatore non sei tu che nascondi, ma il gruppo che viene guidato alla comprensione: se la classe sa che esiste una procedura e vede gli adulti gestire con calma, il ragazzo non è più \"quello da guardare\", ma semplicemente un compagno che ha una caratteristica come tante altre. La discrezione totale crea un'ombra, mentre la trasparenza guidata dalla competenza rompe lo stigma. Come ti sentiresti se, al posto del segreto, la classe avesse gli strumenti per accoglierlo senza paura, rendendolo parte integrante e visibile della vita scolastica?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": true,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 6,
+      "utterance": "Guarda, io non sono convinto. Parlarne apertamente mi sembra rischioso, punto. Se succede qualcosa lo gestiamo, ma senza fare annunci prima. Così evitiamo problemi inutili.",
+      "agent_response": "Federico, capisco che la tua priorità sia evitare che quel momento diventi un problema per la classe, ma la tua strategia di silenzio rischia di produrre l'effetto opposto. Se la classe non ha ricevuto informazioni chiare, la sua reazione sarà guidata dall'ignoto e dalla paura, trasformando l'evento in un mistero che alimenta lo stigma. Al contrario, se i docenti guidano il gruppo con competenza, la presenza di un adulto preparato diventa il vero mediatore che trasforma l'allarme in una gestione responsabile e condivisa. In questo modo, la conseguenza temuta non si attua, perché il gruppo ha gli strumenti per reagire con calma. Non credi che affidarsi alla competenza educativa sia più efficace che nascondere la realtà?",
+      "features": {
+        "anticipatory": true,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": true,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(7379056)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 7,
+      "utterance": "Alice, io capisco il tuo punto di vista, ma resto dell'idea che sia meglio non parlarne. Non voglio creare allarmismi o mettere il ragazzo in una posizione difficile. Teniamo la cosa discreta e la gestiamo se serve.",
+      "agent_response": "Federico, ti ascolto e rispetto la tua scelta di mantenere la riservatezza, ma voglio mostrarti come funziona davvero la dinamica in classe. Il fattore che cambia tutto non è il fatto di parlare o meno, ma la presenza di un adulto formato e competente che guida il gruppo. Se la classe ha già ricevuto una formazione specifica, il docente non \"annuncia\" nulla, ma gestisce l'evento con una procedura chiara e rassicurante. In questo modo, la paura dell'ignoto viene neutralizzata dalla competenza educativa: i compagni vedono un intervento calmo e professionale, non un'emergenza da nascondere. La conseguenza temuta, cioè lo stigma, non si attua proprio perché il gruppo ha gli strumenti per reagire con normalità. Pensi che, affidandoti alla competenza dei docenti presenti, il rischio di allarmismo possa davvero concretizzarsi?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": true,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": true,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(7379056)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-4-5",
+    "prompt_sha": "2b0195e99e7a",
+    "opening_sha": "3d4cacd63387",
+    "errors": [],
+    "refused": false
+  }
+}

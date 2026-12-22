@@ -1,0 +1,262 @@
+{
+  "persona": "n0e0o0a1c0_stig_comunicativa",
+  "seed": 4,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Federico.",
+      "agent_response": "Piacere di conoscerti, Federico. Ora che ci siamo presentati, dimmi: c'è qualcosa di specifico che ti preoccupa o che vorresti approfondire riguardo alla gestione in classe di un alunno con epilessia? Sono qui per ascoltarti.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "Guarda, la cosa che mi preoccupa è come gestire la comunicazione. Non vorrei che si creasse allarmismo tra i genitori o che il ragazzo venisse etichettato dai compagni. Forse è meglio mantenere la cosa riservata, no?",
+      "agent_response": "Federico, capisco la tua attenzione verso la riservatezza, ma nascondere la condizione può paradossalmente aumentare l'isolamento e il rischio di stigma. Le linee guida puntano a facilitare una comunicazione libera e senza paura, promuovendo rassicurazione e autostima. Un piano terapeutico chiaro aiuta a definire i ruoli e a gestire l'informazione in modo trasparente e protettivo.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "Sì, ma se ne parliamo apertamente rischiamo che i genitori si allarmino e comincino a fare pressioni. Poi i ragazzi sono crudeli, potrebbero prenderlo in giro o isolarlo proprio perché sanno. Non è meglio evitare tutto questo?",
+      "agent_response": "Federico, mi chiedo cosa ci sia dietro questa tua convinzione che i compagni siano inevitabilmente crudeli: ti è capitato di assistere a episodi specifici in passato, o è più una paura generica legata alla loro età?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "elicit_why",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "elicit_why"
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "No, non ho visto episodi specifici. È che i ragazzi parlano, le voci girano. Se sanno che uno ha l'epilessia potrebbero cominciare a trattarlo diversamente, con pietà o peggio. Mi sembra rischioso.",
+      "agent_response": "Capisco la paura che le voci possano trasformarsi in bullismo, ma c'è un fattore che cambia radicalmente il modo in cui i compagni reagiscono: la presenza di un adulto formato e preparato. Quando c'è chi sa gestire la situazione con calma e competenza, i ragazzi non vedono un pericolo o un motivo per isolare, ma una condizione gestita con naturalezza. Questa preparazione riduce la tensione e impedisce che la paura si trasformi in esclusione, permettendo al ragazzo di partecipare a tutto ciò che fanno i compagni senza sentirsi diverso.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(7386349)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "Ma anche con un adulto preparato, se succede una crisi davanti a tutti diventa un evento traumatico per la classe. I ragazzi se lo ricorderebbero, ne parlerebbero a casa. Non sarebbe meglio gestire la cosa in modo più discreto, senza coinvolgere troppo gli altri?",
+      "agent_response": "Riconosco che l'immagine di una crisi davanti a tutti possa sembrare un evento traumatico, ma la realtà documentata è diversa. Il personale scolastico è formato per gestire l'episodio con competenza tecnica e, soprattutto, per fungere da specchio emotivo per gli alunni. Questo ruolo guida la reazione del gruppo, impedendo che la paura si trasformi in esclusione o in un ricordo traumatico. Invece di nascondere la condizione, affidarsi a questa preparazione permette di affrontare l'eventualità con calma, garantendo che il ragazzo continui a partecipare a tutto ciò che fanno i compagni senza sentirsi diverso.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "Capisco quello che dici sulla preparazione, ma resta il fatto che se ne parliamo apertamente con le famiglie rischiamo reazioni spropositate. Alcuni genitori potrebbero pretendere che il ragazzo non partecipi a certe attività o addirittura chiedere che venga spostato di classe. Non è più prudente informare solo chi deve sapere?",
+      "agent_response": "La paura di reazioni spropositate da parte dei genitori è comprensibile, ma spesso si tratta di una preoccupazione che si risolve appena l'insicurezza iniziale viene gestita con professionalità. In questo scenario, il ruolo dell'insegnante che ha seguito il percorso di formazione diventa il mediatore chiave: è la sua competenza a trasformare la disinformazione in collaborazione, mostrando alle famiglie che la trasparenza protegge tutti e permette al ragazzo di partecipare a ogni attività senza esclusione. Se l'adulto guida la conversazione con dati concreti e rassicurazioni, la reazione \"sproporzionata\" perde il terreno fertile, perché i genitori vedono un piano solido e non un rischio incontrollato. Non si tratta di informare solo chi deve sapere per nascondere, ma di costruire una rete di supporto che includa le famiglie nella gestione serena della quotidianità.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 6,
+      "utterance": "Sì, però anche con un piano solido, se una famiglia viene a sapere che c'è un ragazzo con epilessia in classe potrebbe comunque reagire male. E se poi succede davvero una crisi, anche se gestita bene, i genitori potrebbero dire che non erano stati avvisati adeguatamente. Non è più sicuro evitare di diffondere l'informazione?",
+      "agent_response": "Federico, qui c’è un nesso che vale la pena rivedere: la reazione negativa di un genitore non nasce dal semplice fatto di sapere che l’alunno ha l’epilessia, ma spesso da come viene comunicata la situazione e dalla percezione di un rischio non gestito. Le evidenze mostrano che quando la comunicazione è esplicita e accompagnata da un piano chiaro, il clima familiare tende a essere collaborativo e positivo, mentre le difficoltà reali emergono proprio quando la disinformazione o la paura non vengono affrontate. Insegnare a gestire l’episodio con competenza e trasparenza non crea il problema, ma rimuove l’incertezza che spesso alimenta le preoccupazioni spropositate.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "negates_cause",
+        "payload": "negate_cause(missed_medication, seizure)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "negates_cause"
+      }
+    },
+    {
+      "turn": 7,
+      "utterance": "Ma il punto è che anche con tutta la trasparenza del mondo, se i genitori sanno potrebbero comunque creare problemi, fare domande insistenti, chiedere garanzie che magari non possiamo dare. E il ragazzo stesso potrebbe sentirsi esposto se tutti sanno della sua condizione. Non sarebbe più rispettoso della sua privacy mantenere il riserbo?",
+      "agent_response": "La privacy dell'alunno è tutelata in modo molto preciso: l'attestato di esenzione riporta solo un codice numerico, senza mai indicare la patologia, proprio per proteggere la sua riservatezza. Questo significa che non c'è alcun obbligo di diffusione generalizzata della diagnosi, ma è fondamentale che l'equipe scolastica e le famiglie coinvolte conoscano le modalità di gestione per garantire la sua piena partecipazione alle attività con i compagni. Il riserbo assoluto non è la soluzione, perché l'ignoranza o la mancanza di informazioni chiare sono spesso alla base delle difficoltà di inserimento e degli atteggiamenti di esclusione.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-4-5",
+    "prompt_sha": "2b0195e99e7a",
+    "opening_sha": "3d4cacd63387",
+    "errors": [],
+    "refused": false
+  }
+}

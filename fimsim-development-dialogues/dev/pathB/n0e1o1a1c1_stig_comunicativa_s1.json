@@ -1,0 +1,262 @@
+{
+  "persona": "n0e1o1a1c1_stig_comunicativa",
+  "seed": 1,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Ciao Alice! Sono Gabriele, piacere di conoscerti. Sai, ho appena finito il MOOC e devo dire che mi ha fatto riflettere parecchio su tante cose. Sono il papà di un ragazzo con epilessia e, francamente, ci sono ancora aspetti che mi lasciano perplesso, soprattutto quando si tratta di gestire certe situazioni a scuola. Mi piacerebbe confrontarmi con te su alcuni punti specifici, se hai tempo.",
+      "agent_response": "Piacere di conoscerti, Gabriele. Sono qui e ho tutto il tempo del mondo per ragionare insieme a te su quei punti che ti lasciano perplesso. Dimmi pure, qual è la prima situazione o il primo dubbio specifico che ti frulla in testa?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "Allora, vedi, la questione che mi preoccupa di più riguarda come parlare dell'epilessia di mio figlio con gli altri genitori e con i compagni di classe. Da un lato capisco che la trasparenza potrebbe aiutare, ma dall'altro ho il timore che divulgare troppo apertamente questa informazione possa creare problemi seri. Immagina se durante una gita scolastica dovesse avere una crisi davanti a tutti: i compagni potrebbero spaventarsi enormemente, i genitori degli altri ragazzi potrebbero reagire male, magari preoccuparsi che sia pericoloso per i loro figli. Non vorrei che mio figlio venisse poi etichettato o che si creasse un clima di ansia generale. Forse sarebbe più prudente mantenere la cosa riservata, comunicarla solo agli insegnanti e al personale scolastico che deve intervenire in caso di necessità. Che ne pensi? È davvero così importante che tutti sappiano?",
+      "agent_response": "Gabriele, capisco il timore, ma i dati raccontano una storia diversa: le difficoltà a scuola nascono quasi sempre dagli atteggiamenti inadeguati di chi sta intorno al ragazzo, non dalla sua condizione in sé. Nascondere la diagnosi non elimina il rischio di una crisi, ma toglie a compagni e famiglie la possibilità di prepararsi, trasformando l'ignoto in paura. La trasparenza, se gestita bene, crea un ambiente dove tutti sanno come agire, riducendo l'ansia e favorendo l'inclusione totale.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "negates_cause",
+        "payload": "negate_cause(missed_medication, seizure)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "negates_cause"
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "Sì, capisco il ragionamento e in teoria ha senso, ma nella pratica temo che le conseguenze possano essere devastanti. Primo punto: anche se prepari i compagni, vedere una crisi epilettica dal vivo è un'esperienza traumatica per dei bambini o ragazzi, non possiamo minimizzare l'impatto psicologico che potrebbe avere su di loro. Secondo punto: i genitori degli altri studenti potrebbero non essere così razionali come vorremmo - alcuni potrebbero iniziare a preoccuparsi che la presenza di mio figlio rappresenti un rischio durante le attività scolastiche, potrebbero fare pressioni sulla scuola. Terzo punto: mio figlio stesso potrebbe sentirsi esposto, sotto i riflettori, diverso dagli altri proprio perché tutti sanno. La privacy non è forse un diritto da tutelare? Mi chiedo se questa trasparenza totale non rischi di creare più problemi di quanti ne risolva. Come possiamo essere certi che parlarne apertamente non porti a conseguenze negative irreversibili per lui?",
+      "agent_response": "Gabriele, hai ragione a non voler minimizzare l’impatto emotivo di una crisi: è un momento intenso per chi la osserva. Tuttavia, ciò che determina se quella paura si trasforma in un trauma o in una semplice emozione gestita è la presenza di un adulto formato e preparato. Quando i compagni sanno che non devono fare nulla di eroico ma solo seguire le indicazioni di chi ha competenza, l’ansia si dissolve e l’evento resta un episodio gestito, non un’esperienza devastante. La privacy di tuo figlio è tutelata non nascondendo la sua condizione, ma gestendo la comunicazione in modo che l’attenzione resti su di lui come compagno, non come caso clinico. Pensi che, sapendo di avere un riferimento adulto pronto ad agire, i ragazzi si sentirebbero più al sicuro o più spaventati?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "Guarda, apprezzo quello che dici sulla formazione degli adulti e sulla gestione dell'evento, ma mi sembra che tu stia sottovalutando quanto possa essere sconvolgente per dei ragazzi assistere a una crisi, anche con un adulto preparato presente. Non stiamo parlando di un graffio al ginocchio: stiamo parlando di convulsioni, di perdita di controllo del corpo, di qualcosa che oggettivamente fa paura a chi non l'ha mai visto. E poi, anche ammettendo che gli insegnanti siano perfettamente formati - cosa che francamente andrebbe verificata con protocolli scritti e certificazioni precise - come possiamo controllare le reazioni dei genitori degli altri bambini? Alcuni potrebbero iniziare a chiedere che mio figlio non partecipi a certe attività, potrebbero creare un clima ostile. Il punto è questo: se nessuno sa, questi problemi non si presentano nemmeno. La discrezione non è negare la condizione, è proteggerlo da conseguenze sociali che potrebbero segnarlo per anni. Non vedi il rischio concreto che parlarne apertamente possa ritorcersi contro di lui?",
+      "agent_response": "La paura di una reazione ostile è comprensibile, ma spesso si materializza proprio quando non ci sono protocolli chiari e formazione adeguata. Quando la scuola ha un piano scritto e il personale sa esattamente cosa fare, l'incertezza sparisce e i genitori si sentono rassicurati dalla competenza, non dalla segretezza. Preparare l'ambiente significa proprio garantire che tuo figlio partecipi a tutto come gli altri, senza esclusioni.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": true,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "Alice, senti, io sono assolutamente d'accordo sul fatto che servano protocolli chiari, formazione certificata e un piano scritto dettagliato - anzi, pretendo che ci siano prima di qualsiasi attività che comporti rischi. Ma questo non cambia il nocciolo della questione: anche con tutte le precauzioni del mondo, il fatto che i compagni e le loro famiglie sappiano dell'epilessia di mio figlio crea un'esposizione che potrebbe avere conseguenze imprevedibili e dannose. Primo: non tutti i genitori sono ragionevoli, alcuni potrebbero comunque reagire in modo irrazionale e creare tensioni. Secondo: i ragazzi parlano tra loro, e le informazioni possono essere distorte, amplificate, trasformate in pettegolezzi che lo etichettano. Terzo: mio figlio ha diritto a essere visto per chi è, non come 'quello con l'epilessia'. Mantenere la cosa riservata, comunicandola solo al personale strettamente necessario, mi sembra la strategia più sicura per proteggerlo da stigmatizzazione e isolamento sociale. Perché dovremmo correre il rischio di esporlo quando possiamo evitarlo del tutto gestendo la cosa in modo discreto e professionale?",
+      "agent_response": "La preoccupazione che le informazioni possano trasformarsi in pettegolezi è legittima, ma è proprio la presenza di un adulto formato e competente a cambiare la dinamica della classe. Questo mediatore non si limita a gestire l'emergenza, ma modella il modo in cui i compagni percepiscono e raccontano l'evento, trasformando la paura iniziale in rispetto e curiosità positiva. Quando c'è un riferimento autorevole che spiega con calma cosa sta succedendo, il rischio che la notizia si distorca o diventi un'etichetta si riduce drasticamente, perché il gruppo impara a guardare l'alunno come un compagno da supportare, non come un caso clinico. Riusciresti a immaginare come questo adulto potrebbe guidare il dialogo tra i ragazzi per far sì che la loro conversazione risulti protettiva invece che stigmatizzante?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "Alice, apprezzo la tua fiducia nelle capacità degli adulti di guidare il dialogo, ma mi sembra che tu stia dipingendo uno scenario ideale che nella realtà concreta delle scuole italiane è difficilissimo da realizzare. Voglio dire, primo: quanti insegnanti hanno davvero ricevuto una formazione specifica e approfondita su come mediare queste conversazioni? Vorrei vedere i curricula formativi, i certificati, le ore di training documentate. Secondo: anche ammettendo che l'insegnante sia bravissimo, non può controllare cosa i ragazzi si dicono fuori dalla classe, nei corridoi, a casa, sui social. Le informazioni sfuggono di mano, si trasformano, si amplificano. Terzo: il punto fondamentale è che una crisi epilettica, anche spiegata nel modo più rassicurante possibile, resta un evento che colpisce profondamente chi lo vede, soprattutto se si tratta di ragazzi giovani. Il trauma visivo non si cancella con le parole giuste. E quarto: perché dovremmo mettere mio figlio in questa posizione vulnerabile quando esiste un'alternativa più sicura? Tenere la cosa riservata, condividerla solo con chi deve intervenire professionalmente, elimina alla radice tutti questi rischi. Non è forse questa la vera protezione?",
+      "agent_response": "Il fatto che le informazioni possano uscire dalla classe è una paura concreta, ma non è la regola: è la presenza di un adulto formato e preparato a cambiare la dinamica. Questo mediatore non si limita a gestire l'emergenza, ma modella il modo in cui i compagni percepiscono e raccontano l'evento, trasformando la paura iniziale in rispetto e curiosità positiva. Quando c'è un riferimento autorevole che spiega con calma cosa sta succedendo, il rischio che la notizia si distorca o diventi un'etichetta si riduce drasticamente, perché il gruppo impara a guardare l'alunno come un compagno da supportare, non come un caso clinico. Riusciresti a immaginare come questo adulto potrebbe guidare il dialogo tra i ragazzi per far sì che la loro conversazione risulti protettiva invece che stigmatizzante?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 6,
+      "utterance": "Alice, mi stai chiedendo di immaginare uno scenario ideale, ma io devo ragionare sulla realtà concreta di mio figlio. Sì, in teoria posso immaginare un insegnante che spiega con calma, che trasforma la paura in curiosità positiva, che guida i ragazzi verso il rispetto. Ma nella pratica? Primo: dove sono questi insegnanti così formati? Voglio nomi, voglio vedere i loro attestati di formazione specifica sull'epilessia, voglio sapere quante ore hanno dedicato a questo tema. Secondo: anche il migliore degli insegnanti non può essere presente ventiquattro ore su ventiquattro - cosa succede quando i ragazzi escono da scuola, quando parlano tra loro senza supervisione, quando raccontano ai genitori a casa? Terzo: tu continui a parlare di 'riduzione drastica del rischio', ma io sto parlando di eliminazione totale del rischio. Se nessuno sa, non c'è nessuna informazione da distorcere, nessuna etichetta da applicare, nessun pettegolezzo da gestire. Quarto: e soprattutto, perché dovremmo esporre mio figlio a questo esperimento sociale quando la discrezione professionale offre una protezione certa e immediata? Non capisco proprio quale vantaggio concreto, tangibile e verificabile ci sarebbe nel rendere pubblica la sua condizione rispetto al mantenerla riservata.",
+      "agent_response": "Gabriele, la tua richiesta di eliminare il rischio nasconde un presupposto che va rimesso a fuoco: non è la conoscenza della condizione a generare il pregiudizio, ma l’assenza di competenza e di informazione corretta. Le evidenze mostrano che le difficoltà e le esclusioni che subiscono gli alunni con epilessia derivano spesso proprio dagli atteggiamenti inadeguati di chi li circonda, non dalla loro presenza. La vera protezione non sta nel nascondere la realtà, ma nel promuovere consapevolezza e istruzione sulla epilessia per ridurre stigma e discriminazione. Se i compagni e le famiglie comprendono cosa accade, la paura si dissolve e l’alunno viene visto per chi è, non come un problema. Come ti sentiresti se sapessi che la classe è stata guidata verso una comprensione matura, rendendo l’esclusione socialmente inaccettabile?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "negates_cause",
+        "payload": "negate_cause(missed_medication, seizure)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "negates_cause"
+      }
+    },
+    {
+      "turn": 7,
+      "utterance": "Alice, capisco il tuo punto di vista teorico, ma mi sembra che tu stia invertendo causa ed effetto. Dici che le difficoltà derivano dagli atteggiamenti inadeguati, non dalla presenza della condizione - ma è proprio la conoscenza della condizione che attiva quegli atteggiamenti inadeguati! Se nessuno sa, quegli atteggiamenti non si manifestano proprio. Primo punto: tu parli di 'promuovere consapevolezza', ma nella realtà concreta questo significa esporre mio figlio come caso di studio davanti a tutta la classe e alle famiglie. Secondo: anche ammettendo che la classe venga 'guidata verso una comprensione matura' - e qui vorrei vedere il programma dettagliato, chi lo conduce, con quali competenze certificate, in quante sessioni - questo non garantisce affatto che l'esclusione diventi 'socialmente inaccettabile'. I ragazzi sono imprevedibili, le dinamiche di gruppo sono complesse. Terzo: mi chiedi come mi sentirei se la classe fosse ben preparata, ma io ti chiedo: come mi sentirei se invece, nonostante tutti gli sforzi, mio figlio diventasse comunque 'quello diverso', quello da evitare nelle attività rischiose, quello di cui i genitori parlano con preoccupazione? Il silenzio discreto elimina questi scenari alla radice. Perché dovrei rischiare quando posso proteggere?",
+      "agent_response": "Gabriele, capisco la paura di vedere tuo figlio ridotto a un'etichetta, ma la realtà documentata ci dice che le esclusioni e i bullismi nascono proprio dalla scarsa informazione e dagli atteggiamenti errati di chi lo circonda, non dal fatto che la sua condizione sia nota. Il punto cruciale non è nascondere la diagnosi, ma garantire che ci sia un adulto formato e competente che agisca da mediatore nella classe. Questo riferimento autorevole cambia concretamente la dinamica del gruppo: quando i compagni hanno un adulto che spiega con calma cosa accade e guida la conversazione, la paura si trasforma in rispetto e il rischio che la notizia diventi un pettegolezzo dannoso si riduce drasticamente. Non si tratta di esporlo come caso di studio, ma di usare la presenza di questo esperto per proteggere la sua dignità e favorire un'inclusione reale. Come ti sentiresti sapendo che c'è una figura specifica, preparata e presente, il cui unico scopo è garantire che i compagni lo vedano come un pari e non come un problema da gestire in silenzio?",
+      "features": {
+        "anticipatory": true,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-4-5",
+    "prompt_sha": "969970e64196",
+    "opening_sha": "3d4cacd63387",
+    "errors": [],
+    "refused": false
+  }
+}

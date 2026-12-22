@@ -1,0 +1,262 @@
+{
+  "persona": "n0e0o0a0c1_stig_comunicativa",
+  "seed": 4,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Federica.",
+      "agent_response": "Piacere di conoscerti, Federica. Sono qui per fare chiarezza insieme sui temi del corso e per aiutarti a gestire al meglio la classe. Dimmi, c'è un aspetto specifico o una situazione che ti preoccupa in questo momento?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "Sì. Ho un ragazzo con epilessia in classe e mi chiedo come gestire la comunicazione con gli altri genitori. Non vorrei che si creassero problemi inutili.",
+      "agent_response": "Federica, la tua attenzione alla comunicazione con le famiglie è un ottimo punto di partenza per evitare fraintendimenti. Il corso evidenzia che le difficoltà scolastiche dei ragazzi con epilessia derivano spesso proprio da atteggiamenti non idonei da parte di genitori, insegnanti e compagni. Per questo è fondamentale gestire le informazioni con delicatezza, rispettando la privacy dell'alunno e concentrandoci sulla sua piena partecipazione alle attività insieme ai compagni.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "Ma infatti, proprio per questo credo sia meglio non dire nulla. Se i genitori sapessero che c'è un ragazzo con epilessia potrebbero preoccuparsi, fare domande, magari creare tensioni. Meglio evitare, no?",
+      "agent_response": "Capisco che tu stia cercando di proteggere la serenità della classe, ma mi chiedo qual è la ragione precisa per cui ritieni che il silenzio sia la soluzione migliore: è la paura di possibili reazioni negative o c'è un altro aspetto specifico che ti frena?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "elicit_why",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "elicit_why"
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "Guarda, se i genitori venissero a sapere che c'è un ragazzo con epilessia, potrebbero pensare che sia pericoloso per i loro figli, che possa succedere qualcosa di grave durante le lezioni. Potrebbero chiedere che venga gestito separatamente o addirittura protestare. Preferisco evitare tutto questo e tenere la cosa riservata.",
+      "agent_response": "Capisco la tua preoccupazione per le reazioni dei genitori, ma il rischio di tensioni si riduce notevolmente quando chi è presente è preparato. La formazione degli adulti e la presenza di un supporto competente cambiano radicalmente la percezione della situazione, trasformando l'ansia iniziale in fiducia e serenità. Invece di nascondere la diagnosi, che potrebbe alimentare sospetti e pettegolezzi, possiamo costruire un clima di sicurezza condivisa dove la partecipazione del ragazzo è garantita e protetta da chi sa esattamente come intervenire. Che ne pensi di affrontare il tema con la classe e le famiglie proprio partendo da questa preparazione concreta?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "Non sono convinta. Anche con la preparazione, se dovesse succedere una crisi davanti agli altri bambini o durante una gita, sarebbe un evento traumatico. I genitori non me lo perdonerebbero mai. È meglio che nessuno sappia, così evitiamo problemi.",
+      "agent_response": "Riconosco che l'idea di una crisi improvvisa possa sembrare terrificante, ma la realtà documentata è diversa: quando gli adulti presenti sono formati e sanno esattamente cosa fare, l'evento non diventa mai un trauma, ma si trasforma in un momento di gestione ordinata e sicura. È proprio la competenza di chi è accanto al ragazzo a cambiare radicalmente la percezione dei presenti, impedendo che l'ansia si trasformi in panico o in colpevolizzazione verso di te. Invece di nascondere la situazione, che alimenta solo il sospetto, possiamo puntare su questa preparazione concreta per garantire che il ragazzo partecipi sempre a tutto con i compagni, sapendo che il gruppo è al sicuro. Che ne pensi di organizzare un momento di chiarimento con le famiglie proprio per condividere queste procedure di sicurezza?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "Ma anche se sapessero cosa fare, il solo fatto che possa succedere una crisi è un rischio che molti genitori non vorrebbero correre. E se poi qualcuno inizia a parlarne fuori dalla scuola? Si creerebbe un clima pesante attorno al ragazzo. Meglio gestire tutto in modo discreto e riservato, senza coinvolgere gli altri.",
+      "agent_response": "Federica, il timore che la notizia esca dalla scuola e crei un clima pesante è comprensibile, ma la realtà spesso è diversa. Quando gli adulti e i compagni sono preparati e sanno come reagire, l'evento non diventa un scandalo, ma un momento di gestione ordinata e sicura. È proprio la competenza di chi è presente a impedire che l'ansia si trasformi in pettegolezzo o in esclusione, proteggendo la dignità del ragazzo e garantendo la sua piena partecipazione alle attività con il gruppo. Invece di nascondere la situazione, possiamo usare questa preparazione come scudo contro i pregiudizi, costruendo un ambiente in cui la serenità di tutti è tutelata dalla conoscenza concreta. Che ne pensi di affrontare il tema con le famiglie proprio per creare questa rete di sicurezza condivisa?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 6,
+      "utterance": "Alice, capisco quello che dici, ma secondo me stai sottovalutando le reazioni delle persone. Anche con tutta la preparazione del mondo, se dovesse succedere qualcosa davanti agli altri, i genitori si spaventerebbero e potrebbero reagire male. Non voglio rischiare. È più sicuro tenere la cosa privata e gestirla io con discrezione.",
+      "agent_response": "Non ho a disposizione contenuti certificati che descrivano come reagiscono i genitori o quali siano le conseguenze sociali di una crisi epilettica in ambito scolastico. Ti chiedo quindi di rivolgerti al neurologo o allo specialista che segue l'alunno per una valutazione precisa e aggiornata su questo aspetto.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 7,
+      "utterance": "Va bene, posso sentire il neurologo. Ma intanto, fino a quando non avrò parlato con lui, preferisco non dire nulla alle famiglie. È la soluzione più prudente per tutti.",
+      "agent_response": "Riconosco che attendere il parere del neurologo sia un passo logico, ma fermare la comunicazione con le famiglie nel frattempo crea un vuoto che spesso alimenta più ansia che non la sua trasparenza. La chiave per evitare reazioni negative non è il silenzio, ma la presenza di adulti formati che sanno gestire la situazione con competenza. Se i genitori sanno che chi è lì dentro ha le procedure chiare e il supporto necessario, la loro preoccupazione si trasforma in fiducia, e il rischio di un clima pesante si riduce drasticamente. Che ne pensi di informarli solo su questa rete di sicurezza, senza entrare nei dettagli clinici, proprio mentre il ragazzo continua a partecipare a tutto con i compagni?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-4-5",
+    "prompt_sha": "29278701f3ae",
+    "opening_sha": "3d4cacd63387",
+    "errors": [],
+    "refused": false
+  }
+}

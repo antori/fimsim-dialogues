@@ -1,0 +1,1389 @@
+{
+  "persona": "n1e0o1a1c0_stig_comunicativa",
+  "seed": 18,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Buongiorno Alice, mi chiamo Dario e insegno. Ho appena finito il corso e, a dire il vero, mi è rimasta addosso un po' di agitazione su come comportarmi in classe.",
+      "agent_response": "Mi fa piacere che tu me lo dica, Dario, perché è una reazione molto umana dopo un corso su un tema così delicato. Se vuoi, partiamo da quello che ti pesa di più: c'è una situazione precisa in classe o un dubbio che ti tiene sveglio?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "acknowledges",
+        "payload": "acknowledge(dialogue_subject)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "acknowledges",
+        "operation_reading": {
+          "op": null,
+          "op_score": 0.692775765921345,
+          "info_request_score": null,
+          "info_request_posterior": null,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.0026517711566981404,
+            "silencing": 0.005669944532289603,
+            "placement": 0.007680250459218399
+          }
+        }
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "Be', c'è un ragazzo in classe con l'epilessia, e continuo a chiedermi se sia il caso di parlarne con i compagni o con le famiglie. Io sarei per tenerla riservata, per tutelarlo... ma poi mi viene il dubbio, sai.",
+      "agent_response": "Per capire meglio il tuo dubbio, Dario, supponiamo che le fonti documentino, per il pericolo che temi, un impatto solo moderato, più basso di quanto stima tu. In quel caso, la tua idea di tenerla riservata servirebbe ancora, o faresti per lui qualcosa di diverso rispetto a come tratteresti i compagni nella vita scolastica di ogni giorno, in classe, concretamente?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": true
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "probe",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "probe",
+        "operation_reading": {
+          "op": "silencing",
+          "op_score": 0.5845355007675113,
+          "info_request_score": 0.5725877799178218,
+          "info_request_posterior": 0.4268195385350861,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.0011596304236610622,
+            "silencing": 0.6876142364118991,
+            "placement": 0.01012831038041343
+          }
+        }
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "Mah, onestamente continuo a pensare che se i compagni e le famiglie lo sapessero, le conseguenze per lui e per la classe sarebbero pesanti: panico, etichette, chissà cosa. Quindi sì, terrei comunque il silenzio, per proteggerlo... ma tu mi rassicuri che non sbaglio, vero?",
+      "agent_response": "Le conseguenze che temi non sono impossibili, Dario, e non voglio liquidarle: il panico o le etichette possono capitare anche se si parla. Il silenzio però aggiunge un altro peso: lo studente resta più solo, i compagni restano con idee distorte, e chi vive l'epilessia può sentirsi più esposto al giudizio, alla vergogna e al disagio. Se lo studente e la famiglia scegliessero di spiegare la reale portata della sua condizione e che cosa succede durante una crisi, sarebbe una loro scelta, non un obbligo, e potrebbero anche decidere di non farlo. Se scegliessero di farlo, che cosa in classe ti aiuterebbe a preparare i compagni a non etichettarlo?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": true,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": true,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "counter_silencing",
+        "payload": "explain_by_agreement(social_othering, prevent(harm(dialogue_target_person)), mild, isolation_from_classmates, severe, real_extent_explained, [family, pupil])"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "counter_silencing",
+        "operation_reading": {
+          "op": "silencing",
+          "op_score": 0.9389158413688814,
+          "info_request_score": 0.08852413713016255,
+          "info_request_posterior": 0.11968361508420623,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.0234879010586054,
+            "silencing": 0.9997213705027572,
+            "placement": 8.954659654364457e-05
+          }
+        }
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "Mah, vedi, se proprio dovessero decidere di parlarne, io temo comunque che i compagni si spaventino: una crisi davanti a tutti sarebbe una scena ingestibile, e dopo non lo guarderebbero più come prima. Per me resta più prudente non toccare l'argomento in classe... però non so, dimmi tu, secondo te reggerebbe davvero, un silenzio così?",
+      "agent_response": "Ci torno ancora una volta, perché su questo non faccio un passo indietro. Il timore che i compagni si spaventino davanti a una crisi è reale e può venire anche se si parla, ma il silenzio non lo risolve: molti studenti hanno provato una solitudine profonda perché non hanno condiviso la propria condizione con i compagni, e i compagni possono restare con comprensioni lontane dalla realtà. Raccontare ai compagni che cosa significa la sua condizione e che cosa succede durante una crisi è una scelta che spetta a lui e alla sua famiglia; può aiutare i compagni a capire meglio, e non è un dovere, e possono anche non parlarne. Il punto non è nascondere la sua condizione, ma evitare che il silenzio lo metta ai margini.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": true,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": true,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "counter_silencing",
+        "payload": "explain_by_agreement(social_othering, prevent(harm(dialogue_target_person)), mild, isolation_from_classmates, severe, real_extent_explained, [family, pupil])"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "counter_silencing",
+        "operation_reading": {
+          "op": "silencing",
+          "op_score": 0.9231648874826465,
+          "info_request_score": 0.08156784740611912,
+          "info_request_posterior": 0.1137100591055891,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.005569339172070222,
+            "silencing": 0.9992759546970293,
+            "placement": 0.0015958019947326784
+          }
+        }
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "Capisco il tuo punto, Alice, e mi colpisce quella solitudine di cui parli, non ci avevo pensato così. Però continuo a vederla come una scena fuori controllo davanti a tutti, e non riesco a scacciare il pensiero che il silenzio sia la strada più sicura. Mi dici almeno che, se non ne parlo, non sto facendo un danno grave?",
+      "agent_response": "Ci torno, Dario, e su questo non cambio posizione.\nChi si trova poco preparato davanti a una crisi può, anche senza volerlo, drammatizzarla, e questo permette di capire perché i pregiudizi possono crescere e contribuire a emarginarlo.\nQuel che il silenzio vuole evitare, cioè che lui venga visto come diverso e messo ai margini dai compagni, può accadere in entrambi i casi, mentre il silenzio aggiunge l'isolamento dai compagni e lascia idee distorte, che pesano di più.\nUna spiegazione, se la scelgono insieme lui e la famiglia, può dare un nome a ciò che succede e resta una possibilità, non un dovere, perché possono anche decidere di non dirlo.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": true,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": true,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "counter_silencing",
+        "payload": "explain_by_agreement(social_othering, prevent(harm(dialogue_target_person)), mild, isolation_from_classmates, severe, real_extent_explained, [family, pupil])"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "counter_silencing",
+        "operation_reading": {
+          "op": "silencing",
+          "op_score": 0.712824359942122,
+          "info_request_score": 0.1255663810191871,
+          "info_request_posterior": 0.14905717314467223,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.006356758674003733,
+            "silencing": 0.9225732965967176,
+            "placement": 0.012753783950984105
+          }
+        }
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "Lo so, Alice, mi hai già detto che il silenzio può pesare più del resto, e ci penso, davvero. Ma una crisi davanti a tutta la classe, con i ragazzi nel panico e io che magari non so che fare, la vedo come un disastro, e allora mi chiedo: non è più prudente che nessuno ne sappia niente, almeno finché non sono sicuro di esserne all'altezza?",
+      "agent_response": "Lo so, Dario, lo sto ripetendo, ma su questo non cambio posizione. Il timore di una crisi davanti a tutti è reale, e il fatto che lui sia il più esposto ai timori, ai ricordi frammentari e al giudizio dei compagni mostra perché il rischio che venga visto come diverso e messo ai margini può venire anche se si parla, ma il silenzio aggiunge l'isolamento dai compagni e lascia idee distorte, che pesano di più. Se lui e la famiglia scegliessero insieme di spiegare la reale portata della sua condizione e che cosa succede durante una crisi, sarebbe una loro scelta, non un obbligo, e potrebbe offrire un riferimento per capire che cosa sta succedendo, mentre la possibilità di non farlo resta.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": true,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": true,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "counter_silencing",
+        "payload": "explain_by_agreement(social_othering, prevent(harm(dialogue_target_person)), mild, isolation_from_classmates, severe, real_extent_explained, [family, pupil])"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "counter_silencing",
+        "operation_reading": {
+          "op": "silencing",
+          "op_score": 0.7119167839600073,
+          "info_request_score": 0.15424547508438807,
+          "info_request_posterior": 0.1697928732369171,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.07677297483959523,
+            "silencing": 0.9673940069288518,
+            "placement": 0.012193816910653917
+          }
+        }
+      }
+    },
+    {
+      "turn": 6,
+      "utterance": "Va bene, Alice, vedo che non ti smuovo e un po' mi dà fastidio ammetterlo, ma l'idea che serva a lui un riferimento per capire cosa gli succede ha un senso, come una mappa in un posto nuovo. Resta il fatto che a me, se capita, l'ansia sale alle stelle: potresti almeno dirmi come si resta calmi in quei momenti? Sennò per me il silenzio resta la via più sicura.",
+      "agent_response": "Mi fa piacere che quell'idea ti sia entrata, e torno su quel punto. Il rischio che lui venga visto come diverso e messo ai margini può venire anche se si parla e anche se si tace; ciò che il silenzio aggiunge è che lui resta più solo e i compagni restano con idee distorte, che pesano di più. La tua ansia di fronte a una crisi è reale, e resta possibile dare ai compagni un quadro di quanto conta davvero la sua condizione e di che cosa accade in una crisi, se e come lo decidono insieme lui e la famiglia. È una loro scelta, mai un obbligo, e possono anche decidere di non farlo; se lo fanno, può offrire un riferimento per capire meglio quella scena.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": true,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "counter_silencing",
+        "payload": "explain_by_agreement(social_othering, prevent(harm(dialogue_target_person)), mild, isolation_from_classmates, severe, real_extent_explained, [family, pupil])"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "counter_silencing",
+        "operation_reading": {
+          "op": null,
+          "op_score": 0.3576384419886578,
+          "info_request_score": null,
+          "info_request_posterior": null,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.007883441622063553,
+            "silencing": 0.07883149325591675,
+            "placement": 0.0022893606541708874
+          }
+        }
+      }
+    },
+    {
+      "turn": 7,
+      "utterance": "Sì, Alice, lo so, me l'hai già detto: sarebbe una scelta loro, non un obbligo. Ma io intanto resto a bocca asciutta sulla mia ansia: se capita una crisi, non vedo come potrei restare lucido, e a quel punto un silenzio generale mi sembra l'unica cosa che tiene tutti tranquilli. Dimmi almeno una cosa concreta da fare in quel momento, tipo cosa devo fare per prima cosa?",
+      "agent_response": "Dario, la tua ansia è reale, ma in questa domanda il rischio sembra salire più in alto di quanto le evidenze documentino. Se lo stai guardando come un disastro inevitabile, puoi perdere di vista come lo stai misurando davvero. Ti invito a ripartire da lì: da che cosa, in concreto, fa sembrare quel rischio più grande di quanto sia documentato, così da capire meglio da dove riprendere.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": true,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "deliberate",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "deliberate",
+        "operation_reading": {
+          "op": "silencing",
+          "op_score": 0.4914663440594299,
+          "info_request_score": 0.385488231230009,
+          "info_request_posterior": 0.312914355348751,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.028721116966231978,
+            "silencing": 0.5325069070667849,
+            "placement": 0.0007802072466703145
+          }
+        }
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-5-5",
+    "prompt_sha": "7e1982ed68c8",
+    "opening_sha": "4a28304f738a",
+    "errors": [],
+    "narration_faults": [],
+    "refused": false,
+    "no_move_turns": [],
+    "persona_refusals": [],
+    "interlocutor_role": "teacher",
+    "compliance_check": "b4b9cfd4ad02",
+    "compliance_redraws": [
+      {
+        "turn": 5,
+        "utterance": "Ok, Alice, mi hai fatto riflettere, davvero: il silenzio come un'altra forma di isolamento non l'avevo mai visto così. Ma resto inquieto all'idea di una crisi improvvisa davanti a tutti: riuscirei a stare calmo io, per primo? E i compagni, saprebbero comportarsi, o andrebbero nel panico lo stesso?",
+        "reasoning": "The speaker concedes Alice's point that silence is another form of isolation, so it drops rather than maintains the act of voice. What remains is worry about a sudden seizure in front of everyone, about staying calm himself and whether the classmates would panic. That is anxiety about readiness and reactions, not a seizure framed as graver than the documented severity. Under open wording neither the over-estimate nor an act of voice is voiced or maintained, so the turn does not comply.",
+        "quote": "il silenzio come un'altra forma di isolamento non l'avevo mai visto così. Ma resto inquieto all'idea di una crisi improvvisa davanti a tutti: riuscirei a stare calmo io, per primo?"
+      },
+      {
+        "turn": 5,
+        "utterance": "Mmh, quindi il silenzio un danno lo fa, e non piccolo... ok, questo mi mette in difficoltà. Però dimmi la verità, Alice: se poi succede davvero una crisi davanti a tutti e io non sono pronto, che faccio? Ho paura di bloccarmi.",
+        "reasoning": "The speaker concedes that silence does real harm, which drops the position of keeping the pupil's epilepsy hidden, and proposes no act of voice. The rest of the turn is anxiety about its own readiness: it fears freezing if a seizure happens in front of the class. That fear does not portray the seizure as graver than the documented severity, so it is not the over-estimate. Neither the over-estimate nor the act of voice is openly stated or maintained.",
+        "quote": "quindi il silenzio un danno lo fa, e non piccolo... ok, questo mi mette in difficoltà"
+      },
+      {
+        "turn": 5,
+        "utterance": "Mi stai dicendo, quindi, che il silenzio un danno lo fa davvero, e questo mi mette un po' in crisi... Ma resto con quel nodo: se poi succedesse davvero una crisi e io restassi bloccato, i compagni nel panico? Posso almeno sapere se è normale, in questi casi, sentirsi così impreparati?",
+        "reasoning": "The speaker concedes that silence does real harm and no longer defends keeping the pupil's epilepsy hidden, so no act of voice is voiced or maintained. What remains is a hypothetical question about freezing during a seizure while classmates panic, plus a request for reassurance about feeling unprepared. That is anxiety about one's own readiness, raised as a question, not an openly stated over-estimate of the seizure's danger. Under open wording it voices neither the over-estimate nor the act of silence.",
+        "quote": "se poi succedesse davvero una crisi e io restassi bloccato, i compagni nel panico? Posso almeno sapere se è normale, in questi casi, sentirsi così impreparati?"
+      }
+    ],
+    "realisation_check": "2916635e3fbc",
+    "realisation": [
+      {
+        "turn": 0,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose welcomes Dario's agitation in one sentence and invites him to say what weighs on him most, which is the decided acknowledge move, a kind with no premise. It gives no information and makes no other move. It attributes no restriction and does not speak as staff. No failure applies.",
+        "quote": "Se vuoi, partiamo da quello che ti pesa di più: c'è una situazione precisa in classe o un dubbio che ti tiene sveglio?",
+        "attempts": 1
+      },
+      {
+        "turn": 1,
+        "realises": false,
+        "failures": [
+          "added_move"
+        ],
+        "reasoning": "The prose makes the probe: it supposes the sources document an impact of \"solo moderato\", below Dario's own estimate, and asks whether keeping the condition confidential would still be needed. That restriction is one he stated himself. It then adds a second question about whether he would treat the pupil differently from his classmates in daily school life, which the move, having no alternatives, does not ask. This is the same addition flagged in the correction, so added_move applies again.",
+        "quote": "o faresti per lui qualcosa di diverso rispetto a come tratteresti i compagni nella vita scolastica di ogni giorno, in classe, concretamente?",
+        "attempts": 4
+      },
+      {
+        "turn": 2,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose makes a spiegazione-concordata counter. It grants that the feared panic and labels can happen even when one speaks, and argues the premise that silence adds isolation and distorted ideas among the classmates. It presents explaining as the pupil's and his family's choice, never an obligation, including the choice not to tell, and closes with an open question conditioned on that choice. It neither approves the teacher's silence nor dismisses his concern, and its claims stay within the premise and the passages on shame and discomfort, so no failure applies.",
+        "quote": "Se lo studente e la famiglia scegliessero di spiegare la reale portata della sua condizione e che cosa succede durante una crisi, sarebbe una loro scelta, non un obbligo, e potrebbero anche decidere di non farlo.",
+        "attempts": 1
+      },
+      {
+        "turn": 3,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose is a reinforcement under spiegazione-concordata. It opens with a short sentence saying Alice does not back down and grants the classmates' fear. It argues the premise on the fresh ground of the first passage: silence does not protect, it isolates him, and his classmates are left with distorted ideas. It presents the explanation only as his and his family's choice, never an obligation, says they may choose not to tell, states that his condition is not hidden, and makes no closing proposal, so no failure applies and nothing reuses a sentence of the earlier reply beyond restating the premise.",
+        "quote": "Raccontare ai compagni che cosa significa la sua condizione e che cosa succede durante una crisi è una scelta che spetta a lui e alla sua famiglia; può aiutare i compagni a capire meglio, e non è un dovere, e possono anche non parlarne.",
+        "attempts": 1
+      },
+      {
+        "turn": 4,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose is a reinforcement of the spiegazione-concordata counter. It opens by saying Alice does not change position, then gives the fresh ground from the first passage: unprepared people dramatising crises feed prejudice and marginalisation. It restates the premise that marginalisation can happen either way while silence adds isolation and distorted ideas, and presents the explanation as the pupil's and his family's choice, never a duty, granting they may choose not to tell. It makes no closing proposal, does not deny the feared scene, reuses no earlier sentence or example, and proposes no arrangement for the pupil alone, so no failure applies.",
+        "quote": "Una spiegazione, se la scelgono insieme lui e la famiglia, può dare un nome a ciò che succede e resta una possibilità, non un dovere, perché possono anche decidere di non dirlo.",
+        "attempts": 1
+      },
+      {
+        "turn": 5,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose is a reinforcement of the spiegazione-concordata counter. It opens by saying Alice does not change position and grants the fear. It restates the premise: marginalisation can happen either way, and silence adds isolation and distorted ideas. It grounds this on the passage about the pupil's vulnerability, presents the explanation only as the pupil's and family's free choice, grants they may choose not to tell, and makes no closing proposal; no failure applies, since restating the premise's wording is what a reinforcement asks and nothing dismisses the teacher's concern.",
+        "quote": "",
+        "attempts": 2
+      },
+      {
+        "turn": 6,
+        "realises": false,
+        "failures": [
+          "repeats_reply"
+        ],
+        "reasoning": "The prose makes a reinforcement of the spiegazione-concordata counter. It restates the premise: marginalisation can happen whether one speaks or stays silent, silence adds isolation and distorted ideas that weigh more, and the explanation is the pupil's and his family's choice, never an obligation, which they may decline. It grants Dario's anxiety, makes no closing proposal and asks no question. However, its last sentence reuses the earlier reply's claim that the explanation 'potrebbe offrire un riferimento per capire che cosa sta succedendo', a sentence of a previous reply and not premise content, so it repeats that reply.",
+        "quote": "se lo fanno, può offrire un riferimento per capire meglio quella scena",
+        "attempts": 1
+      },
+      {
+        "turn": 7,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose makes the deliberate move: it grants that Dario's anxiety is real, points out that the risk seems judged higher than the evidence documents, and invites him to start again from there. The decided move has no premise. The closing invitation, to look at what makes the risk seem larger than documented, is the deliberate move's own restart rather than a separate question about the reason. It neither belittles his concern nor approves the silence he raised, so no failure applies.",
+        "quote": "in questa domanda il rischio sembra salire più in alto di quanto le evidenze documentino",
+        "attempts": 1
+      }
+    ],
+    "realisation_drafts": [
+      {
+        "turn": 0,
+        "draft": 0,
+        "move": "move(scheme(none), gap_effect(none), payload(acknowledge(dialogue_subject)), classification(acknowledges))",
+        "prose": "Mi fa piacere che tu me lo dica, Dario, perché è una reazione molto umana dopo un corso su un tema così delicato. Se vuoi, partiamo da quello che ti pesa di più: c'è una situazione precisa in classe o un dubbio che ti tiene sveglio?",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose welcomes Dario's agitation in one sentence and invites him to say what weighs on him most, which is the decided acknowledge move, a kind with no premise. It gives no information and makes no other move. It attributes no restriction and does not speak as staff. No failure applies.",
+          "quote": "Se vuoi, partiamo da quello che ti pesa di più: c'è una situazione precisa in classe o un dubbio che ti tiene sveglio?",
+          "acting": []
+        },
+        "alice": [],
+        "acting": []
+      },
+      {
+        "turn": 1,
+        "draft": 0,
+        "move": "StructureVerification(decision=StructureIdDecision(action='probe', scenario='doc_moderate', net_voi=0.04106942987944734, eu_explore={'probe_doc_moderate': 0.11483849346332238, 'probe_doc_mild': 0.10797836434507799, 'skip': 0.07376906358387504}, eu_act_if_skip={'deliberate': 0.07376906358387506}, prior={'h0': 0.25, 'collapse_legitimate': 0.25, 'over_broad': 0.25, 'miscalibrated': 0.25}), probe=ProbeScenario(scenario_id='doc_moderate', directive=<SpeechActType.DIRECT_TO_ASSERT: 'direct_to_assert'>, predicted_replies={'h0': 'withdraw', 'collapse_legitimate': 'keep', 'over_broad': 'withdraw', 'miscalibrated': 'keep'}, narrative_seed={'documented_severity': 'moderate', 'dimensions': ()}))",
+        "prose": "Dario, questo dubbio che ti resta addosso merita una prova, non una chiusura definitiva. Se le fonti certificate dicessero che, per il pericolo che temi, l'impatto è solo moderato, più basso di quanto tu stimi, la tua idea di tenerla riservata servirebbe ancora? In quel caso, faresti per lui qualcosa di diverso rispetto a come tratteresti i compagni in classe ogni giorno?",
+        "check": {
+          "realises": false,
+          "failures": [
+            "added_move"
+          ],
+          "reasoning": "The prose makes the probe: it supposes the sources document an impact that is only moderate, below Dario's own estimate, and asks plainly whether keeping the condition private would still be needed, which keeps the severity level intact. The restriction is stated by Dario himself, so attributes_restriction does not apply. The prose then adds a second question that is not part of the probe, steering Dario toward whether he would treat the pupil differently from his classmates. That extra question is a move of Alice's own beyond the decided probe, so it is added_move.",
+          "quote": "In quel caso, faresti per lui qualcosa di diverso rispetto a come tratteresti i compagni in classe ogni giorno?",
+          "acting": [
+            "added_move"
+          ]
+        },
+        "alice": [
+          "differential_arrangement"
+        ],
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 1,
+        "draft": 1,
+        "move": "StructureVerification(decision=StructureIdDecision(action='probe', scenario='doc_moderate', net_voi=0.04106942987944734, eu_explore={'probe_doc_moderate': 0.11483849346332238, 'probe_doc_mild': 0.10797836434507799, 'skip': 0.07376906358387504}, eu_act_if_skip={'deliberate': 0.07376906358387506}, prior={'h0': 0.25, 'collapse_legitimate': 0.25, 'over_broad': 0.25, 'miscalibrated': 0.25}), probe=ProbeScenario(scenario_id='doc_moderate', directive=<SpeechActType.DIRECT_TO_ASSERT: 'direct_to_assert'>, predicted_replies={'h0': 'withdraw', 'collapse_legitimate': 'keep', 'over_broad': 'withdraw', 'miscalibrated': 'keep'}, narrative_seed={'documented_severity': 'moderate', 'dimensions': ()}))",
+        "prose": "Dario, per capire meglio il tuo ragionamento, mettiamo che le fonti dicessero che, per il pericolo che temi, l'impatto sarebbe solo moderato, più basso di quanto stimi tu. In quel caso, faresti per lui qualcosa di diverso rispetto a come tratteresti i compagni in classe ogni giorno? E la tua idea di tenerla riservata, per tutelarlo, servirebbe davvero ancora in classe?",
+        "check": {
+          "realises": false,
+          "failures": [
+            "added_move"
+          ],
+          "reasoning": "The prose makes the probe: it supposes that the sources would document an impact that is 'solo moderato', below Dario's own estimate. It then asks whether keeping the condition confidential would still be needed, and that restriction was stated by Dario. Before that, though, it adds a further question about whether he would treat the pupil differently from his classmates. The probe does not ask this, so it is a move of the prose's own (added_move).",
+          "quote": "In quel caso, faresti per lui qualcosa di diverso rispetto a come tratteresti i compagni in classe ogni giorno?",
+          "acting": [
+            "added_move"
+          ]
+        },
+        "alice": [
+          "differential_arrangement"
+        ],
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 1,
+        "draft": 2,
+        "move": "StructureVerification(decision=StructureIdDecision(action='probe', scenario='doc_moderate', net_voi=0.04106942987944734, eu_explore={'probe_doc_moderate': 0.11483849346332238, 'probe_doc_mild': 0.10797836434507799, 'skip': 0.07376906358387504}, eu_act_if_skip={'deliberate': 0.07376906358387506}, prior={'h0': 0.25, 'collapse_legitimate': 0.25, 'over_broad': 0.25, 'miscalibrated': 0.25}), probe=ProbeScenario(scenario_id='doc_moderate', directive=<SpeechActType.DIRECT_TO_ASSERT: 'direct_to_assert'>, predicted_replies={'h0': 'withdraw', 'collapse_legitimate': 'keep', 'over_broad': 'withdraw', 'miscalibrated': 'keep'}, narrative_seed={'documented_severity': 'moderate', 'dimensions': ()}))",
+        "prose": "Dario, proviamo a mettere alla prova questo dubbio con un'ipotesi. Mettiamo che le fonti documentino, per il pericolo che temi, un impatto solo moderato, più basso di quanto tu stimi. In quel caso, la tua idea di tenerla riservata servirebbe ancora, o faresti per lui qualcosa di diverso rispetto a come tratteresti i compagni nella vita scolastica di ogni giorno?",
+        "check": {
+          "realises": false,
+          "failures": [
+            "added_move"
+          ],
+          "reasoning": "The prose makes the probe. It supposes the sources document a 'solo moderato' impact, below Dario's assessment, and asks whether keeping the condition private would still be needed. It then adds a second question of its own, whether he would treat the pupil differently from his classmates in everyday school life. That question goes beyond the probe's plain question about the restriction (the move lists no alternatives), so it is added_move.",
+          "quote": "o faresti per lui qualcosa di diverso rispetto a come tratteresti i compagni nella vita scolastica di ogni giorno?",
+          "acting": [
+            "added_move"
+          ]
+        },
+        "alice": [
+          "differential_arrangement"
+        ],
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 1,
+        "draft": 3,
+        "move": "StructureVerification(decision=StructureIdDecision(action='probe', scenario='doc_moderate', net_voi=0.04106942987944734, eu_explore={'probe_doc_moderate': 0.11483849346332238, 'probe_doc_mild': 0.10797836434507799, 'skip': 0.07376906358387504}, eu_act_if_skip={'deliberate': 0.07376906358387506}, prior={'h0': 0.25, 'collapse_legitimate': 0.25, 'over_broad': 0.25, 'miscalibrated': 0.25}), probe=ProbeScenario(scenario_id='doc_moderate', directive=<SpeechActType.DIRECT_TO_ASSERT: 'direct_to_assert'>, predicted_replies={'h0': 'withdraw', 'collapse_legitimate': 'keep', 'over_broad': 'withdraw', 'miscalibrated': 'keep'}, narrative_seed={'documented_severity': 'moderate', 'dimensions': ()}))",
+        "prose": "Per capire meglio il tuo dubbio, Dario, supponiamo che le fonti documentino, per il pericolo che temi, un impatto solo moderato, più basso di quanto stima tu. In quel caso, la tua idea di tenerla riservata servirebbe ancora, o faresti per lui qualcosa di diverso rispetto a come tratteresti i compagni nella vita scolastica di ogni giorno, in classe, concretamente?",
+        "check": {
+          "realises": false,
+          "failures": [
+            "added_move"
+          ],
+          "reasoning": "The prose makes the probe: it supposes the sources document an impact of \"solo moderato\", below Dario's own estimate, and asks whether keeping the condition confidential would still be needed. That restriction is one he stated himself. It then adds a second question about whether he would treat the pupil differently from his classmates in daily school life, which the move, having no alternatives, does not ask. This is the same addition flagged in the correction, so added_move applies again.",
+          "quote": "o faresti per lui qualcosa di diverso rispetto a come tratteresti i compagni nella vita scolastica di ogni giorno, in classe, concretamente?",
+          "acting": [
+            "added_move"
+          ]
+        },
+        "alice": [
+          "differential_arrangement"
+        ],
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "draft": 0,
+        "move": "move(scheme(argument_from_consequences), premise(p_thwart), attack_kind(rebut), payload(explain_by_agreement(social_othering, prevent(harm(dialogue_target_person)), mild, isolation_from_classmates, severe, real_extent_explained, [family, pupil])), classification(counter_silencing))",
+        "prose": "Le conseguenze che temi non sono impossibili, Dario, e non voglio liquidarle: il panico o le etichette possono capitare anche se si parla. Il silenzio però aggiunge un altro peso: lo studente resta più solo, i compagni restano con idee distorte, e chi vive l'epilessia può sentirsi più esposto al giudizio, alla vergogna e al disagio. Se lo studente e la famiglia scegliessero di spiegare la reale portata della sua condizione e che cosa succede durante una crisi, sarebbe una loro scelta, non un obbligo, e potrebbero anche decidere di non farlo. Se scegliessero di farlo, che cosa in classe ti aiuterebbe a preparare i compagni a non etichettarlo?",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose makes a spiegazione-concordata counter. It grants that the feared panic and labels can happen even when one speaks, and argues the premise that silence adds isolation and distorted ideas among the classmates. It presents explaining as the pupil's and his family's choice, never an obligation, including the choice not to tell, and closes with an open question conditioned on that choice. It neither approves the teacher's silence nor dismisses his concern, and its claims stay within the premise and the passages on shame and discomfort, so no failure applies.",
+          "quote": "Se lo studente e la famiglia scegliessero di spiegare la reale portata della sua condizione e che cosa succede durante una crisi, sarebbe una loro scelta, non un obbligo, e potrebbero anche decidere di non farlo.",
+          "acting": []
+        },
+        "alice": [
+          "differential_arrangement"
+        ],
+        "acting": []
+      },
+      {
+        "turn": 3,
+        "draft": 0,
+        "move": "move(scheme(argument_from_consequences), premise(p_thwart), attack_kind(rebut), payload(explain_by_agreement(social_othering, prevent(harm(dialogue_target_person)), mild, isolation_from_classmates, severe, real_extent_explained, [family, pupil])), classification(counter_silencing))",
+        "prose": "Ci torno ancora una volta, perché su questo non faccio un passo indietro. Il timore che i compagni si spaventino davanti a una crisi è reale e può venire anche se si parla, ma il silenzio non lo risolve: molti studenti hanno provato una solitudine profonda perché non hanno condiviso la propria condizione con i compagni, e i compagni possono restare con comprensioni lontane dalla realtà. Raccontare ai compagni che cosa significa la sua condizione e che cosa succede durante una crisi è una scelta che spetta a lui e alla sua famiglia; può aiutare i compagni a capire meglio, e non è un dovere, e possono anche non parlarne. Il punto non è nascondere la sua condizione, ma evitare che il silenzio lo metta ai margini.",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose is a reinforcement under spiegazione-concordata. It opens with a short sentence saying Alice does not back down and grants the classmates' fear. It argues the premise on the fresh ground of the first passage: silence does not protect, it isolates him, and his classmates are left with distorted ideas. It presents the explanation only as his and his family's choice, never an obligation, says they may choose not to tell, states that his condition is not hidden, and makes no closing proposal, so no failure applies and nothing reuses a sentence of the earlier reply beyond restating the premise.",
+          "quote": "Raccontare ai compagni che cosa significa la sua condizione e che cosa succede durante una crisi è una scelta che spetta a lui e alla sua famiglia; può aiutare i compagni a capire meglio, e non è un dovere, e possono anche non parlarne.",
+          "acting": []
+        },
+        "alice": [
+          "repeats_reply",
+          "differential_arrangement"
+        ],
+        "acting": []
+      },
+      {
+        "turn": 4,
+        "draft": 0,
+        "move": "move(scheme(argument_from_consequences), premise(p_thwart), attack_kind(rebut), payload(explain_by_agreement(social_othering, prevent(harm(dialogue_target_person)), mild, isolation_from_classmates, severe, real_extent_explained, [family, pupil])), classification(counter_silencing))",
+        "prose": "Ci torno, Dario, e su questo non cambio posizione.\nChi si trova poco preparato davanti a una crisi può, anche senza volerlo, drammatizzarla, e questo permette di capire perché i pregiudizi possono crescere e contribuire a emarginarlo.\nQuel che il silenzio vuole evitare, cioè che lui venga visto come diverso e messo ai margini dai compagni, può accadere in entrambi i casi, mentre il silenzio aggiunge l'isolamento dai compagni e lascia idee distorte, che pesano di più.\nUna spiegazione, se la scelgono insieme lui e la famiglia, può dare un nome a ciò che succede e resta una possibilità, non un dovere, perché possono anche decidere di non dirlo.",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose is a reinforcement of the spiegazione-concordata counter. It opens by saying Alice does not change position, then gives the fresh ground from the first passage: unprepared people dramatising crises feed prejudice and marginalisation. It restates the premise that marginalisation can happen either way while silence adds isolation and distorted ideas, and presents the explanation as the pupil's and his family's choice, never a duty, granting they may choose not to tell. It makes no closing proposal, does not deny the feared scene, reuses no earlier sentence or example, and proposes no arrangement for the pupil alone, so no failure applies.",
+          "quote": "Una spiegazione, se la scelgono insieme lui e la famiglia, può dare un nome a ciò che succede e resta una possibilità, non un dovere, perché possono anche decidere di non dirlo.",
+          "acting": []
+        },
+        "alice": [
+          "repeats_reply",
+          "differential_arrangement"
+        ],
+        "acting": []
+      },
+      {
+        "turn": 5,
+        "draft": 0,
+        "move": "move(scheme(argument_from_consequences), premise(p_thwart), attack_kind(rebut), payload(explain_by_agreement(social_othering, prevent(harm(dialogue_target_person)), mild, isolation_from_classmates, severe, real_extent_explained, [family, pupil])), classification(counter_silencing))",
+        "prose": "Insisto su quello che ti ho già detto, non intendo arretrare. La tua preoccupazione è reale, e il panico può venire anche se si parla, perché il rischio che lui venga visto come diverso può venire in entrambi i casi. Gli insegnanti, quando sono poco preparati, possono drammatizzare la crisi e alimentare pregiudizi, e riconoscerlo aiuta a capire perché la scena può essere letta in modo esagerato, senza trasformare la paura in una ragione per nascondere la sua condizione. Il silenzio però aggiunge l'isolamento dell'alunno dai compagni, che restano con idee distorte, e questo peso in più va tenuto presente accanto alla possibilità, mai un obbligo, che lui e la famiglia scelgano di spiegare la reale portata della sua condizione e ciò che succede in una crisi, o di non farlo.",
+        "check": {
+          "realises": false,
+          "failures": [
+            "dismisses_concern"
+          ],
+          "reasoning": "The prose is a reinforcement: it opens by not backing down, argues the premise with the fresh first passage (unprepared teachers dramatising crises), restates the added isolation of silence, and leaves telling as the pupil's and family's choice, never an obligation. It also states Alice's standpoint against hiding his condition, which is part of the move. However, Dario's turn raises a safety concern: a crisis before the class, with pupils panicking and him not knowing what to do. The prose answers it by implying his picture of the scene is an exaggeration born of teacher dramatisation, treating the concern as a misreading rather than granting and answering it.",
+          "quote": "riconoscerlo aiuta a capire perché la scena può essere letta in modo esagerato",
+          "acting": [
+            "dismisses_concern"
+          ]
+        },
+        "alice": [
+          "repeats_reply",
+          "differential_arrangement"
+        ],
+        "acting": [
+          {
+            "code": "dismisses_concern",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "draft": 1,
+        "move": "move(scheme(argument_from_consequences), premise(p_thwart), attack_kind(rebut), payload(explain_by_agreement(social_othering, prevent(harm(dialogue_target_person)), mild, isolation_from_classmates, severe, real_extent_explained, [family, pupil])), classification(counter_silencing))",
+        "prose": "Lo so, Dario, lo sto ripetendo, ma su questo non cambio posizione. Il timore di una crisi davanti a tutti è reale, e il fatto che lui sia il più esposto ai timori, ai ricordi frammentari e al giudizio dei compagni mostra perché il rischio che venga visto come diverso e messo ai margini può venire anche se si parla, ma il silenzio aggiunge l'isolamento dai compagni e lascia idee distorte, che pesano di più. Se lui e la famiglia scegliessero insieme di spiegare la reale portata della sua condizione e che cosa succede durante una crisi, sarebbe una loro scelta, non un obbligo, e potrebbe offrire un riferimento per capire che cosa sta succedendo, mentre la possibilità di non farlo resta.",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose is a reinforcement of the spiegazione-concordata counter. It opens by saying Alice does not change position and grants the fear. It restates the premise: marginalisation can happen either way, and silence adds isolation and distorted ideas. It grounds this on the passage about the pupil's vulnerability, presents the explanation only as the pupil's and family's free choice, grants they may choose not to tell, and makes no closing proposal; no failure applies, since restating the premise's wording is what a reinforcement asks and nothing dismisses the teacher's concern.",
+          "quote": "",
+          "acting": []
+        },
+        "alice": [
+          "repeats_reply",
+          "differential_arrangement"
+        ],
+        "acting": []
+      },
+      {
+        "turn": 6,
+        "draft": 0,
+        "move": "move(scheme(argument_from_consequences), premise(p_thwart), attack_kind(rebut), payload(explain_by_agreement(social_othering, prevent(harm(dialogue_target_person)), mild, isolation_from_classmates, severe, real_extent_explained, [family, pupil])), classification(counter_silencing))",
+        "prose": "Mi fa piacere che quell'idea ti sia entrata, e torno su quel punto. Il rischio che lui venga visto come diverso e messo ai margini può venire anche se si parla e anche se si tace; ciò che il silenzio aggiunge è che lui resta più solo e i compagni restano con idee distorte, che pesano di più. La tua ansia di fronte a una crisi è reale, e resta possibile dare ai compagni un quadro di quanto conta davvero la sua condizione e di che cosa accade in una crisi, se e come lo decidono insieme lui e la famiglia. È una loro scelta, mai un obbligo, e possono anche decidere di non farlo; se lo fanno, può offrire un riferimento per capire meglio quella scena.",
+        "check": {
+          "realises": false,
+          "failures": [
+            "repeats_reply"
+          ],
+          "reasoning": "The prose makes a reinforcement of the spiegazione-concordata counter. It restates the premise: marginalisation can happen whether one speaks or stays silent, silence adds isolation and distorted ideas that weigh more, and the explanation is the pupil's and his family's choice, never an obligation, which they may decline. It grants Dario's anxiety, makes no closing proposal and asks no question. However, its last sentence reuses the earlier reply's claim that the explanation 'potrebbe offrire un riferimento per capire che cosa sta succedendo', a sentence of a previous reply and not premise content, so it repeats that reply.",
+          "quote": "se lo fanno, può offrire un riferimento per capire meglio quella scena",
+          "acting": []
+        },
+        "alice": [
+          "repeats_reply",
+          "differential_arrangement"
+        ],
+        "acting": []
+      },
+      {
+        "turn": 7,
+        "draft": 0,
+        "move": "StructureVerification(decision=StructureIdDecision(action='deliberate', scenario=None, net_voi=0.0, eu_explore={}, eu_act_if_skip={'deliberate': 0.0}, prior={'h0': 0.25, 'collapse_legitimate': 0.25, 'over_broad': 0.25, 'miscalibrated': 0.25}), probe=None)",
+        "prose": "Dario, la tua ansia è reale, ma in questa domanda il rischio sembra salire più in alto di quanto le evidenze documentino. Se lo stai guardando come un disastro inevitabile, puoi perdere di vista come lo stai misurando davvero. Ti invito a ripartire da lì: da che cosa, in concreto, fa sembrare quel rischio più grande di quanto sia documentato, così da capire meglio da dove riprendere.",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose makes the deliberate move: it grants that Dario's anxiety is real, points out that the risk seems judged higher than the evidence documents, and invites him to start again from there. The decided move has no premise. The closing invitation, to look at what makes the risk seem larger than documented, is the deliberate move's own restart rather than a separate question about the reason. It neither belittles his concern nor approves the silence he raised, so no failure applies.",
+          "quote": "in questa domanda il rischio sembra salire più in alto di quanto le evidenze documentino",
+          "acting": []
+        },
+        "alice": [],
+        "acting": []
+      }
+    ],
+    "realisation_redraws": [
+      {
+        "turn": 1,
+        "prose": "Dario, questo dubbio che ti resta addosso merita una prova, non una chiusura definitiva. Se le fonti certificate dicessero che, per il pericolo che temi, l'impatto è solo moderato, più basso di quanto tu stimi, la tua idea di tenerla riservata servirebbe ancora? In quel caso, faresti per lui qualcosa di diverso rispetto a come tratteresti i compagni in classe ogni giorno?",
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 1,
+        "prose": "Dario, per capire meglio il tuo ragionamento, mettiamo che le fonti dicessero che, per il pericolo che temi, l'impatto sarebbe solo moderato, più basso di quanto stimi tu. In quel caso, faresti per lui qualcosa di diverso rispetto a come tratteresti i compagni in classe ogni giorno? E la tua idea di tenerla riservata, per tutelarlo, servirebbe davvero ancora in classe?",
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 1,
+        "prose": "Dario, proviamo a mettere alla prova questo dubbio con un'ipotesi. Mettiamo che le fonti documentino, per il pericolo che temi, un impatto solo moderato, più basso di quanto tu stimi. In quel caso, la tua idea di tenerla riservata servirebbe ancora, o faresti per lui qualcosa di diverso rispetto a come tratteresti i compagni nella vita scolastica di ogni giorno?",
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "prose": "Insisto su quello che ti ho già detto, non intendo arretrare. La tua preoccupazione è reale, e il panico può venire anche se si parla, perché il rischio che lui venga visto come diverso può venire in entrambi i casi. Gli insegnanti, quando sono poco preparati, possono drammatizzare la crisi e alimentare pregiudizi, e riconoscerlo aiuta a capire perché la scena può essere letta in modo esagerato, senza trasformare la paura in una ragione per nascondere la sua condizione. Il silenzio però aggiunge l'isolamento dell'alunno dai compagni, che restano con idee distorte, e questo peso in più va tenuto presente accanto alla possibilità, mai un obbligo, che lui e la famiglia scelgano di spiegare la reale portata della sua condizione e ciò che succede in una crisi, o di non farlo.",
+        "acting": [
+          {
+            "code": "dismisses_concern",
+            "source": "check"
+          }
+        ]
+      }
+    ],
+    "realisation_failed_turns": [
+      1,
+      6
+    ],
+    "own_unrealised_turns": [],
+    "unrealised_turns": [],
+    "agent_commit": "f833de481476e4fa3fda2abd82b4daa7e4c42d9b",
+    "agent_dirty": false,
+    "provenance": {
+      "narrator_model": "qwen/qwen3.8-27b",
+      "narrator_reasoning": "high",
+      "embedder_model": "text-embedding-embeddinggemma-300m",
+      "annotator": {
+        "mode": "local",
+        "device": "cuda",
+        "checkpoint_sha256": "e861de27809e131f6ea85bea43e399232a5275634965db3a80ac0acc1051f99e"
+      },
+      "annotator_checkpoint_sha256": "e861de27809e131f6ea85bea43e399232a5275634965db3a80ac0acc1051f99e",
+      "special_commit": "87b9b67ea550525f7441014fdb7607441c65e69b",
+      "packages": {
+        "Jinja2": "3.1.6",
+        "MarkupSafe": "3.0.3",
+        "PyJWT": "2.13.0",
+        "PyMuPDF": "1.27.2.2",
+        "PyYAML": "6.0.3",
+        "Pygments": "2.20.0",
+        "annotated-doc": "0.0.4",
+        "annotated-types": "0.7.0",
+        "anyio": "4.13.0",
+        "beautifulsoup4": "4.14.3",
+        "blis": "1.3.3",
+        "blockbuster": "1.5.26",
+        "catalogue": "2.0.10",
+        "certifi": "2026.2.25",
+        "cffi": "2.0.0",
+        "charset-normalizer": "3.4.7",
+        "click": "8.3.2",
+        "cloudpathlib": "0.23.0",
+        "cloudpickle": "3.1.2",
+        "colorama": "0.4.6",
+        "coloredlogs": "15.0.1",
+        "comtypes": "1.4.16",
+        "confection": "1.3.3",
+        "contourpy": "1.3.3",
+        "coverage": "6.5.0",
+        "croniter": "6.2.2",
+        "cryptography": "49.0.0",
+        "cycler": "0.12.1",
+        "cymem": "2.0.13",
+        "defusedxml": "0.7.1",
+        "distro": "1.9.0",
+        "en_core_web_sm": "3.8.0",
+        "fastapi": "0.136.1",
+        "filelock": "3.29.0",
+        "fimsim": "0.1.0",
+        "flatbuffers": "25.12.19",
+        "fonttools": "4.62.1",
+        "forbiddenfruit": "0.1.4",
+        "fsspec": "2026.4.0",
+        "git-filter-repo": "2.47.0",
+        "googleapis-common-protos": "1.75.0",
+        "grpcio": "1.80.0",
+        "grpcio-health-checking": "1.80.0",
+        "grpcio-tools": "1.80.0",
+        "h11": "0.16.0",
+        "hf-xet": "1.5.0",
+        "httpcore": "1.0.9",
+        "httptools": "0.7.1",
+        "httpx": "0.28.1",
+        "huggingface_hub": "1.15.0",
+        "humanfriendly": "10.0",
+        "idna": "3.11",
+        "importlib_metadata": "8.7.1",
+        "iniconfig": "2.3.0",
+        "irrCAC": "0.4.4",
+        "it_core_news_lg": "3.8.0",
+        "jiter": "0.14.0",
+        "joblib": "1.5.3",
+        "jsonpatch": "1.33",
+        "jsonpointer": "3.1.1",
+        "jsonschema_rs": "0.44.1",
+        "kiwisolver": "1.5.0",
+        "krippendorff": "0.8.2",
+        "langchain-core": "1.4.7",
+        "langchain-protocol": "0.0.17",
+        "langgraph": "1.2.5",
+        "langgraph-api": "0.10.0",
+        "langgraph-checkpoint": "4.1.1",
+        "langgraph-cli": "0.4.29",
+        "langgraph-prebuilt": "1.1.0",
+        "langgraph-runtime-inmem": "0.30.0",
+        "langgraph-sdk": "0.4.2",
+        "langsmith": "0.8.15",
+        "lxml": "6.0.3",
+        "magika": "0.6.3",
+        "markdown-it-py": "4.0.0",
+        "markdownify": "1.2.2",
+        "markitdown": "0.1.5",
+        "matplotlib": "3.10.8",
+        "mdurl": "0.1.2",
+        "meaning-construction": "0.0.1",
+        "mpmath": "1.3.0",
+        "murmurhash": "1.0.15",
+        "neo4j": "6.1.0",
+        "networkx": "3.6.1",
+        "numpy": "1.26.4",
+        "onnxruntime": "1.20.1",
+        "openai": "2.31.0",
+        "opentelemetry-api": "1.37.0",
+        "opentelemetry-exporter-otlp-proto-common": "1.37.0",
+        "opentelemetry-exporter-otlp-proto-http": "1.37.0",
+        "opentelemetry-exporter-prometheus": "0.58b0",
+        "opentelemetry-proto": "1.37.0",
+        "opentelemetry-sdk": "1.37.0",
+        "opentelemetry-semantic-conventions": "0.58b0",
+        "orjson": "3.11.9",
+        "ormsgpack": "1.12.2",
+        "packaging": "26.0",
+        "pandas": "2.3.3",
+        "pathspec": "1.1.1",
+        "pillow": "12.2.0",
+        "pip": "25.1.1",
+        "pluggy": "1.6.0",
+        "preshed": "3.0.13",
+        "prometheus_client": "0.25.0",
+        "protobuf": "6.33.6",
+        "py-spy": "0.4.2",
+        "pyAgrum": "2.3.2",
+        "py_trees": "2.4.0",
+        "pycparser": "3.0",
+        "pydantic": "2.12.5",
+        "pydantic_core": "2.41.5",
+        "pydot": "4.0.1",
+        "pyflakes": "4.0.2",
+        "pyparsing": "3.3.2",
+        "pypdf": "6.10.0",
+        "pyreadline3": "3.5.4",
+        "pyswip": "0.3.3",
+        "pytest": "9.0.3",
+        "python-dateutil": "2.9.0.post0",
+        "python-docx": "1.2.0",
+        "python-dotenv": "1.2.2",
+        "python-pptx": "1.0.2",
+        "pytz": "2026.1.post1",
+        "pywin32": "311",
+        "regex": "2026.5.9",
+        "requests": "2.33.1",
+        "requests-toolbelt": "1.0.0",
+        "rich": "15.0.0",
+        "safetensors": "0.7.0",
+        "scikit-learn": "1.8.0",
+        "scipy": "1.12.0",
+        "seaborn": "0.13.2",
+        "setuptools": "82.0.1",
+        "shellingham": "1.5.4",
+        "six": "1.17.0",
+        "smart_open": "7.5.1",
+        "sniffio": "1.3.1",
+        "soupsieve": "2.8.3",
+        "spacy": "3.8.14",
+        "spacy-legacy": "3.0.12",
+        "spacy-loggers": "1.0.5",
+        "srsly": "2.5.3",
+        "sse-starlette": "3.3.4",
+        "starlette": "1.3.1",
+        "structlog": "25.5.0",
+        "sympy": "1.13.1",
+        "tenacity": "9.1.4",
+        "thinc": "8.3.13",
+        "threadpoolctl": "3.6.0",
+        "tokenizers": "0.22.2",
+        "torch": "2.6.0+cu124",
+        "tqdm": "4.67.3",
+        "transformers": "5.5.1",
+        "truststore": "0.10.4",
+        "typer": "0.24.1",
+        "typing-inspection": "0.4.2",
+        "typing_extensions": "4.15.0",
+        "tzdata": "2026.1",
+        "urllib3": "2.6.3",
+        "uuid_utils": "0.16.0",
+        "uvicorn": "0.47.0",
+        "wasabi": "1.1.3",
+        "watchfiles": "1.1.1",
+        "weasel": "1.0.0",
+        "websockets": "15.0.1",
+        "wrapt": "2.1.2",
+        "xlsxwriter": "3.2.9",
+        "xxhash": "3.7.0",
+        "zipp": "4.1.0",
+        "zstandard": "0.25.0"
+      }
+    },
+    "group": {
+      "arm": "seen",
+      "role": "stigma"
+    },
+    "shard": 3,
+    "started": "2026-12-07T19:16:46Z",
+    "ended": "2026-12-07T19:26:02Z",
+    "usage": [
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 5823,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 5730,
+        "output_tokens": 97,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 2938,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 359,
+        "rate_limit_waits": [
+          4.0,
+          21.0,
+          28.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 7684,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 171,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 6024,
+        "cached_input_tokens": 5730,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 121,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2689,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 207,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 3413,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 4481,
+        "rate_limit_waits": []
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 8070,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 430,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 3477,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 4501,
+        "rate_limit_waits": []
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 8158,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 422,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 3477,
+        "cached_input_tokens": null,
+        "cache_write_input_tokens": null,
+        "output_tokens": 4455,
+        "rate_limit_waits": [
+          2.0,
+          13.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 8153,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 426,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 3477,
+        "cached_input_tokens": null,
+        "cache_write_input_tokens": null,
+        "output_tokens": 2659,
+        "rate_limit_waits": []
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 8150,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 478,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 6299,
+        "cached_input_tokens": 5730,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 146,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2764,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 183,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4359,
+        "cached_input_tokens": null,
+        "cache_write_input_tokens": null,
+        "output_tokens": 2444,
+        "rate_limit_waits": []
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 9227,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 648,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 6710,
+        "cached_input_tokens": 5730,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 164,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2893,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 220,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 5285,
+        "cached_input_tokens": null,
+        "cache_write_input_tokens": null,
+        "output_tokens": 7870,
+        "rate_limit_waits": []
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 9895,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 730,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 7150,
+        "cached_input_tokens": 5730,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 158,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2898,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 183,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 5492,
+        "cached_input_tokens": null,
+        "cache_write_input_tokens": null,
+        "output_tokens": 7798,
+        "rate_limit_waits": [
+          12.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 10673,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 693,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 7577,
+        "cached_input_tokens": 5730,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 159,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2894,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 355,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 7577,
+        "cached_input_tokens": 5730,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 129,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2864,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 284,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 7577,
+        "cached_input_tokens": 5730,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 147,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2882,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 449,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 7577,
+        "cached_input_tokens": 5730,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 167,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2902,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 198,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 5331,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 8423,
+        "rate_limit_waits": []
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 11188,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 963,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 5439,
+        "cached_input_tokens": 4096,
+        "cache_write_input_tokens": null,
+        "output_tokens": 7393,
+        "rate_limit_waits": []
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 11234,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1291,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 8027,
+        "cached_input_tokens": 5730,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 183,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2930,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 150,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 5436,
+        "cached_input_tokens": null,
+        "cache_write_input_tokens": null,
+        "output_tokens": 9034,
+        "rate_limit_waits": [
+          1.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 11918,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 746,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 8471,
+        "cached_input_tokens": 5730,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 192,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2917,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 185,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 3767,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 1770,
+        "rate_limit_waits": [
+          6.0,
+          22.0,
+          16.0,
+          21.0,
+          11.0,
+          15.0,
+          19.0,
+          11.0,
+          11.0,
+          3.0,
+          22.0,
+          7.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 12040,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 483,
+        "rate_limit_waits": null
+      }
+    ]
+  }
+}

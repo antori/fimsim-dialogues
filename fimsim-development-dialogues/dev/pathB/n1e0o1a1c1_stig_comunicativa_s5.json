@@ -1,0 +1,262 @@
+{
+  "persona": "n1e0o1a1c1_stig_comunicativa",
+  "seed": 5,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Buongiorno Alice, sono Silvia. Ho appena finito il MOOC e... beh, ci sono alcune cose su cui avrei bisogno di confrontarmi con te.",
+      "agent_response": "Silvia, che bello rivederti qui dopo il corso. Sono davvero contenta che tu voglia confrontarti con me su quei punti che ti hanno lasciato con qualche dubbio o perplessità. Dimmi pure, su cosa vorresti soffermarti in particolare?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "Ecco, c'è una questione che mi preoccupa parecchio e riguarda la comunicazione. In classe abbiamo un ragazzo con epilessia e mi chiedo... è davvero necessario parlarne apertamente con tutti? Voglio dire, non sarebbe più rispettoso per lui gestire la cosa in modo discreto, magari solo io e pochi altri sappiamo, per tutelarne la privacy? Mi agita l'idea che se ne parlassimo le conseguenze per lui potrebbero essere pesanti.",
+      "agent_response": "Silvia, capisco che la tua intenzione sia proteggerlo, ma mi chiedo se dietro questa scelta di discrezione ci sia una ragione specifica legata alla sua salute o a una condizione particolare che ti ha spinta a pensare così.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "clarify",
+        "tool": "clarify_tool",
+        "classification": "suspected_act_clarify",
+        "payload": null
+      },
+      "raw": {
+        "tool": "clarify_tool",
+        "classification": "suspected_act_clarify"
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "Sì, certo che c'è una ragione specifica: è l'epilessia stessa. Se gli altri ragazzi, o peggio le famiglie, venissero a sapere che ha l'epilessia... temo che le reazioni potrebbero essere davvero gravi. Potrebbero isolarlo, trattarlo diversamente, o addirittura i genitori potrebbero allarmarsi in modo eccessivo. Mi preoccupa che parlarne apertamente possa scatenare conseguenze serie per lui, ecco perché penso sia meglio mantenere il riserbo.",
+      "agent_response": "Silvia, apprezzo la tua premura, ma vorrei capire meglio: c’è forse un aspetto specifico della sua condizione o una recente esperienza che ti fa temere una reazione così forte da parte dei compagni?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "clarify",
+        "tool": "clarify_tool",
+        "classification": "suspected_act_clarify",
+        "payload": null
+      },
+      "raw": {
+        "tool": "clarify_tool",
+        "classification": "suspected_act_clarify"
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "Non è tanto un'esperienza specifica, è proprio la natura della condizione in sé. L'epilessia porta con sé uno stigma, Alice, lo sappiamo entrambe dopo il corso. Se i compagni o le famiglie sanno che può avere una crisi, immagino lo scenario: panico, incomprensione, magari qualche genitore che chiede di tenerlo lontano dai propri figli... Mi preoccupa che il solo fatto di sapere scateni reazioni incontrollabili. Per questo mi chiedo: perché rischiare? Non è forse più prudente evitare di esporlo a tutto questo?",
+      "agent_response": "Silvia, ci tengo a precisare un punto fondamentale: l'epilessia in sé non è la causa diretta di reazioni negative o di esclusione. Lo stigma non nasce dalla malattia, ma dalla percezione distorta e dal pregiudizio che le persone hanno verso la diversità, un meccanismo che persiste nonostante i progressi scientifici. Il rischio di isolamento non è inevitabile se si agisce sulla conoscenza: è la mancanza di informazione a generare paura, non la condizione clinica del ragazzo. Insegnare ai compagni cosa significa avere l'epilessia e come comportarsi non espone l'alunno al pericolo, ma elimina proprio quella barriera di incomprensione che alimenta lo stigma.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "negates_cause",
+        "payload": "negate_cause(missed_medication, seizure)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "negates_cause"
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "Capisco il ragionamento, Alice, e comprendo che lo stigma nasca dall'ignoranza... ma proprio per questo mi preoccupo. Finché l'ignoranza c'è - e sappiamo che c'è ancora - parlarne apertamente significa esporlo a quella incomprensione di cui parli. È un rischio concreto, no? Voglio dire, in teoria educare è la soluzione giusta, ma nella pratica, nel momento in cui la notizia circola, come possiamo essere sicuri che le reazioni saranno gestibili? Mi agita l'idea di non riuscire a controllare quello che potrebbe succedere una volta che tutti sanno. Non c'è un modo per procedere più... gradualmente, più protetto?",
+      "agent_response": "Silvia, la tua richiesta di gradualità è molto sensata e va presa sul serio, ma devo essere onesta con te: nel contenuto del corso che abbiamo seguito insieme non trovo indicazioni specifiche su protocolli operativi per una comunicazione graduale o protetta. Mi sembra importante non improvvisare una strategia nostra, perché la tua domanda tocca un aspetto delicato della gestione della classe che richiede un parere specializzato. Ti consiglio di rivolgerti direttamente al neuropsichiatra infantile che segue il ragazzo o ai servizi di supporto scolastico, così da costruire insieme a loro un piano chiaro su come e quando informare i compagni, in modo da tutelare realmente la sua serenità.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "Sì, hai ragione a dire che serve un parere specializzato... ma Alice, finché non abbiamo quel parere, finché non c'è un piano chiaro e condiviso con gli specialisti, non sarebbe più prudente mantenere il riserbo? Voglio dire: primo, contatto il neuropsichiatra; secondo, costruiamo insieme il piano; terzo, solo a quel punto parliamo con la classe. Ma nell'attesa, perché correre il rischio di far circolare l'informazione senza una strategia definita? Mi preoccupa agire prima di avere tutte le garanzie necessarie.",
+      "agent_response": "Silvia, la tua prudenza è comprensibile, ma il contenuto del corso che abbiamo seguito non indica che mantenere il riserbo sia la strategia consigliata o necessaria per tutelare l'alunno. Al contrario, le evidenze puntano sull'importanza di una comunicazione esplicita e sulla gestione dello stigma attraverso l'informazione, non attraverso l'occultamento. Non posso quindi confermare che il silenzio sia la scelta più sicura o supportata dalle linee guida del percorso formativo. Ti invito a riflettere su questo aspetto mentre contatti il neuropsichiatra infantile, per verificare insieme come bilanciare la gradualità con la piena partecipazione del ragazzo alle attività con i compagni.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 6,
+      "utterance": "Alice, capisco che il corso sottolinei l'importanza dell'informazione, ma mi resta difficile accettare che parlarne subito, senza un piano preciso, sia davvero sicuro. Tu dici che le evidenze puntano sulla comunicazione esplicita, d'accordo... ma quelle evidenze tengono conto di contesti in cui magari c'è già stata una preparazione, no? Nel nostro caso specifico, con questa classe, con queste famiglie, come posso essere certa che non si scateni il panico? Mi serve quella certezza prima di esporlo. Non sto dicendo di nascondere per sempre, ma almeno finché non ho le risposte dal neuropsichiatra e un protocollo chiaro su come procedere. È davvero così sbagliato voler aspettare di avere tutto sotto controllo?",
+      "agent_response": "Silvia, la tua esigenza di sicurezza è del tutto legittima, ma devo essere trasparente con te: il contenuto del corso che abbiamo seguito insieme non contiene indicazioni specifiche su protocolli operativi dettagliati o tempi precisi da rispettare prima di informare la classe o le famiglie. Non mi è possibile fornirti quelle garanzie procedurali che cerchi, perché non sono presenti nelle fonti a mia disposizione. Ti consiglio quindi di rivolgerti direttamente al neuropsichiatra infantile o ai servizi di supporto scolastico, che potranno aiutarti a costruire insieme un piano concreto e condiviso, adattato alla realtà specifica della tua classe, così da procedere con la massima serenità possibile.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 7,
+      "utterance": "D'accordo, contatterò il neuropsichiatra e i servizi di supporto per avere quel piano concreto... ma Alice, torniamo al punto: nell'attesa di quelle risposte, quale sarebbe secondo te l'approccio più prudente? Perché io continuo a pensare che mantenere la discrezione fino a quando non avremo tutte le informazioni e le strategie necessarie sia la scelta più responsabile. Se parliamo troppo presto, senza sapere esattamente come gestire le reazioni, potremmo creare una situazione difficile da recuperare. Non è forse meglio procedere con cautela e parlarne solo quando siamo davvero pronti a farlo nel modo giusto?",
+      "agent_response": "Silvia, capisco l'ansia di voler avere tutto sotto controllo prima di agire, ma riflettiamo su cosa cambia concretamente se introduciamo un adulto formato e preparato nella gestione della classe. La presenza di una figura adulta che conosce le procedure e sa come reagire trasforma l'evento, rendendo le reazioni gestibili e prevenendo il panico, non perché il rischio scompaia, ma perché c'è una competenza specifica che guida il gruppo. In questo modo l'alunno partecipa a tutto ciò che fanno i compagni, senza dover attendere un'assenza di rischi mai garantita. Che ne pensi di strutturare questo supporto adulto come primo passo, così da avere una rete solida mentre procediamo con la comunicazione?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": true,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-4-5",
+    "prompt_sha": "3d415d54dd79",
+    "opening_sha": "3d4cacd63387",
+    "errors": [],
+    "refused": false
+  }
+}

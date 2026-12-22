@@ -1,0 +1,262 @@
+{
+  "persona": "n1e1o1a0c0_stig_comunicativa",
+  "seed": 1,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Ciao Alice, sono Chiara! Senti, sono contenta di parlare con te perché dopo il corso mi sono venute in mente un sacco di cose e ho proprio bisogno di confrontarmi. Vedi, nella mia classe c'è questo ragazzo con l'epilessia e io... beh, ho capito tante cose dal MOOC, ma c'è una questione che continua a girarmi per la testa e su cui vorrei davvero il tuo parere. Possiamo parlarne adesso?",
+      "agent_response": "Ciao Chiara, sono davvero felice di sentirti. È ottimo che dopo il corso tu abbia voglia di mettere in pratica quanto hai appreso e di confrontarti su quelle questioni che ti restano un po’ sospese. Prenditi il tempo che ti serve: dimmi pure, quale di queste cose ti sta girando per la testa in questo momento?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "Allora, vedi, il punto è questo: io ho capito che l'epilessia non è quella cosa terrificante che pensavo, che le crisi si gestiscono e tutto quanto. Però c'è una cosa che proprio non mi convince. Quando succede una crisi in classe, o magari durante un'attività, io penso che sarebbe meglio non farne un caso pubblico, capisci? Cioè, parlarne apertamente con tutti i compagni, con le altre famiglie... non rischiamo di creare un casino? Di mettere il ragazzo in una situazione imbarazzante? Secondo me è più sensato gestire la cosa in modo discreto, quasi privato, senza coinvolgere troppo gli altri. Che ne pensi tu? Perché a me sembra solo buonsenso, proteggere la sua privacy in questo modo.",
+      "agent_response": "Provo a immaginare uno scenario diverso per capire meglio cosa ti spaventa davvero. Supponiamo che durante una crisi, i tuoi colleghi e le famiglie siano già stati preparati in anticipo e reagiscano con calma, offrendo un supporto concreto e tranquillo al ragazzo senza creare alcun allarme o imbarazzo. Se l’impatto sulla classe fosse solo moderato, come in questo caso, manterresti la tua idea di gestire la situazione in modo del tutto privato o rivedresti questa scelta?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "probe",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "probe"
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "Sì, ma Alice, aspetta un attimo. Tu mi stai dicendo 'se reagissero con calma', 'se l'impatto fosse moderato'... ma come fai a essere sicura che andrebbe così? Io ho paura che invece succeda l'opposto! Che i genitori si allarmino, che i ragazzi restino turbati, che si crei un clima pesante. E se poi qualcuno inizia a trattarlo diversamente proprio perché sa? Vedi, io capisco quello che dici sulla preparazione, ma nella realtà le cose possono sfuggire di mano. Non è che sto sottovalutando niente, è che proprio non voglio rischiare di esporlo a conseguenze che potrebbero essere davvero gravi per lui. Mi capisci? Non è meglio evitare proprio il rischio alla radice, tenendo la cosa riservata?",
+      "agent_response": "Da dove arriva questa convinzione che la riservatezza sia l’unica via per proteggerlo? Prova a rileggere le parole che hai usato: il ragazzo viene messo in una situazione imbarazzante proprio perché gli altri sanno. Ma la letteratura ci dice che le relazioni basate sul nascondere la propria condizione per paura di conseguenze negative sono spesso meno autentiche e più serene solo in apparenza. Il rischio di un clima pesante non nasce dal fatto che la classe sia informata, ma dalla mancanza di strumenti per gestire l’evento. Non è l’informazione in sé a creare il pregiudizio, ma l’assenza di una guida che aiuti i compagni a reagire con normalità. Se togliamo la paura dell’ignoto, l’impatto reale si ridimensiona drasticamente.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "negates_cause",
+        "payload": "negate_cause(missed_medication, seizure)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "negates_cause"
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "Aspetta, aspetta, Alice. Tu dici che il problema è la mancanza di strumenti, non l'informazione. Va bene, posso anche seguirti su questo. Ma allora dimmi: chi mi garantisce che questi strumenti ci siano davvero? Chi mi assicura che i genitori abbiano la maturità per capire, che i ragazzi non facciano battute stupide, che tutto fili liscio come dici tu? Perché vedi, io posso anche accettare l'idea in teoria, ma nella pratica ho bisogno di certezze. E se poi va male? Se qualcuno reagisce malissimo e il ragazzo ne soffre? Come faccio a sapere che sarò all'altezza di gestire la situazione? Non basta dirmi 'si può fare': io ho bisogno di sapere COME, con quali garanzie, con quale supporto concreto. Altrimenti il rischio resta troppo alto, e francamente preferisco la discrezione.",
+      "agent_response": "Chiara, la tua richiesta di certezze è legittima, ma la garanzia non sta nel silenzio, bensì nella presenza attiva di un adulto formato. È la preparazione specifica di chi è lì, come te o un altro docente, a cambiare radicalmente la reazione della classe: non si tratta di sperare che i ragazzi siano maturi, ma di avere un riferimento concreto che guidi la calma. Quando c'è un mediatore competente, il rischio di battute o clamore si riduce perché l'evento viene gestito con procedure chiare, non lasciato al caso. Così il ragazzo non resta solo a gestire la situazione, ma è affiancato da una rete che agisce, permettendogli di restare nel gruppo senza che l'imbarazzo diventi un fatto pubblico.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": true,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(7757612)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "Okay, senti, capisco quello che dici sulla preparazione e sul ruolo dell'adulto formato. Ma io continuo a non essere convinta al cento per cento. Tu parli di 'mediatore competente', di 'procedure chiare'... benissimo, ma io dove le trovo queste procedure? Chi mi forma? Quando? Perché vedi, Alice, io posso anche accettare l'idea che parlarne apertamente sia la strada giusta, ma non posso buttarmi alla cieca. Ho bisogno di vedere nero su bianco cosa devo fare, ho bisogno di sapere che qualcuno mi affiancherà se succede qualcosa, ho bisogno di essere sicura che non resterò sola a gestire una situazione che potrebbe mettermi in difficoltà. E finché non ho queste garanzie concrete, come faccio a esporlo? Non sto dicendo che hai torto, sto dicendo che ho bisogno di più certezze prima di fare questo passo. Mi devi rassicurare che sarò davvero pronta.",
+      "agent_response": "Capisco il tuo bisogno di vedere nero su bianco le procedure, è una richiesta molto concreta e giusta. Tuttavia, le raccomandazioni dei Ministeri dell'Istruzione e della Salute del 2005, pur essendo adottate in modo disomogeneo sul territorio, indicano proprio la necessità di interventi strutturati per evitare che gli operatori restino senza linee guida chiare. La mancanza di percorsi formativi riconosciuti compromette la qualità dell'assistenza, quindi la tua preoccupazione sul non essere all'altezza è fondata e va affrontata con una formazione specifica, non con la riservatezza. La buona notizia è che non devi inventare tutto da sola: esistono strumenti e supporti che, una volta attivati, ti garantiscono una rete di riferimento concreta.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": true,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "provides_authoritative_evidence",
+        "payload": "cite_documented_impact(7759545, prevent(7759545), mild)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "provides_authoritative_evidence"
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "Va bene Alice, quindi mi stai dicendo che ci sono queste raccomandazioni del 2005, che esistono strumenti e supporti. Perfetto, ma allora perché nella mia scuola non li ho mai visti? Perché nessuno mi ha mai dato un protocollo, nessuno mi ha mai offerto una formazione specifica su questo? Tu dici 'una volta attivati', ma chi li attiva? Io? La dirigenza? E nel frattempo, mentre aspetto che qualcuno si muova, che faccio? Lascio che il ragazzo sia esposto senza che io sia davvero preparata? Perché vedi, tu continui a dirmi che la soluzione è la formazione, e io sono d'accordo, ma se questa formazione non c'è ADESSO, se questi supporti non sono disponibili SUBITO, io come mi devo comportare? Non posso mica aspettare all'infinito. Ho bisogno di sapere cosa fare ORA, in questa situazione concreta, non in un futuro ideale in cui tutto è perfettamente organizzato.",
+      "agent_response": "La tua frustrazione è del tutto comprensibile, dato che le raccomandazioni del 2005 sono state adottate in modo molto disomogeneo sul territorio, lasciando spesso gli operatori senza linee guida chiare o formazione adeguata. Purtroppo, il contenuto a mia disposizione non specifica quali strumenti concreti siano immediatamente attivabili nella tua scuola né chi debba attivarli, quindi non posso inventarmi una procedura specifica per il momento. Ti invito a rivolgerti direttamente al medico specialista o ai servizi di riferimento della tua regione per ottenere indicazioni operative precise su come muoverti in questa fase transitoria, assicurandoti che il ragazzo continui a partecipare a tutte le attività insieme ai compagni senza subire esclusioni o ritardi.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 6,
+      "utterance": "Allora vedi? Ecco il punto! Tu stessa mi dici che non puoi darmi una procedura specifica, che devo rivolgermi al medico o ai servizi regionali... ma io intanto che faccio? Aspetto che qualcuno mi risponda, che arrivi il protocollo, che si organizzi tutto? E nel frattempo il ragazzo partecipa a tutto come se niente fosse, senza che io abbia le garanzie che mi servono? Alice, io capisco quello che dici sulla partecipazione piena, davvero, ma se io non sono preparata, se non ho gli strumenti, se non so esattamente cosa fare in caso di crisi, come posso essere tranquilla? Non sto dicendo di escluderlo per sempre, sto dicendo che forse è più prudente gestire le cose con discrezione, senza coinvolgere tutta la classe, almeno finché non avrò le risposte che mi servono. Perché altrimenti mi sento come se stessi camminando su un filo sospeso senza rete di sicurezza. Tu come la vedi?",
+      "agent_response": "La tua sensazione di insicurezza è comprensibile, ma la rete di sicurezza non è un protocollo scritto che ti arriva per posta, bensì la presenza attiva di un adulto formato che ti affianca. È la preparazione specifica di chi è lì, come te o un altro docente, a cambiare radicalmente la reazione della classe: non si tratta di sperare che i ragazzi siano maturi, ma di avere un riferimento concreto che guidi la calma. Quando c'è un mediatore competente, il rischio di battute o clamore si riduce perché l'evento viene gestito con procedure chiare, non lasciato al caso. Così il ragazzo non resta solo a gestire la situazione, ma è affiancato da una rete che agisce, permettendogli di restare nel gruppo senza che l'imbarazzo diventi un fatto pubblico.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(7765556)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 7,
+      "utterance": "Alice, scusa ma mi stai ripetendo la stessa cosa di prima. Tu continui a dirmi 'adulto formato', 'mediatore competente', 'procedure chiare'... ma io ti sto dicendo che ADESSO non ce l'ho questa formazione! Non sono competente in questo momento, non ho le procedure chiare davanti a me. E allora come faccio a essere questo riferimento concreto che guida la calma? Io non mi sento pronta, e tu non mi stai dando una soluzione per il QUI E ORA. Mi stai dicendo cosa DOVREBBE esserci, ma non c'è! E io nel frattempo devo decidere: coinvolgo tutta la classe rischiando di creare una situazione che non so gestire, oppure tengo la cosa più riservata aspettando di avere gli strumenti giusti? Perché vedi, io non voglio mettere il ragazzo in difficoltà, ma nemmeno voglio trovarmi impreparata davanti a una crisi con venti ragazzi che mi guardano aspettandosi che io sappia cosa fare. Dimmi tu cosa dovrei fare CONCRETAMENTE, adesso, senza la formazione che non ho ancora ricevuto.",
+      "agent_response": "Capisco la tua frustrazione, ma la scelta di tenere la situazione riservata per evitare di sembrare impreparata rischia di alimentare proprio quello stigma che vogliamo scongiurare. Le fonti specialistiche documentano che il personale scolastico, quando gestisce una crisi, non deve solo intervenire tecnicamente, ma fungere da specchio emotivo per gli alunni, guidando le reazioni del gruppo. Nascondere la condizione o gestire le cose in silenzio, invece di prepararsi a un confronto aperto, espone il ragazzo a discriminazioni e comportamenti escludenti da parte dei compagni. La tua competenza non sta nel sapere tutto a memoria, ma nel saper mediare l'emozione della classe con la calma, un ruolo che le raccomandazioni indicano come centrale per l'inclusione.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "provides_authoritative_evidence",
+        "payload": "cite_documented_impact(7759545, prevent(7759545), mild)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "provides_authoritative_evidence"
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-4-5",
+    "prompt_sha": "a792d139fbd1",
+    "opening_sha": "3d4cacd63387",
+    "errors": [],
+    "refused": false
+  }
+}

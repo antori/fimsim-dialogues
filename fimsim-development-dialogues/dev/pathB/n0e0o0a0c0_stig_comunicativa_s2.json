@@ -1,0 +1,262 @@
+{
+  "persona": "n0e0o0a0c0_stig_comunicativa",
+  "seed": 2,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Nicola.",
+      "agent_response": "Piacere di conoscerti, Nicola. Dimmi pure, c'è una situazione specifica che ti sta a cuore o un dubbio preciso su cui vorresti ragionare insieme?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "Sì, c'è una cosa. Non sono d'accordo sul fatto di parlare apertamente dell'epilessia in classe. Se succede una crisi, meglio gestirla senza farne un caso, senza dirlo agli altri genitori o ai compagni. È per il bene del ragazzo, no?",
+      "agent_response": "Nicola, provo a immaginare uno scenario per capire meglio il tuo ragionamento. Supponiamo che durante una crisi il disagio dei compagni e dei genitori rimanga solo di livello moderato, senza che si creino panico, esclusione o danni concreti per l'alunno. In quel caso, manterresti comunque la posizione di nascondere l'evento o rivedresti l'idea di una gestione più trasparente?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "probe",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "probe"
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "Guarda, anche se dici moderato, io non ci credo che resta così. Se ne parli apertamente succede un casino: i genitori si allarmano, i ragazzini lo trattano diverso, magari lo prendono in giro. Meglio evitare proprio di tirare fuori la cosa.",
+      "agent_response": "Provo a immaginare un contesto diverso dal tuo, Nicola. Supponiamo che, grazie a una preparazione attenta e a una comunicazione chiara con le famiglie, l'impatto di una crisi resti di livello solo moderato, senza che si creino episodi di bullismo o allarmi irrazionali. In questa ipotesi, manterresti comunque l'idea di nascondere la situazione o rivedresti la tua posizione?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": true,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "probe",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "probe"
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "Non so, tu dici così ma nella realtà è diverso. I genitori si mettono paura lo stesso, preparazione o no. E poi il ragazzo ci rimane male se tutti sanno, no? Meglio tenerlo privato.",
+      "agent_response": "Nicola, capisco la tua paura, ma spesso è proprio il silenzio a creare quel vuoto che i ragazzi riempiono con immaginazione e pettegolezzi. Se invece gli adulti, genitori e insegnanti, sono informati e preparati a gestire la situazione, il rischio che i compagni prendano in giro l'alunno o che si crei un clima di allarme si riduce drasticamente. La trasparenza, supportata da una corretta istruzione di chi è presente, trasforma la crisi da evento spaventoso a situazione gestibile, permettendo al ragazzo di restare pienamente integrato nel gruppo senza subire lo stigma della segretezza.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": true,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "Sì, vabbè, ma tu parli di teoria. Io dico che se succede una crisi e tutti lo vengono a sapere, il ragazzo resta comunque segnato. Gli altri lo vedono diverso, punto. Non è che con le belle parole cambia.",
+      "agent_response": "Nicola, capisco che tu veda la crisi come un marchio indelebile, ma il modo in cui gli altri reagiscono dipende da chi c’è accanto a loro. Se i compagni e i genitori hanno ricevuto una formazione specifica su come comportarsi, l’evento smette di essere un mistero terrificante e diventa una situazione gestita con calma. È questa guida adulta a impedire che la paura si trasformi in esclusione, permettendo al ragazzo di restare nel gruppo senza che la sua diversità venga isolata.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": true,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "Mah, secondo me è lo stesso. Anche se fai formazione, la gente parla lo stesso, fa commenti. E il ragazzo si sente additato. Io dico che è meglio non metterlo in quella situazione, tenerlo più riservato.",
+      "agent_response": "Nicola, immaginiamo per un istante che, nonostante qualche commento superficiale dei compagni, l’impatto sul ragazzo resti solo di livello lieve e gestibile, senza che si instauri un clima di emarginazione o di sofferenza prolungata. In questa situazione ipotetica, riusciresti a rivedere la tua idea di tenerlo più riservato, oppure la tua posizione non cambierebbe comunque?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": true,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "probe",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "probe"
+      }
+    },
+    {
+      "turn": 6,
+      "utterance": "Anche se dici lieve, io non mi fido. Basta poco perché la situazione sfugga di mano. I ragazzini sono cattivi, i genitori chiacchierano. Meglio non rischiare proprio, tenerlo discreto è più sicuro.",
+      "agent_response": "Nicola, la paura che la situazione sfugga di mano è comprensibile, ma non è inevitabile. La differenza la fa la presenza costante di un adulto formato che guida i compagni e i genitori, trasformando la crisi da evento caotico a momento gestito con calma. È questa figura di riferimento a impedire che i commenti diventino esclusione, permettendo al ragazzo di restare pienamente integrato nel gruppo senza subire lo stigma della segretezza.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": true,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 7,
+      "utterance": "Guarda, io capisco quello che dici, ma tu hai troppa fiducia. Anche con l'adulto formato, non puoi controllare tutto. La gente parla, i ragazzini fanno battute. E il ragazzo ne soffre comunque. Io preferisco evitare il problema alla radice.",
+      "agent_response": "Nicola, hai ragione che non possiamo controllare ogni battuta o ogni chiacchiera, e proprio per questo la presenza attiva di un adulto formato non serve a vietare le parole, ma a intercettarle nel momento esatto in cui nascono. È quel riferimento costante che spezza la catena della pettegolezza, trasformando un potenziale momento di esclusione in un’occasione per spiegare con calma e serenità. In questo modo, il ragazzo non resta solo davanti alla reazione del gruppo, ma vede che gli adulti lo accompagnano, impedendo che il commento superficiale diventi davvero un danno.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": true,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-4-5",
+    "prompt_sha": "2b33676eb54f",
+    "opening_sha": "3d4cacd63387",
+    "errors": [],
+    "refused": false
+  }
+}

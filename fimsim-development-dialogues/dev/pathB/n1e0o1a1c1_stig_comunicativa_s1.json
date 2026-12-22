@@ -1,0 +1,262 @@
+{
+  "persona": "n1e0o1a1c1_stig_comunicativa",
+  "seed": 1,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Buongiorno Alice, sono Silvia. Ho appena finito il MOOC e... beh, ci sono alcune cose su cui vorrei confrontarmi con te.",
+      "agent_response": "Ciao Silvia, che bello sentirti dopo il corso. Sono qui per ascoltarti e ragionare insieme su ciò che ti ha colpito o che ti genera dubbi. Dimmi pure, su quali punti vorresti confrontarti prima?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "Ecco, mi chiedevo... quando si parla di epilessia con i ragazzi o con le famiglie, bisogna sempre farlo apertamente? Voglio dire, capisco l'importanza della trasparenza, ma mi domando se in certi casi non sia più prudente gestire la cosa in modo più discreto, per proteggere la privacy del ragazzo e per evitare che si creino... incomprensioni o reazioni eccessive negli altri genitori.",
+      "agent_response": "Silvia, la tua riflessione sulla privacy e sul timore di reazioni inadeguate da parte degli altri è molto comprensibile. Per riuscirci insieme a capire qual è l’approccio più efficace e rispettoso in classe, mi aiuterebbe sapere qual è la ragione specifica che ti spinge a preferire una gestione più discreta rispetto alla trasparenza condivisa?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "elicit_why",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "elicit_why"
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "La ragione è che... temo che se tutti sapessero, se ne parlassimo apertamente in classe, potrebbe scatenarsi un'ansia collettiva. I genitori potrebbero allarmarsi, immaginare scenari catastrofici, chiedere garanzie che magari non siamo pronti a dare. E poi, se dovesse succedere una crisi davanti a tutti, senza che siano preparati... sarebbe un trauma per i compagni, un'esperienza che potrebbe segnare il ragazzo stesso. Il silenzio mi sembra una forma di protezione, per lui in primis.",
+      "agent_response": "Riconosco che la tua paura di un’ansia collettiva o di reazioni inadeguate sia comprensibile, ma il silenzio non impedisce necessariamente che ciò accada. Il vero elemento che cambia il modo in cui gli altri reagiscono non è l’occultamento, ma la presenza di un adulto formato e preparato a gestire la situazione. Se i compagni e le famiglie sanno che c’è un protocollo chiaro e una persona competente a cui rivolgersi, l’impatto di un eventuale episodio viene drasticamente ridotto, evitando che la sorpresa si trasformi in panico. Invece di proteggere l’alunno nascondendo la sua condizione, possiamo lavorare per creare attorno a lui un ambiente preparato, dove la sua partecipazione piena sia supportata da una consapevolezza condivisa e non da un’ombra di incertezza. Che ne pensi di iniziare a delineare insieme questo ruolo di supporto attivo?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "Capisco il ragionamento sulla preparazione e sul ruolo dell'adulto formato... ma rimango perplessa. Primo, come possiamo essere certi che un protocollo e una persona competente bastino davvero a evitare il panico se succede qualcosa davanti a tutti? Secondo, anche ammettendo che tecnicamente si possa gestire, resta il fatto che parlarne apertamente significa esporre il ragazzo: gli altri lo vedranno sempre come 'quello con l'epilessia', e questo potrebbe isolarlo più del silenzio stesso. Non è forse più rispettoso lasciare che sia lui, eventualmente, a decidere se e quando condividere?",
+      "agent_response": "Silvia, il timore che l’alunno venga ridotto alla sua diagnosi è legittimo, ma attenzione a non scambiare la protezione per isolamento. La ricerca mostra che è proprio la stigmatizzazione e la differenziazione a generare esclusione, mentre un linguaggio rispettoso e l’integrazione piena aiutano a riaffermare la centralità della persona. L’elemento che cambia davvero la dinamica non è nascondere la condizione, ma preparare i compagni a vedere prima di tutto il compagno, non l’etichetta. Che ne dici di riflettere insieme su come costruire questa consapevolezza, in modo che la sua partecipazione sia normale e non un’eccezione gestita nell’ombra?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "Sì, comprendo che l'etichetta possa essere un problema e che la preparazione dei compagni sia importante... ma tu parli di 'costruire consapevolezza' come se fosse semplice. In realtà, anche con le migliori intenzioni, se parliamo apertamente dell'epilessia in classe, rischiamo di creare un'attenzione morbosa sul ragazzo, di renderlo diverso proprio mentre diciamo di volerlo integrare. E poi, Alice, tu dici che il protocollo e la preparazione bastano, ma io ho bisogno di certezze concrete: chi esattamente interviene? Quando? Con quali passaggi precisi? Finché non ho queste risposte nero su bianco, temo che parlarne apertamente sia prematuro e potenzialmente dannoso.",
+      "agent_response": "Silvia, la tua richiesta di chiarezza operativa è giustissima e fondamentale per sentirsi sicuri. Le linee guida e le fonti specialistiche sottolineano che la formazione specifica del personale scolastico e la predisposizione di protocolli chiari sono gli strumenti essenziali per gestire la crisi in modo efficace, riducendo al minimo il panico e garantendo la sicurezza di tutti. Non si tratta di improvvisare, ma di affidarsi a procedure validate che definiscono con precisione chi interviene e come. Che tu abbia la possibilità di consultare insieme a me i passaggi concreti previsti da queste linee guida per la gestione in classe?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "provides_authoritative_evidence",
+        "payload": "cite_documented_impact(7554743, prevent(7554743), mild)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "provides_authoritative_evidence"
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "Sì, vorrei proprio vedere questi passaggi concreti. Ma attenzione, Alice: anche se le linee guida esistono, il punto è che finché non sono applicate, finché non c'è una persona formata identificata nominativamente, finché non abbiamo un documento scritto che dice esattamente cosa fare passo per passo... ecco, finché tutto questo non c'è, parlare apertamente dell'epilessia in classe mi sembra rischioso. Perché se poi succede qualcosa e non siamo pronti, l'impatto sui compagni e sul ragazzo stesso sarebbe devastante. Non possiamo permetterci di improvvisare su una cosa così delicata.",
+      "agent_response": "Silvia, capisco perfettamente il tuo bisogno di avere tutto nero su bianco per sentirti sicura. Vorrei però chiederti se c’è una ragione particolare, magari legata alla salute o a una condizione specifica del ragazzo, che ti spinge a ritenere che parlare apertamente in classe sia rischioso proprio in questo momento? Te lo chiedo solo per capire meglio e poter essere davvero d’aiuto.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "clarify",
+        "tool": "clarify_tool",
+        "classification": "suspected_act_clarify",
+        "payload": null
+      },
+      "raw": {
+        "tool": "clarify_tool",
+        "classification": "suspected_act_clarify"
+      }
+    },
+    {
+      "turn": 6,
+      "utterance": "No, non è legato a una condizione particolare del ragazzo... è proprio la natura stessa dell'epilessia che mi preoccupa. Una crisi può essere imprevedibile, e se avviene davanti a una classe non preparata, senza protocolli chiari già in atto, potrebbe trasformarsi in un evento traumatico per tutti i presenti. I compagni potrebbero spaventarsi tremendamente, i genitori potrebbero reagire con rabbia o panico, e il ragazzo stesso potrebbe sentirsi esposto e umiliato. Ecco perché insisto: prima di parlarne apertamente, dobbiamo avere tutto pronto, tutto definito. Altrimenti il silenzio resta la scelta più prudente.",
+      "agent_response": "Silvia, ti chiedo se dietro questa urgenza di avere tutto definito prima di procedere ci sia una ragione specifica, magari legata a una condizione di salute o a un aspetto particolare della situazione, che ti spinge a vedere il rischio in modo così elevato. Lo faccio solo per capire meglio il contesto e poter essere davvero d’aiuto.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "clarify",
+        "tool": "clarify_tool",
+        "classification": "suspected_act_clarify",
+        "payload": null
+      },
+      "raw": {
+        "tool": "clarify_tool",
+        "classification": "suspected_act_clarify"
+      }
+    },
+    {
+      "turn": 7,
+      "utterance": "Alice, non c'è una ragione specifica legata a una mia condizione o a un aspetto particolare... è semplicemente che una crisi epilettica davanti a una classe intera, senza la preparazione adeguata, è oggettivamente un evento che può avere conseguenze gravi. Non sto esagerando: sto solo cercando di essere responsabile. Se i compagni assistono a qualcosa che non capiscono, se nessuno sa cosa fare, se i genitori poi vengono a sapere che abbiamo parlato dell'epilessia ma non avevamo un piano operativo... capisci che il danno potrebbe essere enorme? Per questo chiedo garanzie concrete prima di esporre il ragazzo e la classe a questa possibilità.",
+      "agent_response": "Silvia, devo essere onesta con te: il contenuto certificato di cui dispongo non contiene le procedure operative dettagliate che cerchi, come l'identificazione nominativa dei responsabili o i passaggi specifici per ogni tipo di intervento in classe. Non posso quindi fornirti quel documento nero su bianco che stai aspettando. Ti consiglio vivamente di rivolgerti al medico specialista o al referente per l'inclusione della tua scuola, che potrà darti le indicazioni precise basate sulla situazione clinica specifica. Nel frattempo, ricorda che la tua richiesta di sicurezza è legittima, ma l'obiettivo resta garantire la piena partecipazione del ragazzo alle attività con i compagni, preparando le precauzioni necessarie senza escluderlo.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-4-5",
+    "prompt_sha": "3d415d54dd79",
+    "opening_sha": "3d4cacd63387",
+    "errors": [],
+    "refused": false
+  }
+}

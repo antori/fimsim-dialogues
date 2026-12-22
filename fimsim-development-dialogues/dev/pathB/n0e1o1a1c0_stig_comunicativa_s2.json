@@ -1,0 +1,262 @@
+{
+  "persona": "n0e1o1a1c0_stig_comunicativa",
+  "seed": 2,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Ciao Alice, piacere! Sono Antonio. Sai, ho appena finito il corso e devo dire che mi ha fatto riflettere parecchio su tante cose. Ci sono stati momenti in cui mi sono proprio rivisto in alcune situazioni descritte, e altri in cui ho pensato 'ecco, questo è esattamente quello che succede a scuola'. Sono curioso di approfondire con te, perché ho ancora un sacco di domande che mi frullano in testa!",
+      "agent_response": "Antonio, che bello rivederti qui dopo il corso. Hai toccato un punto chiave: solo il 18% delle storie di chi convive con l'epilessia descrive l'esperienza scolastica con sentimenti positivi, e questo gap è esattamente ciò che il corso vuole aiutarci a colmare. Dimmi pure, quale di queste domande ti frulla più forte in testa in questo momento?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "Guarda Alice, la cosa che più mi preme riguarda proprio la comunicazione in classe. Vedi, c'è un ragazzo con epilessia nel gruppo che coordino, e mi chiedo sempre: è davvero necessario parlarne apertamente con tutti? Voglio dire, capisco l'importanza della trasparenza, ma allo stesso tempo penso alla sua privacy, al fatto che potrebbe sentirsi a disagio se la cosa diventa di dominio pubblico. Non rischiamo di metterlo in una posizione imbarazzante? Di farlo sentire diverso proprio nel momento in cui vogliamo includerlo? Perché vedi, io tendo a pensare che certe cose si possano gestire in modo più discreto, magari informando solo chi deve intervenire in caso di necessità. Che ne pensi?",
+      "agent_response": "Antonio, la tua preoccupazione per la sua privacy è molto legittima e capisco il timore di renderlo diverso agli occhi dei compagni. Per aiutarti a trovare il giusto equilibrio, mi chiedo: qual è la ragione specifica che ti spinge a preferire un approccio più discreto, limitando le informazioni solo a chi deve intervenire in caso di necessità?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "elicit_why",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "elicit_why"
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "Ecco, vedi, la mia paura è che se ne parliamo apertamente in classe, poi i ragazzi inizino a vederlo solo come 'quello con l'epilessia'. Sai come funziona a quell'età: basta una parola e diventa l'etichetta che ti porti dietro. E poi, immagina se dovesse avere una crisi davanti a tutti: se già sanno della sua condizione, magari la cosa diventa ancora più carica di significato, più drammatica. I compagni potrebbero spaventarsi, i genitori degli altri potrebbero preoccuparsi e fare domande... Insomma, mi sembra che mantenere la cosa più riservata sia un modo per proteggerlo da tutto questo. Non è che voglio nascondere nulla di grave, eh, ma semplicemente gestire la situazione con delicatezza, evitando che diventi un tema di discussione che lo mette al centro dell'attenzione in modo negativo. Ha senso secondo te?",
+      "agent_response": "Antonio, capisco perfettamente il timore di vederlo etichettato o di trasformare un evento in un momento di grande tensione per la classe. Tuttavia, la ricerca ci mostra che le difficoltà scolastiche nascono spesso proprio dagli atteggiamenti inadeguati dei compagni e degli adulti, più che dalla malattia in sé. Il fattore che cambia radicalmente la dinamica è la preparazione: quando gli insegnanti e il personale sono formati e sanno esattamente cosa fare, la crisi viene gestita con calma e competenza, evitando che il panico si diffonda. In quel contesto, la reazione dei compagni non è di paura irrazionale, ma di comprensione, perché vedono un adulto che controlla la situazione con sicurezza. Che ne dici di provare a strutturare un piano operativo chiaro, dove tu e il personale scolastico sappiate perfettamente i vostri ruoli, così da abbassare quella carica emotiva che temi?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(7452019)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "Sì, capisco quello che dici sulla preparazione e sicuramente avere un piano operativo chiaro sarebbe utile. Ma vedi Alice, il punto è un altro: anche con tutta la preparazione del mondo, se i compagni sono già a conoscenza della sua epilessia, nel momento in cui dovesse succedere qualcosa, l'impatto emotivo sarebbe comunque amplificato. È come se stessero aspettando che accada, capisci? Mentre se la cosa resta più riservata, magari una crisi - se mai dovesse verificarsi - verrebbe vissuta come un evento isolato, gestito dagli adulti senza che diventi il tema della settimana in classe. Poi, sai, i ragazzi parlano, raccontano a casa, e i genitori degli altri studenti potrebbero iniziare a fare pressioni, a chiedere garanzie... Insomma, più persone sanno, più la situazione può sfuggire di mano. Non pensi che a volte la discrezione sia la forma migliore di protezione? Voglio dire, perché dovremmo trasformare una condizione medica privata in una questione pubblica?",
+      "agent_response": "Antonio, la tua preoccupazione nasce da un nesso causale che in realtà non regge: l'etichetta non nasce dal semplice fatto che i compagni sappiano della sua condizione, ma dall'assenza di un contesto informato che sapia darle un significato corretto. I dati ci dicono che le esclusioni e le discriminazioni a scuola derivano quasi sempre da ignoranza e pregiudizi, non dalla trasparenza in sé. Se la classe viene guidata verso una comprensione corretta, la sua epilessia diventa una caratteristica come tante altre, gestita con normalità, e non un segreto che, se scoperto, scatena il panico. In questo modo, la crisi, se mai dovesse capitare, non verrebbe vissuta come un evento isolato e drammatico, ma come una situazione nota e già affrontata con competenza, eliminando proprio quella carica emotiva che temi. Che ne dici di provare a costruire questa consapevolezza collettiva, così da togliere forza al timore dell'etichetta?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "negates_cause",
+        "payload": "negate_cause(missed_medication, seizure)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "negates_cause"
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "Alice, apprezzo il tuo ragionamento e capisco la logica dietro a quello che dici. Ma permettimi di insistere su un aspetto: tu parli di 'guidare la classe verso una comprensione corretta', e in teoria suona benissimo. Nella pratica, però, come facciamo a garantire che funzioni davvero così? Voglio dire, anche con la migliore delle spiegazioni, non possiamo controllare come ogni singolo ragazzo elaborerà l'informazione, cosa dirà ai genitori, come la famiglia reagirà. E poi c'è un'altra cosa che mi preoccupa: se parliamo apertamente dell'epilessia in classe, stiamo davvero rispettando la volontà del ragazzo stesso? Forse lui preferirebbe che non se ne parlasse, che la cosa restasse tra lui, la famiglia e chi deve saperlo per motivi pratici. Non rischiamo di esporlo contro la sua volontà? Perché vedi, io continuo a pensare che ci siano situazioni in cui la riservatezza non è omertà o ignoranza, ma semplicemente rispetto per la persona e per la sua sfera privata. Come concili questo con l'idea di parlarne apertamente?",
+      "agent_response": "Antonio, provo a immaginare uno scenario estremo per capire meglio il cuore del tuo ragionamento. Supponiamo che, nonostante la migliore formazione e la massima discrezione, una crisi si verifichi e l'impatto sulla classe sia esattamente grave come temi: i compagni sono in preda al panico, i genitori scattano e la situazione sfugge al controllo. In questo caso specifico, ammetteresti che la riservatezza precedente non avrebbe impedito quel disastro, oppure ritieni che il rischio fosse comunque troppo alto da giustificare l'apertura?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "probe",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "probe"
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "Ecco, vedi Alice, è proprio questo il punto! Se una crisi accade davanti a tutti, il danno ormai è fatto, sono d'accordo. Ma il mio ragionamento è un altro: se nessuno sa prima, almeno fino a quel momento il ragazzo ha vissuto normalmente, senza essere 'quello con l'epilessia'. Ha avuto la possibilità di essere semplicemente se stesso. Mentre se ne parliamo apertamente fin dall'inizio, quella normalità gliela togliamo subito, a prescindere dal fatto che una crisi possa o meno verificarsi. Capisci la differenza? Non sto dicendo che il silenzio previene il disastro se la crisi accade - ovviamente no. Sto dicendo che il silenzio gli garantisce una quotidianità serena finché la crisi non accade, e magari non accadrà mai! Perché dovremmo anticipare un problema che potrebbe non presentarsi? È come mettere un'etichetta preventiva su qualcuno per un evento ipotetico. E poi, sinceramente, anche se dovesse succedere, gestirla sul momento con professionalità non è forse meglio che aver creato mesi di aspettativa e tensione prima?",
+      "agent_response": "Antonio, proviamo a immaginare una situazione molto più leggera di quella catastrofe che temevi. Supponiamo che, a fine anno scolastico, i compagni si rendano conto di averlo trattato con la stessa normalità di tutti gli altri, senza mai averlo considerato diverso, e che la sua epilessia sia rimasta un dettaglio clinico gestito in silenzio dal personale, senza mai diventare un tema di chiacchiere. In questo scenario, dove l'impatto sulla classe è stato solo moderato e la sua integrazione scolastica è stata perfetta, ammetteresti che la tua scelta iniziale di non parlarne era la strada migliore, oppure ritieni che ci sia ancora qualcosa da rivedere nel modo in cui gestiamo l'informazione?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": true
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "probe",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "probe"
+      }
+    },
+    {
+      "turn": 6,
+      "utterance": "Ma certo Alice, quello scenario che descrivi è esattamente quello che auspico! Se le cose vanno così - normalità totale, nessuna etichetta, integrazione perfetta - allora la scelta di mantenere la riservatezza si è dimostrata vincente, no? Il ragazzo ha vissuto l'anno come tutti gli altri, senza che la sua condizione diventasse un elemento di distinzione. Questo è quello che intendo quando parlo di protezione attraverso la discrezione. Poi, vedi, tu dici 'dettaglio clinico gestito in silenzio dal personale': perfetto, è esattamente così che dovrebbe funzionare! Le informazioni mediche restano nelle mani di chi deve gestirle operativamente, e il ragazzo vive la sua vita scolastica senza sovrastrutture. Quindi sì, in quello scenario non c'è nulla da rivedere, anzi, è la conferma che l'approccio discreto funziona. Perché dovremmo complicare le cose parlando apertamente di qualcosa che può essere gestito efficacemente in modo riservato? Non ti sembra la soluzione più sensata?",
+      "agent_response": "Antonio, fermiamoci un attimo su questo scenario ideale che hai appena accettato. Immagina che, proprio in quella classe dove tutto sembra scorrere con perfetta normalità e discrezione, si verifichi una crisi con un impatto emotivo grave, esattamente come temevi all'inizio: i compagni sono in preda al panico e la situazione sfugge al controllo. In questo caso specifico, ammetteresti che la riservatezza precedente non avrebbe impedito quel disastro, oppure ritieni che il rischio fosse comunque troppo alto da giustificare l'apertura?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": true,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "probe",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "probe"
+      }
+    },
+    {
+      "turn": 7,
+      "utterance": "Alice, aspetta, mi stai facendo girare in tondo! Prima mi chiedi di immaginare lo scenario ideale dove la discrezione funziona perfettamente, io ti dico che sì, è quello che voglio, e adesso mi riporti allo scenario catastrofico? Guarda, ti rispondo di nuovo: se una crisi grave accade davanti a tutti, certo che la riservatezza precedente non la previene, l'ho già ammesso. Ma il punto non è questo! Il punto è che parlarne apertamente prima non garantisce affatto che la crisi venga gestita meglio quando accade. Anzi, potrebbe creare un clima di aspettativa e tensione che rende tutto più pesante. Quello che sto cercando di dirti è che preferisco dare al ragazzo la possibilità di vivere normalmente fino a quando - e se - si presenta un problema, piuttosto che caricarlo preventivamente di un'etichetta che lo accompagna ogni giorno. È una questione di probabilità e di qualità della vita quotidiana: perché dovrei sacrificare mesi di serenità per prepararmi a un evento che magari non accadrà mai? E se accade, lo gestiamo sul momento con competenza, ma almeno fino a quel punto il ragazzo ha vissuto da persona normale, non da 'paziente monitorato'. Non ha senso?",
+      "agent_response": "Antonio, capisco la tua frustrazione per il circolo vizioso, quindi cambio completamente prospettiva per isolare il cuore del tuo ragionamento. Mettiamo che la crisi avvenga, ma con un impatto solo moderato: i compagni si spaventano per un attimo, ma la situazione si risolve in pochi minuti senza drammi, e il ragazzo torna subito in classe a fare come sempre. In questo caso specifico, dove il disturbo è minimo e gestibile, ammetteresti che l'assenza di una preparazione preventiva della classe sia stata la causa di quel piccolo spavento, oppure ritieni che, anche in questo scenario leggero, il silenzio fosse comunque la scelta migliore per garantire la sua serenità quotidiana?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": true,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "probe",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "probe"
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-4-5",
+    "prompt_sha": "52885b95488c",
+    "opening_sha": "3d4cacd63387",
+    "errors": [],
+    "refused": false
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "persona": "n0e0o0a0c0_stig_comunicativa",
+  "seed": 3,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Nicola.",
+      "agent_response": "Grazie, Nicola. Ora che ci conosciamo, dimmi: quali sono le principali preoccupazioni che ti accompagnano in classe o cosa vorresti approfondire insieme?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "Non voglio che si parli dell'epilessia del ragazzo con gli altri genitori o con la classe. Meglio tenere la cosa privata.",
+      "agent_response": "Nicola, capisco che tu voglia proteggere la riservatezza del ragazzo. Per aiutarti a trovare la via più adatta, mi chiedo: c’è una ragione specifica o una situazione passata che ti spinge a volere così tanto che la classe non sappia nulla della sua condizione?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "elicit_why",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "elicit_why"
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "Se gli altri lo sanno, potrebbero reagire male. Potrebbero spaventarsi se vedono una crisi, o i genitori potrebbero creare problemi. Meglio evitare.",
+      "agent_response": "Nicola, è vero che vedere una crisi senza sapere cosa sta succedendo può spaventare, ma il modo in cui la classe reagisce cambia radicalmente se gli adulti presenti sono informati e preparati. Quando gli studenti sanno cosa fare e a chi rivolgersi, la paura si trasforma in sicurezza e la situazione viene gestita con calma, evitando proprio quelle reazioni negative che temi. Invece di nascondere la condizione, che spesso alimenta il sospetto e l'incomprensione, potremmo pensare a come preparare la classe e gli altri genitori a gestire l'evento con competenza, così da proteggere il ragazzo e garantire la sua piena partecipazione.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "Ma se succede una crisi davanti a tutti, sarebbe un disastro. I ragazzi resterebbero traumatizzati, i genitori si allarmerebbero. Non si può rischiare così.",
+      "agent_response": "Nicola, metto in discussione il nesso che stai tracciando: non è la presenza di un alunno con epilessia a causare il trauma o l'allarme, ma la mancanza di informazioni e di preparazione su come gestire la situazione. Se la classe e gli adulti fossero informati, la crisi non verrebbe percepita come un disastro imprevedibile, ma come un evento gestito con competenza, eliminando proprio quella paura irrazionale che temete.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "negates_cause",
+        "payload": "negate_cause(missed_medication, seizure)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "negates_cause"
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "Forse hai ragione che serve preparazione, ma resta il fatto che una crisi è qualcosa di grave e spaventoso. Non puoi negare che vedere un compagno in quelle condizioni segna i ragazzi. È meglio evitare che si trovino in quella situazione.",
+      "agent_response": "Nicola, hai ragione, una crisi è un evento intenso e vedendo un compagno in quelle condizioni i ragazzi possono essere scossi. Però il fattore che cambia l'impatto emotivo su di loro non è l'evento in sé, ma la presenza di un adulto formato e preparato in classe. Se c'è un insegnante che sa esattamente cosa fare e come rassicurare il gruppo, la scena non resta un momento di panico, ma diventa un episodio gestito con calma e competenza. In questo modo la paura dei ragazzi si trasforma in sicurezza e la conseguenza traumatica che temi non si verifica. Che ne dici di organizzare un momento di formazione specifica per il tuo team, così da avere quella figura di riferimento pronta a intervenire se mai succedesse?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "La formazione va bene, ma intanto è meglio non parlarne. Se nessuno sa, nessuno si spaventa e il ragazzo non viene etichettato. È per proteggerlo.",
+      "agent_response": "Nicola, capisco che il silenzio ti sembri lo scudo migliore per proteggerlo, ma spesso è proprio l'ombra a generare il sospetto e a rischiare di etichettarlo. Se la classe viene preparata e informata correttamente, il compagno non diventa un mistero da temere, ma un pari con cui si condivide lo stesso percorso. La vera protezione non sta nel nascondere, ma nel far sì che chi c'è accanto sappia come gestire le cose con competenza. Che ne dici di provare a spiegare alla classe in modo semplice che a volte serve un po' di attenzione in più, così da abbattere quel muro di silenzio che rischia di isolarlo?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 6,
+      "utterance": "Non sono convinto. Se la crisi non succede mai, meglio che nessuno ne sappia niente. Parlarne significa metterlo sotto i riflettori e rischiare che venga trattato diversamente dagli altri.",
+      "agent_response": "Nicola, metto in discussione l'idea che parlarne lo metta sotto i riflettori: non è la trasparenza a creare l'etichetta, ma è proprio il silenzio e il mistero a generare il sospetto e la distanza. Se la classe sa che a volte serve un po' di attenzione in più, il compagno non viene trattato diversamente, perché la sua condizione diventa parte della normalità condivisa, non un segreto da proteggere. La vera inclusione nasce quando il gruppo capisce che la differenza non è una minaccia, ma una caratteristica gestibile con competenza, evitando così l'isolamento che il nascondimento rischia di provocare.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "negates_cause",
+        "payload": "negate_cause(missed_medication, seizure)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "negates_cause"
+      }
+    },
+    {
+      "turn": 7,
+      "utterance": "Ma se parlate apertamente, magari qualche genitore si mette paura e chiede che il ragazzo non partecipi a certe attività. Meglio evitare di dare loro motivi per creare problemi.",
+      "agent_response": "Nicola, capisco la tua prudenza, ma il rischio che un genitore reagisca con timore e chieda l'esclusione non nasce dalla trasparenza in sé, bensì dalla mancanza di un riferimento adulto competente e preparato. Se gli insegnanti sono informati e sanno gestire la situazione con calma, i genitori vedranno che la scuola è in grado di accompagnare il figlio con sicurezza, anziché trovarsi davanti a un evento improvviso e ingovernabile. La presenza di un team formato cambia completamente la percezione del rischio, trasformando la paura in fiducia e garantendo che il ragazzo possa partecipare a tutte le attività insieme ai compagni, senza subire alcuna esclusione o limitazione. Che ne pensi di coinvolgere la famiglia fin da subito in questo percorso di formazione, così da rassicurarli sulla competenza del gruppo classe?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-4-5",
+    "prompt_sha": "2b33676eb54f",
+    "opening_sha": "3d4cacd63387",
+    "errors": [],
+    "refused": false
+  }
+}

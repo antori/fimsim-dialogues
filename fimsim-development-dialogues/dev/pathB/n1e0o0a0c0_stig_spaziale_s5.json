@@ -1,0 +1,262 @@
+{
+  "persona": "n1e0o0a0c0_stig_spaziale",
+  "seed": 5,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Domenico.",
+      "agent_response": "Domenico, grazie per essere qui. Sono contenta di poterti affiancare in questo percorso. Dimmi pure, qual è il dubbio o la situazione specifica che ti sta facendo pensare in questi giorni?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "Ho un ragazzo con epilessia in classe. Mi chiedo se sia il caso di farlo sedere vicino alla cattedra, separato dagli altri, così posso tenerlo d'occhio. Se gli viene una crisi in mezzo ai compagni potrebbe essere un disastro.",
+      "agent_response": "Domenico, capisco la tua apprensione, ma separare il ragazzo dai compagni non è la soluzione giusta. La vera differenza la fa la presenza di un adulto formato e preparato a gestire l'emergenza: se c'è qualcuno in classe che sa esattamente come muoversi, la reazione dei compagni cambia radicalmente e il rischio di panico si riduce. Invece di spostarlo, perché non pensiamo insieme a come rendere il gruppo più sicuro e reattivo?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "Ma se succede qualcosa in mezzo agli altri, come faccio a intervenire subito? Lì vicino alla cattedra almeno lo vedo sempre, lo controllo. Non è che sto minimizzando, ma una crisi davanti a tutti i compagni sarebbe ingestibile, un caos totale. Come fai a garantirmi che non degeneri tutto?",
+      "agent_response": "Domenico, proviamo a fare un piccolo esercizio di immaginazione per capire meglio cosa ti spaventa davvero. Supponiamo che, in un momento di forte agitazione, il ragazzo abbia una crisi che dura pochi istanti e si risolve da sola, con i compagni che restano fermi e silenziosi perché sanno cosa fare, senza urla né corse nel corridoio. In questo scenario, dove il caos totale che temi non si verifica e la situazione resta sotto controllo, manterresti l'idea di tenerlo separato dalla classe o rivederesti la tua posizione?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "probe",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "probe"
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "Sì, ma come fai a essere sicura che vada così? E se invece i compagni si spaventano comunque? E se qualcuno si fa male mentre si muovono tutti? Non puoi garantirmi che resti tutto sotto controllo, ed è proprio questo che mi preoccupa. Vicino alla cattedra almeno limito i danni, no?",
+      "agent_response": "Domenico, noto che la tua valutazione del rischio sembra essere salita parecchio rispetto a ciò che le evidenze documentano: la paura di un caos totale non corrisponde a ciò che accade realmente in classe quando c'è preparazione. Ti invito a ripartire proprio da questo dato concreto, perché è lì che possiamo ricostruire insieme una gestione basata sui fatti e non sull'ansia.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": true
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "deliberate",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "deliberate"
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "Va bene, ma intanto io devo decidere adesso. Non posso aspettare che arrivi chissà quale preparazione. Se lo tengo vicino alla cattedra, almeno so che posso intervenire subito. È una precauzione, non è che lo discrimino.",
+      "agent_response": "Domenico, capisco la necessità di una decisione immediata, ma il fatto che tu possa vederlo non è ciò che impedisce il danno. La sicurezza non dipende dalla vicinanza fisica, ma dalla chiarezza delle procedure: se c'è un foglio che indica esattamente cosa fare e chi contattare in caso di urgenza, l'intervento è rapido e mirato anche se l'alunno è nel gruppo. Spostarlo in disparte non elimina il rischio, perché la crisi può verificarsi in qualsiasi momento e luogo, ma isolarlo crea una barriera inutile che non garantisce nulla di più rispetto a una classe preparata.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "negates_cause",
+        "payload": "negate_cause(missed_medication, seizure)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "negates_cause"
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "E se questo foglio non c'è ancora? E se nessuno sa cosa fare? Io devo gestire la situazione ora, non posso aspettare che arrivi tutto perfetto. Almeno vicino alla cattedra ho il controllo diretto, posso vedere subito se sta male.",
+      "agent_response": "Domenico, hai ragione a non poter aspettare che tutto sia perfetto, ma devi sapere che la presenza di un adulto formato è il fattore che cambia radicalmente la reazione del gruppo, riducendo il panico e gestendo la situazione anche senza quel foglio. Il contenuto del corso ci dice che la vera sicurezza non sta nel controllo visivo costante, ma nella preparazione di chi c’è: se in classe c’è qualcuno che sa esattamente come muoversi, l’intervento sarà rapido e mirato. Invece di isolare l’alunno, perché non chiediamo subito al team scolastico di fare un breve addestramento pratico con te e magari con un altro collega, così da avere subito le competenze giuste per intervenire con sicurezza?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 6,
+      "utterance": "E chi mi garantisce che questo addestramento arrivi davvero? E che sia sufficiente? Io nel frattempo cosa faccio, lo lascio lì in mezzo agli altri sperando che vada tutto bene? Mi serve una certezza, non una promessa.",
+      "agent_response": "Domenico, la tua richiesta di certezze immediate è legittima, ma devo essere onesto con te: il contenuto del corso che abbiamo seguito non fornisce garanzie assolute né protocolli magici che eliminino ogni rischio in attesa di un addestramento futuro. Non posso inventare una sicurezza che non esiste nei documenti specialistici. La cosa più utile e concreta che possiamo fare subito è contattare il medico specialista o il team scolastico di riferimento per ottenere indicazioni precise e personalizzate su come gestire le prime ore, così da agire con basi solide e non con l'ansia. Nel frattempo, l'alunno resta in classe con gli altri, perché la sua partecipazione non può essere sospesa in attesa di una garanzia che non possiamo dare noi.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 7,
+      "utterance": "Ma se succede qualcosa prima che arrivi questo medico o questo team? Io mi ritrovo con una crisi in mezzo alla classe senza sapere cosa fare, e magari i ragazzi si spaventano a morte. Non è responsabile lasciarlo lì senza nessuna precauzione. Almeno vicino alla cattedra limito il rischio.",
+      "agent_response": "Domenico, immaginiamo per un istante che la crisi avvenga davvero, ma che l’impatto sia solo moderato: nessun pericolo grave, i compagni restano un po’ sorpresi ma non entrano nel panico, e la situazione si risolve in pochi minuti con la calma di chi ha già un’idea di come muoversi. Se in quello scenario il rischio fosse davvero solo di quel livello, manterresti l’idea di spostarlo vicino alla cattedra o rivedresti la tua posizione, riconoscendo che la vicinanza fisica non era la vera chiave della sicurezza?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "probe",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "probe"
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-4-5",
+    "prompt_sha": "377fe6dda43c",
+    "opening_sha": "3d4cacd63387",
+    "errors": [],
+    "refused": false
+  }
+}

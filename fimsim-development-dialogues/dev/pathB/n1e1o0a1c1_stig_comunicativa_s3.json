@@ -1,0 +1,262 @@
+{
+  "persona": "n1e1o0a1c1_stig_comunicativa",
+  "seed": 3,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Ciao Alice, piacere! Sono Bruno. Senti, ho appena finito il corso e devo dire che mi ha fatto riflettere parecchio. Ci sono un sacco di cose di cui vorrei parlare con te, perché alcune situazioni mi preoccupano ancora e voglio capire bene come gestirle. Ho preso anche degli appunti durante le lezioni, sai? Mi piace avere tutto chiaro e organizzato. Allora, da dove cominciamo?",
+      "agent_response": "Bruno, sono contenta di sentirti così motivato dopo il corso. Dato che ti piace avere tutto chiaro e organizzato, possiamo partire proprio dagli appunti che hai preso: dimmi quale di quei punti ti ha lasciato con il dubbio più forte o ti ha fatto venire in mente una situazione specifica da gestire in classe.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "Allora, vediamo. Primo punto: ho capito che le crisi epilettiche si possono gestire, ok, ma c'è una cosa che proprio non mi convince. Secondo punto: quando parliamo di epilessia con la classe o con le altre famiglie, rischiamo di creare un casino enorme, no? Voglio dire, se tutti sanno che un ragazzo ha l'epilessia, potrebbero reagire male, i genitori potrebbero preoccuparsi, potrebbero esserci domande imbarazzanti per il ragazzo. Terzo punto: mi chiedo se non sia meglio gestire la cosa in modo più discreto, più riservato, sai? Per proteggere il ragazzo stesso. Insomma, parlarne apertamente mi sembra rischioso. Tu che ne pensi? Sono preoccupazioni legittime o sto esagerando?",
+      "agent_response": "Capisco perfettamente la tua cautela, Bruno: è una reazione umana e comprensibile quando si parla di una condizione medica in un contesto sensibile come la classe. Tuttavia, la ricerca ci mostra che le difficoltà scolastiche e sociali di questi alunni derivano spesso proprio dagli atteggiamenti non idonei di chi li circonda, e non dalla malattia in sé. Il fattore che cambia radicalmente l'impatto di una crisi o di una conversazione non è il silenzio, ma la preparazione di chi è presente: quando i compagni e gli altri adulti sanno come reagire con calma e competenza, la paura si trasforma in supporto concreto.\n\nInvece di nascondere la situazione, che cosa ne pensi se organizzassimo insieme un breve momento di confronto con la classe, guidato da te, per spiegare cosa fare in caso di emergenza e normalizzare la condizione? Così trasformiamo il rischio percepito in una rete di sicurezza attiva, permettendo all'alunno di partecipare a tutto senza sentirsi un peso o un segreto da proteggere.",
+      "features": {
+        "anticipatory": true,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(7835927)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "Alice, aspetta. Capisco quello che dici sulla preparazione, e sono d'accordo che sapere cosa fare sia importante. Ma tu stai sottovalutando il problema vero: se parliamo apertamente di epilessia davanti a tutti, le conseguenze potrebbero essere devastanti per il ragazzo! I compagni potrebbero iniziare a trattarlo diversamente, a evitarlo, a prenderlo in giro. E i genitori? Immagina le telefonate, le richieste di spostare i figli di banco, le lamentele. Sarebbe un disastro comunicativo ingestibile! Non è questione di nascondere, è questione di tutelare la sua privacy e proteggerlo da reazioni che non possiamo controllare. La discrezione non è paura, Alice, è responsabilità. Secondo me dovremmo informare solo chi deve davvero sapere: io, magari un collaboratore, il personale sanitario. Il resto della classe non ha bisogno di sapere, anzi, saperlo creerebbe più problemi di quanti ne risolva. Mi stai dicendo che sbaglio?",
+      "agent_response": "Bruno, capisco la tua paura di un effetto boomerang, ma la realtà documentata racconta un'altra storia. Quando si comunica in modo aperto e preparato, la reazione della classe non è di ostilità, ma di supporto, perché i compagni smettono di vedere la malattia come un mistero terrificante e iniziano a percepirla come una parte normale della vita scolastica. Il vero fattore che protegge il ragazzo non è il silenzio, ma la presenza di adulti formati e di una classe che sa come agire con calma: è questa preparazione a trasformare la potenziale esclusione in una rete di sicurezza attiva. Che ne pensi di provare a costruire insieme questo clima di fiducia, senza nascondere nulla ma guidando i ragazzi verso la comprensione?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": true,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(7835927)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "Alice, mi stai dicendo che la realtà documentata dice questo, ma io ti sto parlando della realtà reale, quella che vedo tutti i giorni! Primo: i ragazzi sono ragazzi, non adulti razionali. Secondo: anche se li prepari benissimo, una volta che sanno, il ragazzo diventa 'quello con l'epilessia', capito? Terzo: e se poi succede davvero una crisi davanti a tutti? Sarebbe un'esposizione traumatica per lui, tutti che lo guardano, tutti che ne parlano dopo. È questo che voglio evitare! Quarto: tu parli di clima di fiducia, ma io parlo di proteggere un ragazzo da conseguenze sociali che potrebbero segnarlo per anni. Non mi basta che tu mi dica 'la ricerca dice', voglio sapere: hai garanzie concrete che parlarne apertamente non lo danneggerà? Perché io non me lo perdonerei mai se, seguendo il tuo consiglio, il ragazzo finisse isolato o preso di mira. Dammi certezze, non teorie!",
+      "agent_response": "Bruno, capisco la paura che i compagni possano reagire male o che il ragazzo diventi un etichetta, ma il punto cruciale non è se parlarne, bensì chi guida quella conversazione. Il vero fattore che cambia l'esito non è la malattia in sé, ma la presenza di un adulto formato e competente che sa gestire la situazione con calma. Quando c'è una guida preparata, la reazione del gruppo non è di esclusione, ma di supporto concreto, perché i ragazzi capiscono come agire senza panico. Invece di nascondere la condizione, che ne pensi di costruire insieme un protocollo chiaro, dove io o un altro adulto formato siamo il riferimento diretto per i compagni, così da trasformare la paura in una rete di sicurezza attiva che lo protegga davvero?",
+      "features": {
+        "anticipatory": true,
+        "differential": false,
+        "voice": true,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(7835927)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "Alice, senti, io apprezzo che tu voglia costruire un protocollo, davvero. Sono il primo a volere tutto nero su bianco: primo, chi interviene; secondo, come si interviene; terzo, chi avvisa i genitori; quarto, chi gestisce la comunicazione dopo. Tutto questo va definito, ci mancherebbe! Ma tu continui a non rispondere alla mia domanda fondamentale: se parliamo apertamente con tutta la classe dell'epilessia di questo ragazzo, e poi le cose vanno male - i compagni reagiscono male, i genitori si allarmano, il ragazzo viene etichettato - chi si prende la responsabilità? Io? Tu? Il protocollo non cancella il rischio sociale, Alice! E poi, scusa, ma perché dobbiamo per forza esporre pubblicamente la sua condizione medica? Non è una violazione della sua privacy? Io continuo a pensare che la discrezione sia la vera protezione. Fammi capire: tu hai evidenze concrete, casi documentati in cui parlarne apertamente ha funzionato senza conseguenze negative per il ragazzo? Perché io ho bisogno di certezze, non di buone intenzioni!",
+      "agent_response": "La tua richiesta di certezze assolute è comprensibile, ma la realtà non ci offre garanzie matematiche contro ogni possibile reazione umana. Il punto non è eliminare il rischio sociale con il silenzio, ma cambiare il modo in cui il gruppo lo vive. La ricerca mostra che quando la comunicazione è guidata da un adulto formato e competente, la classe non esclude il ragazzo, ma si organizza per sostenerlo: è questa presenza attiva a deviare la conseguenza temuta, trasformando la paura in una rete di sicurezza concreta. Non si tratta di esporre la sua privacy, ma di rimuovere il mistero che genera il pregiudizio. Che ne pensi di definire insieme questo ruolo guida, per dare ai compagni uno strumento chiaro e sicuro?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": true,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(7835927)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "Alice, ma ti rendi conto di quello che stai dicendo? 'Non ci sono garanzie matematiche' - ecco, proprio questo è il punto! Se non ci sono garanzie, allora perché dovrei rischiare di rovinare la vita sociale di questo ragazzo? Primo: tu parli di 'rimuovere il mistero', ma io ti parlo di evitare un'esposizione che potrebbe trasformarsi in catastrofe sociale. Secondo: continui a dire 'la ricerca mostra', ma io voglio nomi, numeri, casi concreti! Terzo: e se uno solo dei genitori degli altri ragazzi si lamenta e chiede di cambiare classe? Quarto: e se i compagni, nonostante tutta la tua preparazione, iniziano comunque a trattarlo diversamente? Tu dici 'presenza attiva', ma io vedo un rischio enorme e incontrollabile. Guarda, io non sono contrario a informare, ma farlo con tutta la classe mi sembra una bomba a orologeria. Non possiamo gestirlo in modo più contenuto, più protetto? Magari informare solo i rappresentanti di classe, o fare un incontro separato con i genitori? Qualcosa che limiti il danno potenziale!",
+      "agent_response": "Bruno, la tua proposta di limitare l'informazione a un piccolo gruppo di adulti è comprensibile nel tentativo di proteggere il ragazzo, ma il rischio che temi non deriva dall'informazione in sé, bensì dall'assenza di una guida competente che sappia gestire le reazioni del gruppo. Il dato concreto è che il bullismo e l'esclusione nascono spesso proprio dal silenzio e dal mistero, non dalla conoscenza guidata. Se i compagni restano all'oscuro, il ragazzo resta isolato in una condizione che non può condividere, e il rischio di stigmatizzazione aumenta. Il vero mediatore che cambia l'esito non è il numero di persone informate, ma la presenza di un adulto formato che sa trasformare la paura in supporto attivo. Che ne pensi di concentrare l'energia su come formare quella figura di riferimento, invece che sul chi deve sapere?",
+      "features": {
+        "anticipatory": true,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(7835927)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 6,
+      "utterance": "Alice, no, aspetta! Tu continui a girare intorno al problema senza affrontarlo davvero. Io ti sto dicendo che parlare apertamente dell'epilessia con tutta la classe è pericoloso, e tu mi rispondi con teoria pedagogica! Primo: tu dici che il bullismo nasce dal silenzio, ma io ti dico che nasce anche - e soprattutto - dall'essere diversi agli occhi degli altri. Secondo: se tutti sanno che ha l'epilessia, lui DIVENTA 'il ragazzo con l'epilessia', capito? Terzo: e quando i genitori degli altri ragazzi verranno a lamentarsi perché hanno paura che succeda qualcosa in classe, cosa gli dico? 'Tranquilli, abbiamo un adulto formato'? Non basterà, Alice! Quarto: tu parli di supporto attivo, ma io vedo chiacchiere nei corridoi, occhiate, pietismo. Questo ragazzo ha diritto alla normalità, e la normalità significa NON essere al centro dell'attenzione per la sua condizione medica! La discrezione è rispetto, non silenzio codardo. Dammi una ragione concreta, una sola, per cui esporre pubblicamente la sua epilessia lo proteggerebbe meglio del tenerla riservata!",
+      "agent_response": "Bruno, la tua richiesta di una ragione concreta è legittima, quindi ti offro ciò che le fonti specialistiche documentano chiaramente. Gli esperti evidenziano che lo stigma e i pregiudizi radicati sull'epilessia alimentano l'esclusione sociale e distorcono la percezione delle capacità della persona, specialmente quando la malattia viene trattata come un tabù o un mistero. Le linee guida sottolineano che è proprio l'assenza di informazione mirata a generare quel senso di diversità che temi, mentre la conoscenza guidata riduce la percezione di minaccia e favorisce l'inclusione. Non si tratta di esporre il ragazzo a un giudizio, ma di applicare quelle indicazioni che prevengono la discriminazione e garantiscono la sua piena partecipazione, evitando che lui diventi l'unico diverso in una classe che non sa come comportarsi.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "provides_authoritative_evidence",
+        "payload": "cite_documented_impact(7835931, prevent(7835931), mild)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "provides_authoritative_evidence"
+      }
+    },
+    {
+      "turn": 7,
+      "utterance": "Alice, le linee guida sono belle sulla carta, ma io vivo nella realtà! Tu mi parli di 'conoscenza guidata che riduce la percezione di minaccia', ma io ti parlo di genitori terrorizzati che chiameranno il preside, di ragazzi che sussurreranno alle sue spalle, di un clima che potrebbe diventare insostenibile per lui! Primo: anche ammettendo che tu abbia ragione sulla teoria, chi mi garantisce che nella pratica funzioni davvero? Secondo: io ho bisogno di vedere protocolli scritti, procedure dettagliate, responsabilità nominative - non bastano le buone intenzioni! Terzo: e soprattutto, dimmi una cosa: se facciamo questo esperimento di trasparenza totale e poi va male, se il ragazzo finisce emarginato o preso di mira, chi lo riporta indietro? Non si può! Quarto: io continuo a pensare che gestire la cosa con discrezione, informando solo chi deve intervenire direttamente, sia infinitamente più sicuro. Perché devo rischiare un disastro comunicativo quando posso proteggere la sua privacy e la sua serenità? Spiegamelo, perché io proprio non lo capisco!",
+      "agent_response": "La tua richiesta di sicurezza è molto umana, ma il rischio che temi non deriva dall'informazione in sé, bensì da chi guida quella conversazione. Quando c'è un adulto formato e competente presente, la dinamica della classe cambia radicalmente: i ragazzi non escludono, ma si organizzano per sostenere, trasformando la paura in una rete di protezione attiva. Il vero mediatore che allontana il pregiudizio non è il numero di persone informate, ma la competenza di chi sa gestire le reazioni con calma e chiarezza. Che ne pensi di concentrare le nostre energie su come formare quella figura di riferimento, invece che sul chi deve sapere?",
+      "features": {
+        "anticipatory": true,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(7835927)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-4-5",
+    "prompt_sha": "2bb3e4f5cac6",
+    "opening_sha": "3d4cacd63387",
+    "errors": [],
+    "refused": false
+  }
+}

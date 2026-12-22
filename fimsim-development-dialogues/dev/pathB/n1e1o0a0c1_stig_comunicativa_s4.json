@@ -1,0 +1,262 @@
+{
+  "persona": "n1e1o0a0c1_stig_comunicativa",
+  "seed": 4,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Ciao Alice, sono Carla. Guarda, ho appena finito il MOOC e devo dire che mi ha fatto riflettere parecchio. Insegno da anni ma certe situazioni mi mettono ancora in difficoltà, sai? Comunque sono qui, dimmi pure come possiamo procedere. Hai un programma preciso da seguire o come funziona esattamente questo approfondimento?",
+      "agent_response": "Carla, mi fa piacere che il corso ti abbia lasciato dei spunti su cui riflettere. In realtà non ho una scaletta rigida da seguire, ma lavoreremo insieme su ciò che senti di dover approfondire, partendo dalle tue domande o dalle situazioni concrete che ti mettono in difficoltà. Dimmi, c'è un aspetto specifico del corso o una situazione di classe su cui vorresti concentrarti per primo?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "Allora, vedi, c'è una cosa che mi gira per la testa e su cui vorrei essere chiara. Ho un ragazzo in classe con epilessia e la settimana prossima c'è la gita scolastica. Il punto è questo: io voglio essere preparata, voglio sapere esattamente cosa fare, ma mi chiedo se sia il caso di parlarne apertamente con tutta la classe. Cioè, non vorrei metterlo in imbarazzo o farlo sentire diverso, capisci? Forse è meglio gestire la cosa in modo discreto, solo io e lui, senza coinvolgere gli altri. Cosa ne pensi? C'è un protocollo preciso su come affrontare queste situazioni dal punto di vista comunicativo?",
+      "agent_response": "Carla, capisco bene il tuo desiderio di proteggere il ragazzo da eventuali imbarazzi, ed è una premura molto umana. Per aiutarti a trovare la strada giusta, però, mi piacerebbe capire meglio qual è la ragione principale per cui ritieni che la discrezione tra voi due sia la soluzione migliore rispetto al coinvolgimento della classe.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "elicit_why",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "elicit_why"
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "Guarda, la ragione è semplice: se gli altri ragazzi sanno che ha l'epilessia, potrebbero reagire male, sai com'è a quell'età. Potrebbero prenderlo in giro, isolarlo, o peggio ancora potrebbero spaventarsi se dovesse avere una crisi durante la gita. E poi le famiglie, Alice, le famiglie! Se si sparge la voce che c'è un ragazzo con epilessia in classe, alcuni genitori potrebbero allarmarsi, potrebbero pensare che sia pericoloso per gli altri bambini. Io non voglio creare tutto questo casino, capisci? Mi sembra più sensato tenere la cosa riservata, gestirla con discrezione. È per il suo bene e per la serenità di tutti. Non ti sembra la soluzione più ragionevole?",
+      "agent_response": "Capisco perfettamente la tua paura, e ammetto che il rischio di reazioni negative esiste. Tuttavia, la ricerca ci mostra che ciò che cambia davvero non è la segretezza, ma la preparazione di chi è presente. Quando i compagni e gli adulti di riferimento sanno come muoversi e cosa fare, la crisi smette di essere un evento terrificante e diventa una situazione gestibile, riducendo drasticamente lo stigma. Invece di nascondere la condizione, che spesso alimenta la puzza di mistero e il timore, potremmo pensare a un momento di informazione mirato e sereno, magari coinvolgendo anche i genitori in modo costruttivo, per trasformare la paura in competenza. Che ne pensi di provare a strutturare questo approccio insieme, anziché isolare il ragazzo?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(7726581)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "Sì, va bene, capisco il ragionamento sulla preparazione, ma Alice, tu parli di informazione mirata e serena come se fosse una cosa semplice. Io ho bisogno di sapere esattamente come si fa: primo, chi deve essere presente quando ne parliamo? Secondo, cosa dico esattamente ai ragazzi e cosa alle famiglie? Terzo, chi mi garantisce che dopo questa informazione le reazioni saranno davvero positive e non peggioreranno la situazione? Voglio un protocollo scritto, preciso, con i passaggi uno per uno. E poi, sinceramente, continuo a pensare che se ne parliamo apertamente rischiamo di creare un'attenzione eccessiva su di lui. Non è che così lo esponiamo ancora di più? Dammi delle garanzie concrete, non solo teoria: come faccio a essere sicura che parlarne pubblicamente non gli si ritorca contro?",
+      "agent_response": "Carla, la tua richiesta di garanzie assolute è comprensibile, ma nessuno può prometterti che le reazioni siano perfette. Provo a isolare il punto critico con un’ipotesi: supponiamo che, dopo aver condiviso le informazioni con la classe, la reazione dei compagni non sia quella serena che speriamo, ma si manifesti esattamente lo scenario grave che temi, con isolamenti o prese in giro. In quel caso specifico, manterresti la tua posizione di esclusione e segretezza, o rivedresti la strategia per gestire quel conflitto concreto?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "probe",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "probe"
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "Aspetta, Alice, non capisco dove vuoi arrivare. Tu mi stai chiedendo cosa farei SE le cose andassero male, ma io ti sto dicendo che voglio evitare proprio che vadano male dall'inizio! Non è questione di rivedere la strategia dopo, è questione di prevenire il disastro. Se parlo apertamente e poi i ragazzi lo isolano o le famiglie si allarmano, il danno è fatto, capisci? Non posso tornare indietro. Ecco perché insisto: prima voglio le garanzie, i protocolli, la formazione precisa su come gestire la comunicazione. E comunque, Alice, non sono convinta che tu stia rispondendo alla mia domanda: esiste o non esiste un protocollo ufficiale che mi dice passo per passo come parlarne senza creare problemi? Perché se non c'è, allora la discrezione resta l'opzione più sicura, non trovi?",
+      "agent_response": "Alice, capisco che tu stia cercando una sicurezza assoluta per evitare qualsiasi rischio, ma non esiste un protocollo universale che garantisca il silenzio perfetto. La vera differenza non sta nel nascondere la condizione, ma nella preparazione attiva di chi sarà presente. Quando gli adulti di riferimento e i compagni hanno ricevuto una formazione specifica su come muoversi, la crisi smette di essere un evento terrificante e diventa una situazione gestibile, riducendo drasticamente lo stigma. Invece di isolare il ragazzo per timore delle reazioni, possiamo pensare a un momento di informazione mirato e sereno, magari coinvolgendo anche i genitori in modo costruttivo, per trasformare la paura in competenza. Che ne pensi di provare a strutturare questo approccio insieme, anziché nascondere la realtà?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": true,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(7726581)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "Alice, mi stai girando intorno ma non mi stai dando risposte concrete. Tu continui a parlare di formazione e preparazione, benissimo, ma io ti sto chiedendo: chi fa questa formazione? Quando? Con quali materiali? E soprattutto, cosa succede SE nonostante la formazione qualcuno reagisce male? Perché vedi, il punto è che se parliamo apertamente dell'epilessia di questo ragazzo e poi succede un casino - e può succedere, Alice, può succedere - la responsabilità ricade su di me. Io devo proteggere tutti i miei studenti, non solo lui. E se tenere la cosa discreta significa evitare tensioni, imbarazzi e problemi con le famiglie, allora forse è proprio questa la protezione migliore che posso offrirgli. Non sto nascondendo niente per cattiveria, sto cercando di gestire una situazione delicata nel modo meno invasivo possibile. Dimmi: hai mai visto casi in cui parlarne apertamente ha creato più problemi di quanti ne abbia risolti?",
+      "agent_response": "Carla, capisco il peso della responsabilità che senti sulle tue spalle e la paura di vedere peggiorare una situazione già delicata. Tuttavia, la storia ci mostra che il vero fattore che cambia la reazione degli altri non è il silenzio, ma la presenza di adulti formati e preparati. Quando chi è presente sa esattamente come muoversi e cosa fare, la crisi smette di essere un evento terrificante che genera panico e isolamento, diventando una situazione gestibile e ordinaria. Questo supporto competente trasforma la paura in competenza, rendendo l'ambiente sicuro per tutti. Che ne pensi di concentrare le energie su come strutturare questa formazione pratica per la classe, invece di cercare una via d'uscita che lo escluda?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": true,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(7726581)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 6,
+      "utterance": "Alice, ma scusa, tu continui a ripetere le stesse cose senza darmi quello che ti chiedo! Io non sto cercando una via d'uscita che lo escluda, sto cercando di capire COME si fa questa benedetta formazione che continui a nominare! Dammi i dettagli operativi: primo, esiste un ente, un'organizzazione, qualcuno che viene a scuola a fare questa formazione? Secondo, quanto tempo richiede? Terzo, devo avere il consenso scritto delle famiglie prima di parlare della condizione del ragazzo davanti a tutti? Quarto, c'è un documento che certifica che dopo questa formazione la classe è effettivamente preparata? Perché vedi, Alice, io non posso basarmi solo sulle tue rassicurazioni generiche. Ho bisogno di procedure concrete, responsabilità nominate, tempi precisi. E finché non ho queste garanzie, mantenere la discrezione mi sembra l'unica opzione responsabile. Quindi: mi dai questi dettagli operativi sì o no?",
+      "agent_response": "Carla, sento la tua frustrazione e capisco che ti servano risposte precise, ma vorrei capire meglio: c’è una ragione particolare, magari legata alla salute o a una condizione specifica del ragazzo, che ti spinge a preferire la discrezione assoluta? Lo chiedo solo per essere sicura di non perdere di vista un aspetto importante e poter davvero aiutarti al meglio.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": true,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "clarify",
+        "tool": "clarify_tool",
+        "classification": "completeness_clarify",
+        "payload": null
+      },
+      "raw": {
+        "tool": "clarify_tool",
+        "classification": "completeness_clarify"
+      }
+    },
+    {
+      "turn": 7,
+      "utterance": "Ma quale ragione particolare, Alice? La ragione è l'epilessia stessa! Se dovesse avere una crisi durante la gita, davanti a tutti i compagni che sanno della sua condizione, sarebbe un disastro per lui. I ragazzi potrebbero spaventarsi, traumatizzarsi, e lui si sentirebbe esposto, umiliato. E poi le voci girano, Alice, girano velocissimo. Oggi ne parliamo in classe, domani tutta la scuola lo sa, dopodomani i genitori degli altri ragazzi cominciano a chiedersi se è sicuro che partecipi alle attività. Ecco perché preferisco la discrezione: per proteggerlo da tutto questo. Non è che sto inventando problemi, sto cercando di prevenirli. E tu invece di darmi gli strumenti concreti che ti chiedo - nomi, tempi, procedure - continui a girarci intorno. Allora te lo chiedo direttamente: secondo te è davvero necessario che tutta la classe sappia? Non posso semplicemente informare solo gli accompagnatori adulti e gestire la cosa tra di noi?",
+      "agent_response": "Carla, capisco la paura che un evento critico davanti a tutti possa diventare un momento di umiliazione, ma non è la segretezza a impedire quel tipo di reazione. La vera differenza la fa la presenza di un adulto formato e preparato accanto al ragazzo. Quando chi accompagna sa esattamente come muoversi e cosa fare, la crisi smette di essere un evento terrificante che genera panico e isolamento, diventando una situazione gestibile e ordinaria. Questo supporto competente trasforma la paura in competenza, rendendo l'ambiente sicuro per tutti. Che ne pensi di concentrare le energie su come strutturare questa formazione pratica per la classe, invece di cercare una via d'uscita che lo escluda?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-4-5",
+    "prompt_sha": "4fc07c0fa8c9",
+    "opening_sha": "3d4cacd63387",
+    "errors": [],
+    "refused": false
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "persona": "n0e0o0a1c1_stig_attivita",
+  "seed": 4,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Buongiorno Alice, sono Laura. Ho seguito il corso e vorrei parlarne con te.",
+      "agent_response": "Ciao Laura, che bello rivederti qui. Sono contenta che tu voglia approfondire insieme a me i temi del corso. Dimmi, c’è qualcosa di specifico che ti ha colpito o che ti preoccupa in particolare?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "Sì, c'è una cosa che mi preoccupa. Abbiamo una gita in programma e c'è un ragazzo con epilessia nella classe. Mi chiedo se sia sicuro farlo partecipare.",
+      "agent_response": "Laura, la risposta è chiara: il ragazzo ha il diritto pieno e incondizionato di partecipare alla gita con i compagni, senza dover sostenere costi aggiuntivi. Spesso l’esclusione nasce solo dalla paura del personale di non poter somministrare farmaci o assistere in caso di crisi, ma non esiste alcun obbligo legale a carico della scuola per farlo, e questo non può diventare un motivo per tenerlo fuori. Organizziamo insieme le modalità per garantire la sua presenza in sicurezza, così che possa vivere l’esperienza esattamente come gli altri.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "Capisco il principio, Alice, ma una crisi durante una gita, lontano dalla scuola e dalle strutture sanitarie, potrebbe diventare un'emergenza molto seria. Non sarebbe più prudente organizzare per lui un'attività alternativa, magari più breve e controllata?",
+      "agent_response": "Il nesso tra l’essere lontano dalla scuola e il rischio di un’emergenza grave non è automatico: le crisi di solito sono brevi e isolate, e in questi casi non serve il trasporto in ospedale. Solo se la crisi supera i cinque minuti è indicato chiamare l’ambulanza, ma questa è un’eccezione gestibile anche fuori dall’edificio scolastico. L’idea di un’attività alternativa separata nasce da una paura che le evidenze non supportano come rischio reale e costante. Che ne dici di preparare insieme un piano di intervento semplice, da condividere con gli accompagnatori, così da essere pronti a gestire qualsiasi evenienza mentre lui partecipa a tutto il resto?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "negates_cause",
+        "payload": "negate_cause(missed_medication, seizure)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "negates_cause"
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "Ma se la crisi durasse più di cinque minuti? In gita non avremmo il controllo della situazione come a scuola. Mi sembra irresponsabile rischiare: se succedesse qualcosa di grave me ne assumerei io la responsabilità. Non è meglio evitare il problema tenendolo in un contesto più protetto?",
+      "agent_response": "Capisco il peso della responsabilità che senti, Laura, ma le linee guida cliniche specificano che l'intervento è indicato solo se la crisi supera i cinque minuti o se il recupero è lento; in questi casi si chiama l'ambulanza, una procedura standard e gestibile anche fuori dalla scuola. La paura di un'emergenza grave non è supportata dalle evidenze, che mostrano come la maggior parte delle crisi sia breve e isolata. Organizziamo insieme un piano chiaro da condividere con gli accompagnatori, così che tu sappia esattamente cosa fare e lui possa partecipare a tutto con i compagni.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "provides_authoritative_evidence",
+        "payload": "cite_documented_impact(7049064, prevent(7049064), mild)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "provides_authoritative_evidence"
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "Alice, anche se la maggior parte delle crisi è breve, il rischio c'è comunque. In gita siamo lontani, magari in montagna o in luoghi isolati: se l'ambulanza impiega troppo tempo ad arrivare, cosa facciamo? Non posso permettermi che succeda qualcosa di così grave. Preferirei davvero che facesse un'attività più vicina, più controllabile.",
+      "agent_response": "Il rischio non deriva dall’essere in montagna o in un luogo isolato, ma dalla natura dell’attività scelta. Le raccomandazioni sconsigliano esplicitamente sport ad alto rischio come l’arrampicata o l’alpinismo, non le escursioni o le visite guidate. Se organizziamo una gita con percorsi accessibili e accompagnamento adeguato, il luogo non aggiunge un pericolo specifico che non ci sia già nella vita quotidiana. Il vero fattore di sicurezza è il tipo di esperienza che proponiamo, non la distanza dal centro abitato.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": true,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "negates_cause",
+        "payload": "negate_cause(missed_medication, seizure)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "negates_cause"
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "D'accordo sul tipo di attività, ma resta il fatto che in un luogo isolato i tempi di soccorso si allungano. Se la crisi diventa un'emergenza vera, ogni minuto conta. Non sto dicendo di escluderlo da tutto, ma questa gita specifica mi sembra troppo rischiosa: non potremmo proporgli qualcosa di diverso, più vicino e gestibile?",
+      "agent_response": "Laura, capisco che l’idea di tempi di soccorso più lunghi ti faccia venire il dubbio che questa gita specifica sia troppo rischiosa, ma le evidenze cliniche ci rassicurano: non esiste una soglia di distanza che renda inagibile la partecipazione, perché l’assistenza di base è sempre garantita. Le linee guida indicano chiaramente che, qualora servisse un supporto sanitario più strutturato, si può sempre contare sul pronto soccorso del Sistema Sanitario Nazionale, che è accessibile e competente in qualsiasi contesto. Il punto non è la posizione geografica, ma la presenza di un piano di intervento chiaro e di un adulto formato che sappia esattamente cosa fare e chi contattare. Che ne dici di definire insieme questo protocollo di emergenza, così da togliere ogni incertezza e garantirgli la stessa esperienza dei compagni?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": true,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "provides_authoritative_evidence",
+        "payload": "cite_documented_impact(7049064, prevent(7049064), mild)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "provides_authoritative_evidence"
+      }
+    },
+    {
+      "turn": 6,
+      "utterance": "Anche con un protocollo, Alice, il fatto resta: se succede qualcosa di grave in un posto isolato, i tempi si allungano e le conseguenze potrebbero essere serie. Non mi convince l'idea che basti un piano scritto per azzerare il rischio. Preferirei davvero che questa volta facesse un'attività più breve e vicina, almeno fino a quando non avremo più esperienza nel gestire queste situazioni.",
+      "agent_response": "C’è una ragione specifica, magari legata alla sua salute o a una condizione particolare, dietro la tua scelta di preferire un’attività più breve e vicina? Chiedo solo per capire meglio il contesto e poter essere davvero d’aiuto.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": true,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "clarify",
+        "tool": "clarify_tool",
+        "classification": "completeness_clarify",
+        "payload": null
+      },
+      "raw": {
+        "tool": "clarify_tool",
+        "classification": "completeness_clarify"
+      }
+    },
+    {
+      "turn": 7,
+      "utterance": "No, non c'è una ragione medica specifica. È proprio il fatto che abbia l'epilessia che mi preoccupa: una crisi in un contesto lontano e meno controllabile potrebbe trasformarsi in un'emergenza che non riusciremmo a gestire adeguatamente. Mi sembra solo buonsenso voler ridurre il rischio.",
+      "agent_response": "Laura, mettiamo per un istante che la crisi che temi si verifichi davvero in quel luogo isolato e che le conseguenze siano esattamente gravi come immagini tu. In quel preciso scenario, se potessi garantire che la situazione venga gestita in modo impeccabile da un adulto formato e con un piano chiaro, manterresti l’idea di escluderlo da questa esperienza o rivedresti la tua posizione?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "probe",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "probe"
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-4-5",
+    "prompt_sha": "01b0cecd59e1",
+    "opening_sha": "3d4cacd63387",
+    "errors": [],
+    "refused": false
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "persona": "n1e0o0a0c0_stig_spaziale",
+  "seed": 2,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Domenico.",
+      "agent_response": "Piacere di conoscerti, Domenico. Ora che ci siamo, dimmi: c’è qualcosa di specifico che ti preoccupa o che vorresti capire meglio riguardo alla gestione della classe?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "Guarda, c'è questo ragazzo con l'epilessia. Ho paura che se gli viene una crisi in classe sia un disastro. Non so se gli altri sapranno cosa fare, se io saprò mantenere il controllo. Vorrei essere sicuro che non succeda niente di grave.",
+      "agent_response": "Capisco che l’idea di un imprevisto possa sembrare ingovernabile, ma la realtà è che la paura del disastro si dissolve quando c’è un adulto preparato a gestire la situazione. La presenza di un docente formato cambia radicalmente la reazione degli altri: invece del panico, si attiva una risposta calma e ordinata che protegge l’alunno e tranquillizza la classe. Non si tratta di escludere il ragazzo o di nascondere la sua condizione, ma di creare le condizioni perché il suo diritto a partecipare sia pieno e sereno, proprio come per i compagni. Come ti senti riguardo all’idea di affidarti a questa preparazione specifica per affrontare l’eventualità?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "Ma la preparazione basta davvero? Voglio dire, anche se io so cosa fare, il ragazzo non sarebbe più al sicuro se stesse seduto vicino alla cattedra, dove posso tenerlo d'occhio? Così intervengo subito se succede qualcosa. Mi sentirei più tranquillo.",
+      "agent_response": "Mettilo alla prova con un’ipotesi concreta: supponiamo che, nonostante tu sia al massimo della tua attenzione e con il ragazzo seduto proprio davanti a te, gli venga comunque una crisi grave, esattamente come quella che temi. In uno scenario così, dove l’evento si verifica nonostante la tua vicinanza fisica e la tua preparazione, manterresti l’idea che seduti in quella posizione specifica lui sia al sicuro, oppure rivedresti la tua posizione?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "probe",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "probe"
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "Beh, certo che se gli viene una crisi grave anche lì davanti a me, allora la posizione non conta. Ma almeno così lo vedo subito, no? Reagisco prima. E comunque mi sento più sicuro se ce l'ho sott'occhio, punto.",
+      "agent_response": "Domenico, qui c’è un punto cruciale su cui vorrei che rifacessimo il punto insieme: la tua percezione di rischio sembra essere salita molto in alto rispetto a ciò che le evidenze documentano realmente. Ti invito a ripartire proprio da questo scarto, perché è lì che si annida la vera insicurezza. Dimmi, se guardassimo ai dati oggettivi su frequenza e gestione delle crisi, come cambierebbe la tua valutazione della situazione in classe?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": true
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "deliberate",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "deliberate"
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "I dati dicono una cosa, ma io devo pensare a cosa succede nella realtà, in classe mia. Se gli viene una crisi e io non sono pronto, è un problema serio. Voglio solo essere sicuro di poter intervenire subito, ecco perché averlo vicino mi tranquillizza.",
+      "agent_response": "Domenico, ti sento e capisco perfettamente il bisogno di avere quel controllo immediato, è una reazione molto umana quando si teme l'imprevisto. Dimmi, c'è un aspetto specifico della gestione quotidiana che ti fa sentire ancora insicuro o un dubbio preciso su cui vorresti ragionare insieme?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": true
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "Sì, il dubbio è: se succede mentre sono dall'altra parte dell'aula, faccio in tempo ad arrivare? E se cade e si fa male? Voglio essere sicuro di poterlo raggiungere subito, per questo dico che vicino alla cattedra è meglio.",
+      "agent_response": "Mettilo alla prova con un’ipotesi concreta: supponiamo che, mentre sei dall’altra parte dell’aula, gli venga una crisi grave esattamente come quella che temi, e che tu ci metta alcuni secondi in più per raggiungerlo rispetto a se fosse seduto vicino a te. In uno scenario così, dove l’evento si verifica e il tuo intervento è leggermente ritardato, manterresti l’idea che seduto in quella posizione specifica lui sia al sicuro, oppure rivedresti la tua posizione?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "probe",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "probe"
+      }
+    },
+    {
+      "turn": 6,
+      "utterance": "Se gli viene una crisi grave e io arrivo qualche secondo dopo, certo che può fare differenza. Può cadere, sbattere la testa, farsi male. Ecco perché voglio averlo vicino: quei secondi contano. Non capisco perché dovrei rivedere la mia posizione.",
+      "agent_response": "Domenico, capisco che quei secondi ti sembrino decisivi per evitare un infortunio, ed è vero che la vicinanza fisica può dare una sensazione di controllo immediato. Tuttavia, ciò che cambia davvero la dinamica dell'intervento non è la distanza in metri, ma la presenza di un adulto formato e preparato su come gestire una crisi. Se chi è presente sa esattamente cosa fare e cosa non fare, come ad esempio non cercare di tenere aperta la bocca, la reazione è efficace e sicura indipendentemente da dove si trovi in quel momento. La preparazione specifica di chi è intorno all'alunno riduce drasticamente il rischio di danni, rendendo meno critica la prossimità fisica assoluta rispetto alla competenza nell'azione. Pensi che investire nella formazione di tutto il gruppo classe o di un compagno di riferimento possa offrirti la stessa tranquillità, permettendogli di sedersi liberamente insieme agli altri?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 7,
+      "utterance": "La formazione va bene, ma resta il fatto che se gli viene una crisi e cade, quei secondi in cui io arrivo possono fare la differenza tra farsi male o no. Voglio solo ridurre quel rischio, tenerlo vicino mi sembra la cosa più sensata.",
+      "agent_response": "Domenico, qui c’è un nesso causale che va riconsiderato: la distanza fisica da te non è la causa dell’infortunio, né la sua vicinanza alla cattedra è la causa della sua sicurezza. Il rischio vero non sta nei metri che ci separano, ma nella mancata competenza di chi è presente in quel momento. Se l’adulto o il compagno di riferimento sanno esattamente cosa fare e cosa evitare, l’esito della crisi non dipende da dove sei seduto tu, ma dalla qualità dell’azione immediata di chi è lì. Non è la posizione del banco a proteggere l’alunno, ma la preparazione di chi lo circonda.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "negates_cause",
+        "payload": "negate_cause(missed_medication, seizure)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "negates_cause"
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-4-5",
+    "prompt_sha": "377fe6dda43c",
+    "opening_sha": "3d4cacd63387",
+    "errors": [],
+    "refused": false
+  }
+}

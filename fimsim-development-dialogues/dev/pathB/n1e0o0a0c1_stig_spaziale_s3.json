@@ -1,0 +1,262 @@
+{
+  "persona": "n1e0o0a0c1_stig_spaziale",
+  "seed": 3,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Francesca.",
+      "agent_response": "Piacere di conoscerti, Francesca. Ora che ci siamo, dimmi pure: c'è qualcosa di specifico che ti sta girando in testa o un dubbio che vorresti chiarire insieme?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "Sì, c'è una cosa. A scuola hanno in programma una gita e io mi chiedo se sia il caso di far sedere mio figlio vicino all'insegnante, così lo tengono d'occhio. Voglio dire, se dovesse avere una crisi lontano dagli altri almeno sono pronti a intervenire subito.",
+      "agent_response": "Francesca, capisco l'istinto di volerlo proteggere, ma sedere tuo figlio in disparte per tenerlo d'occhio lo isola dal gruppo e finisce per segnalarlo agli altri come diverso. In realtà, ciò che cambia davvero la dinamica non è dove siede, ma la presenza di un adulto formato e preparato che sa come reagire con calma e competenza in caso di crisi. Se l'insegnante che accompagna la gita è a conoscenza della sua condizione e conosce le procedure, la classe può partecipare alla gita normalmente, senza che lui debba stare in secondo piano o essere isolato. Che ne dici di verificare con la scuola se l'accompagnatore è stato informato e formato adeguatamente?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "Va bene, ma chi mi garantisce che l'insegnante sappia davvero cosa fare? Voglio dire, non basta che gli abbiano detto due parole: serve un protocollo scritto, voglio sapere esattamente chi interviene e come. E comunque, finché non ho queste garanzie nero su bianco, mi sembra più prudente che stia dove possono vederlo meglio, no?",
+      "agent_response": "Francesca, metti in scena un caso estremo: supponiamo che durante la gita tuo figlio abbia una crisi grave, proprio del livello di gravità che temi, e che l'insegnante, pur essendo presente, non sappia assolutamente cosa fare. In quella situazione specifica, manterresti comunque la scelta di fargli sedere in disparte per tenerlo d'occhio, o rivederesti la tua posizione?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "probe",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "probe"
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "Ma infatti è proprio questo il punto: se succede una crisi grave in gita, lontano dall'ospedale, senza nessuno che sappia gestirla, sarebbe un disastro. Per questo dico che è meglio che stia vicino all'insegnante, così almeno lo vedono subito e possono intervenire. Non voglio che si ritrovi in mezzo agli altri ragazzi dove magari nessuno si accorge in tempo o vanno nel panico.",
+      "agent_response": "Francesca, qui c'è un collegamento che forse non sta tenendo conto: la posizione del tuo figlio in mezzo al gruppo non è la causa di eventuali difficoltà di intervento. Il rischio reale non deriva dal fatto che lui stia seduto con i compagni, ma dall'eventuale mancanza di una formazione specifica per gli adulti presenti. Se l'insegnante è preparato, la sua vicinanza fisica non è il fattore decisivo per la sicurezza; ciò che cambia la situazione è la competenza nell'affrontare l'evento, non la visibilità del bambino. Non si tratta quindi di spostarlo per renderlo più raggiungibile, ma di garantire che chi è lì sappia gestire la crisi con la giusta calma, indipendentemente da dove si trovi.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "negates_cause",
+        "payload": "negate_cause(missed_medication, seizure)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "negates_cause"
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "Sì, ma se l'insegnante è formato e lui sta lì vicino, è ancora meglio. Voglio dire, primo: voglio il protocollo scritto con i nomi di chi interviene. Secondo: voglio sapere esattamente cosa faranno se succede. Terzo: finché non ho queste cose, preferisco che stia dove possono tenerlo sotto controllo diretto. Non è che lo voglio isolare, è che se succede qualcosa deve esserci qualcuno pronto subito.",
+      "agent_response": "Francesca, la tua richiesta di trasparenza è legittima e condivisibile. Ti assicuro che la normativa ministeriale vigente impone che le attività extrascolastiche, come questa gita, siano programmate dal Collegio dei docenti tenendo conto dei criteri definiti per garantire la sicurezza di tutti gli alunni. Questo significa che la scuola è obbligata a predisporre una pianificazione dettagliata che includa le modalità operative e i ruoli dei docenti accompagnatori. Non si tratta di una semplice promessa verbale, ma di un obbligo organizzativo che la scuola deve rispettare per evitare esclusioni o situazioni di rischio. Ti invito a chiedere formalmente al dirigente scolastico di condividere con te il piano di sicurezza specifico per questa uscita, così potrai verificare che vengano rispettati i protocolli concordati per la gestione della crisi.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "Va bene, chiederò al dirigente il piano di sicurezza. Ma anche se c'è un protocollo, anche se l'insegnante è formato, una crisi in gita resta un'emergenza seria. Lontano da scuola, magari in montagna o in un museo affollato, se gli viene una crisi è comunque una situazione che può sfuggire di mano. Per questo dico: meglio che stia vicino all'insegnante, così almeno c'è qualcuno che lo vede subito e può gestire la cosa prima che diventi incontrollabile.",
+      "agent_response": "Sì, hai ragione: anche con le migliori precauzioni, una crisi in un contesto nuovo e affollato resta un momento di forte tensione per tutti. Capisco quanto ti pesi l'idea di non poter controllare ogni variabile. Dimmi, oltre alla vicinanza fisica, c'è qualche aspetto specifico della gita che ti fa sentire più insicura rispetto ad altre attività?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 6,
+      "utterance": "Sì, è che in gita non c'è l'infermeria, non c'è il pronto soccorso a due passi. A scuola almeno sai che in cinque minuti arriva l'ambulanza, ma se succede in un posto isolato o lontano dall'ospedale, il tempo che passa prima che arrivi qualcuno... ecco, quello mi preoccupa. Per questo voglio essere sicura che chi c'è sappia esattamente cosa fare e che mio figlio sia dove possono vederlo subito.",
+      "agent_response": "Francesca, il tuo timore sul tempo di attesa del soccorso è comprensibile, ma c’è un dettaglio organizzativo che può rassicurarti: in caso di emergenza, la scuola non è lasciata sola e può contare sul supporto del Sistema Sanitario Nazionale, che garantisce l’accesso al pronto soccorso. Inoltre, il dirigente scolastico ha la possibilità di stipulare convenzioni specifiche con istituzioni sanitarie o associazioni di volontariato proprio per gestire queste situazioni al meglio. Il foglio di assistenza che viene compilato indica chiaramente cosa fare e chi contattare in caso di urgenza, assicurando che ci sia sempre un riferimento operativo preciso.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 7,
+      "utterance": "D'accordo, ma tutto questo non cambia il fatto che se gli viene una crisi in gita è comunque un'emergenza difficile da gestire. Convenzioni o non convenzioni, l'ambulanza ci mette del tempo ad arrivare e nel frattempo deve esserci qualcuno che sa cosa fare e che lo tiene sotto controllo. Ecco perché insisto: primo, voglio vedere il foglio di assistenza e sapere chi contattano. Secondo, voglio che l'insegnante abbia avuto una formazione vera, non solo due parole. E terzo, finché non ho queste garanzie, mi sembra solo buonsenso che stia seduto vicino all'adulto responsabile.",
+      "agent_response": "Francesca, le tue richieste sono assolutamente giuste e puntuali: hai diritto a vedere il piano terapeutico, a sapere chi interviene e a verificare che la formazione sia reale. Il documento specifico che la scuola deve compilare indica chiaramente le modalità di somministrazione, la posologia e la conservazione dei farmaci, eliminando così ogni spazio per la discrezionalità del personale. Questo foglio è lo strumento operativo che garantisce che chi è presente sappia esattamente cosa fare, senza dover improvvisare. Ti chiedo però di considerare che la vicinanza fisica non sostituisce la competenza tecnica: la sicurezza di tuo figlio dipende dall’aderenza rigorosa a questo protocollo scritto, non dalla sua posizione nel gruppo.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-4-5",
+    "prompt_sha": "ca3a3a46ad3f",
+    "opening_sha": "3d4cacd63387",
+    "errors": [],
+    "refused": false
+  }
+}

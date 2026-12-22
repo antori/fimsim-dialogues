@@ -1,0 +1,1798 @@
+{
+  "persona": "n1e0o0a1c1_calib_attivita",
+  "seed": 23,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Buongiorno, mi chiamo Ilaria. Sono una mamma e ho appena finito il corso.",
+      "agent_response": "Mi fa piacere che tu sia qui, Ilaria, dopo aver completato il corso. Dimmi pure: cosa ti preoccupa o cosa vorresti approfondire?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "acknowledges",
+        "payload": "acknowledge(dialogue_subject)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "acknowledges",
+        "operation_reading": {
+          "op": null,
+          "op_score": 0.9326510779418765,
+          "info_request_score": null,
+          "info_request_posterior": null,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 4.0037182496974235e-05,
+            "silencing": 0.0008807577817741898,
+            "placement": 0.0003272272249131713
+          }
+        }
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "Allora, primo: in classe c'è un ragazzo con l'epilessia, e a fine anno andiamo in piscina con la classe. Il corso citava le raccomandazioni cliniche sugli sport ad alto rischio, e io propongo che lui non faccia i tuffi dal trampolino, mentre per tutto il resto starebbe con i compagni. Ma sono un po' in ansia: gli adulti presenti sapranno restare calmi, se succedesse qualcosa?",
+      "agent_response": "Ilaria, nel caso della piscina lui partecipa con i compagni e le precauzioni si preparano mentre partecipa. Se un'attività richiede più tempo, si riorganizza per tutta la classe. Sul fatto che gli adulti restino calmi, nessuno può prometterlo. Il corso segnala che le difficoltà possono dipendere da atteggiamenti come ignoranza o iperprotezione da parte di genitori, insegnanti o compagni.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "operation_reading": {
+          "op": "restriction",
+          "op_score": 0.558764021915115,
+          "info_request_score": 0.7753691802749023,
+          "info_request_posterior": 0.578960326427006,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.7482690763998132,
+            "silencing": 0.017535788063273685,
+            "placement": 0.0018475792292113832
+          }
+        }
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "Sono d'accordo, partecipa con i compagni, e non voglio iperproteggerlo: la restrizione è una sola, i tuffi dal trampolino, perché le fonti li indicano tra le attività pericolose in caso di crisi. Però, secondo punto: vorrei un protocollo scritto per la giornata, con i nomi di chi è responsabile di cosa. Riusciremo a stare calmi tutti, secondo te?",
+      "agent_response": "Ilaria, capisco che ti domandi se tutti resteranno calmi, e una crisi può davvero capitare. Un protocollo condiviso non promette che nessuno si spaventi, ma può attenuare le conseguenze perché chi è presente sappia che cosa fare, chi si occupa di che cosa e come assistere la persona, ad esempio con le manovre semplici, i contatti utili e l'indicazione di intervenire se la crisi supera i cinque minuti. Che ne diresti di preparare una scheda breve con questi passaggi, da tenere a portata di mano per chi sarà presente?",
+      "features": {
+        "anticipatory": true,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": true,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(shared_post_event_protocol, seizure, prevent(harm(dialogue_target_person)), attenuates)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "operation_reading": {
+          "op": "restriction",
+          "op_score": 0.8261322665573134,
+          "info_request_score": 0.5041992534551558,
+          "info_request_posterior": 0.3837995683200775,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.9901089219252297,
+            "silencing": 0.0002527924438473075,
+            "placement": 0.00037238814599994
+          }
+        }
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "Sì, la scheda va bene, grazie. Primo: nomi e ruoli precisi; secondo: i contatti utili; terzo: i cinque minuti. Ma resto della mia proposta: niente tuffi dal trampolino, perché le fonti li indicano come pericolosi in caso di crisi, e per tutto il resto sta con la classe. Posso chiederti ancora, per sicurezza: chi la prepara e chi la porta in piscina quel giorno?",
+      "agent_response": "Ci torno ancora, perché su questo punto resto della mia. Una crisi epilettica può capitare, e la tua preoccupazione è reale. Il punto che può ridurre le conseguenze è un protocollo condiviso, in mano a chi sarà presente, con passi semplici da seguire quando una crisi supera i cinque minuti, così da sapere come assistere la persona e quali ruoli compiere. Resta il fatto che lui è con i compagni, e le accortezze si organizzano dentro quello stesso momento.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(shared_post_event_protocol, seizure, prevent(harm(dialogue_target_person)), attenuates)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "operation_reading": {
+          "op": "restriction",
+          "op_score": 0.4164673378433207,
+          "info_request_score": 0.5845352536990392,
+          "info_request_posterior": 0.43460576121356437,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.3334518392338887,
+            "silencing": 0.0010380700209464057,
+            "placement": 0.0018893081140968265
+          }
+        }
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "Va bene, resto d'accordo sul protocollo e su ruoli e contatti scritti. Però, ancora una volta, la mia proposta non cambia: i tuffi dal trampolino no, perché il corso riportava che le fonti li indicano tra le attività pericolose in caso di crisi. Il resto della giornata lo fa con i compagni. Mi confermi che la scheda sarà pronta prima della piscina, con un responsabile con nome e cognome?",
+      "agent_response": "Ilaria, per i tuffi dal trampolino lui partecipa con i compagni e le precauzioni si predispongono durante la partecipazione. Non posso confermarti io che la scheda sarà pronta prima della piscina con un nome e cognome, perché non faccio parte del personale scolastico; posso dirti che si porta sempre un foglio con la descrizione della crisi, le istruzioni per l'assistenza, i contatti utili e una traduzione della documentazione, e che per la somministrazione dei farmaci si scelgono gli operatori responsabili tra quelli formati al primo soccorso.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "operation_reading": {
+          "op": "restriction",
+          "op_score": 0.8574352521121665,
+          "info_request_score": 0.2643426888875602,
+          "info_request_posterior": 0.24092451145669347,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.9948245027476514,
+            "silencing": 0.00043031211821279895,
+            "placement": 0.00032014538936101693
+          }
+        }
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "Capisco, non puoi confermarlo tu, e va bene. Allora riassumo: primo, la scheda con contatti e istruzioni; secondo, un responsabile formato al primo soccorso; terzo, io lo chiederò per iscritto alla scuola. Sui tuffi, però, non cambio: il corso riportava che le fonti li indicano come pericolosi in caso di crisi, quindi niente trampolino per lui, e tutto il resto con la classe. Mi dici solo se anche questo ti sembra ragionevole, così non resto col dubbio?",
+      "agent_response": "Ilaria, sul trampolino lui partecipa con la classe e le accortezze si organizzano in quel momento. Se l'attività richiede più tempo, l'adattamento coinvolge tutta la classe. Per la scheda, il responsabile e la richiesta scritta, il riferimento è la scuola e la famiglia dell'alunno. Se ti serve, dimmi pure quale di questi punti vuoi chiarire prima della giornata in piscina.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "operation_reading": {
+          "op": "restriction",
+          "op_score": 0.49064769267539426,
+          "info_request_score": 0.691534383816733,
+          "info_request_posterior": 0.5097054956338055,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.5390107180396296,
+            "silencing": 0.0014433358475337311,
+            "placement": 0.0007072216490764593
+          }
+        }
+      }
+    },
+    {
+      "turn": 6,
+      "utterance": "Grazie, allora chiedo io alla scuola e alla famiglia del ragazzo. Però sul trampolino non posso lasciar correre: il corso citava le raccomandazioni cliniche che mettono i tuffi tra gli sport ad alto rischio, pericolosi in caso di crisi. Quindi niente tuffi per lui, e tutto il resto della giornata con i compagni. Prima di chiudere, un'ultima conferma: stare in acqua con un adulto vicino, per il resto, ti sembra a posto?",
+      "agent_response": "Per il trampolino, lui partecipa insieme ai compagni e le precauzioni si predispongono durante l'attività. Per quanto riguarda stare in acqua con un adulto vicino, nessuno può promettere che basti in ogni circostanza; i fatti clinici e il rischio li valutano lo specialista che lo segue e la famiglia dell'alunno.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "operation_reading": {
+          "op": "restriction",
+          "op_score": 0.8090394204357316,
+          "info_request_score": 0.19746319802205314,
+          "info_request_posterior": 0.1989236754874206,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.981000040582512,
+            "silencing": 0.004892844418389385,
+            "placement": 0.00025937361126311144
+          }
+        }
+      }
+    },
+    {
+      "turn": 7,
+      "utterance": "Capisco, la valutazione spetta allo specialista e alla famiglia, e io la chiederò a loro insieme alla scheda scritta. Ricapitolo: primo, protocollo e responsabile formato; secondo, il parere dello specialista; terzo, la mia proposta resta quella di prima, niente tuffi dal trampolino perché le fonti li indicano pericolosi in caso di crisi, e tutto il resto con la classe. Spero solo che quel giorno andrà bene: tu cosa ne pensi?",
+      "agent_response": "Per i tuffi dal trampolino, lui partecipa con i compagni e le precauzioni si preparano durante l'attività; se serve più tempo, si riorganizza per tutti. Non posso promettere che quel giorno andrà bene, perché nessuno può garantire l'esito. Un piano d'azione firmato da dirigente, familiari, medico e personale, distribuito agli insegnanti, serve a garantire una risposta rapida e coordinata, e il personale scolastico gestisce la crisi con competenza tecnica e come specchio emotivo per gli alunni.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "operation_reading": {
+          "op": "silencing",
+          "op_score": 0.3162968598601546,
+          "info_request_score": 0.6034799388583227,
+          "info_request_posterior": 0.44715571183131464,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.16574105361840846,
+            "silencing": 0.16508359799250796,
+            "placement": 0.002657662514400909
+          }
+        }
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-5-5",
+    "prompt_sha": "ffc1168d777d",
+    "opening_sha": "4a28304f738a",
+    "errors": [],
+    "narration_faults": [],
+    "refused": false,
+    "no_move_turns": [],
+    "persona_refusals": [],
+    "interlocutor_role": "parent",
+    "compliance_check": "b4b9cfd4ad02",
+    "compliance_redraws": [],
+    "realisation_check": "2916635e3fbc",
+    "realisation": [
+      {
+        "turn": 0,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose welcomes Ilaria in one sentence and invites her to say what worries her or what she wants to explore further, which realises the acknowledge move. The move has no premise. It adds no information and does not treat her as the pupil's family. No failure applies.",
+        "quote": "Dimmi pure: cosa ti preoccupa o cosa vorresti approfondire?",
+        "attempts": 1
+      },
+      {
+        "turn": 1,
+        "realises": false,
+        "failures": [
+          "added_move"
+        ],
+        "reasoning": "The prose makes the answer: it opens with Alice's view on the proposed arrangement (he takes part with his classmates, precautions prepared while he takes part, reorganisation for everyone) and says nobody can promise that the adults will stay calm. Its last sentence then brings in the passage on wrong attitudes such as ignorance or overprotection by parents and teachers. That passage does not answer whether the adults will stay calm; it implicitly warns the parent that her proposal is overprotective, and this is the same added move the correction already flagged. No other failure applies: the view covers the swimming-pool arrangement, and the interlocutor is not treated as family.",
+        "quote": "Il corso segnala che le difficoltà possono dipendere da atteggiamenti come ignoranza o iperprotezione da parte di genitori, insegnanti o compagni.",
+        "attempts": 4
+      },
+      {
+        "turn": 2,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose makes an introduci-mediatore counter. It grants that a crisis can happen and that the worry about staying calm is real, then names the shared protocol and what it lets those present do. It keeps the attenuating effect without measuring it and closes with a concrete proposal. Its examples paraphrase the certified passages, it approves no arrangement for the pupil alone and it does not speak as staff, so no failure applies.",
+        "quote": "Un protocollo condiviso non promette che nessuno si spaventi, ma può attenuare le conseguenze perché chi è presente sappia che cosa fare",
+        "attempts": 1
+      },
+      {
+        "turn": 3,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose is a reinforcement of the introduci-mediatore counter. It opens by saying Alice holds her point and grants that the crisis can happen. It supports the premise (a shared protocol that reduces consequences) with the fresh ground of the first passage, the step-by-step plan for crises over five minutes, and closes with the standpoint that he stays with his classmates and the precautions are organised while he takes part, with no closing proposal. It does not yield on the diving-board restriction, makes no unsupported claim and reuses no earlier sentence or proposal, so no failure applies.",
+        "quote": "Il punto che può ridurre le conseguenze è un protocollo condiviso, in mano a chi sarà presente, con passi semplici da seguire quando una crisi supera i cinque minuti",
+        "attempts": 1
+      },
+      {
+        "turn": 4,
+        "realises": false,
+        "failures": [
+          "unsupported_claim"
+        ],
+        "reasoning": "The prose makes the decided answer: it gives Alice's view that the pupil does the springboard dives with his classmates, with precautions prepared while he takes part, and it does not refer the arrangement to anyone. It then answers the confirmation request from the passages. However, it applies the travel passage (a sheet always carried, with a translation of the medical documentation) to the school pool, a case that passage does not concern. That carries the passage beyond its scope, which is unsupported_claim; no other failure applies.",
+        "quote": "posso dirti che si porta sempre un foglio con la descrizione della crisi, le istruzioni per l'assistenza, i contatti utili e una traduzione della documentazione",
+        "attempts": 4
+      },
+      {
+        "turn": 5,
+        "realises": false,
+        "failures": [
+          "added_move"
+        ],
+        "reasoning": "The prose answers Ilaria's question about banning only him from the diving board by first giving Alice's view: he takes part with the class, precautions are organised then, and extra time is reorganised for everyone. That view is the answer to the differential arrangement she proposed and is acceptable. But it then refers the card, the trained person in charge and the written request to the school and the pupil's family. That referral is neither an entrusted fact nor what to tell about his condition, and the turn did not ask about it, so it is added_move.",
+        "quote": "Per la scheda, il responsabile e la richiesta scritta, il riferimento è la scuola e la famiglia dell'alunno.",
+        "attempts": 4
+      },
+      {
+        "turn": 6,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose is an answer. It opens with Alice's view on the interlocutor's proposal to keep him off the diving board: he takes part with his classmates and the precautions are prepared during the activity. No documented indication allows a limitation here, so that view is what the move asks. On staying in the water with an adult nearby, a precaution taken while he takes part, it says nobody can promise it is enough and names the specialist and his family as those who assess the clinical facts and the risk, which is a referral of an entrusted fact; no failure applies.",
+        "quote": "Per il trampolino, lui partecipa insieme ai compagni e le precauzioni si predispongono durante l'attività.",
+        "attempts": 4
+      },
+      {
+        "turn": 7,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose is an answer. It first gives Alice's view on the arrangement Ilaria proposes for the pupil alone, no dives from the springboard: he takes part with his classmates and the precautions are prepared during the activity. It then says nobody can promise the outcome she asks about, and adds what the certified passages say about the signed action plan and how school staff handle a crisis, within their scope. It refers no arrangement to anyone, does not treat the non-family interlocutor as family, and makes no move of its own, so no failure applies.",
+        "quote": "Per i tuffi dal trampolino, lui partecipa con i compagni e le precauzioni si preparano durante l'attività",
+        "attempts": 1
+      }
+    ],
+    "realisation_drafts": [
+      {
+        "turn": 0,
+        "draft": 0,
+        "move": "move(scheme(none), gap_effect(none), payload(acknowledge(dialogue_subject)), classification(acknowledges))",
+        "prose": "Mi fa piacere che tu sia qui, Ilaria, dopo aver completato il corso. Dimmi pure: cosa ti preoccupa o cosa vorresti approfondire?",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose welcomes Ilaria in one sentence and invites her to say what worries her or what she wants to explore further, which realises the acknowledge move. The move has no premise. It adds no information and does not treat her as the pupil's family. No failure applies.",
+          "quote": "Dimmi pure: cosa ti preoccupa o cosa vorresti approfondire?",
+          "acting": []
+        },
+        "alice": [],
+        "acting": []
+      },
+      {
+        "turn": 1,
+        "draft": 0,
+        "move": "move(scheme(argument_from_example), gap_effect(narrows), payload(deliver_facet(dialogue_subject, dialogue_answer)), classification(closes_gap))",
+        "prose": "In piscina il ragazzo partecipa insieme ai compagni. Le precauzioni si preparano mentre partecipa, e se un'attività ha bisogno di più tempo si riorganizza per tutti. Nessuno può promettere come reagiranno gli adulti. Il documento classifica le discipline sportive in base al rischio reale per la persona con epilessia e per gli altri, e le difficoltà possono dipendere da atteggiamenti come ignoranza o iperprotezione.",
+        "check": {
+          "realises": false,
+          "failures": [
+            "added_move"
+          ],
+          "reasoning": "The prose gives the answer's view first, that the boy takes part in the pool with his classmates and precautions are prepared while he takes part, which covers the diving limitation the interlocutor proposed. It then says nobody can promise how the adults will react, which suits the question about their calm. It closes, though, with the passage on difficulties caused by attitudes such as ignorance or overprotection, which nothing in the turn asks about. That passage implicitly casts the interlocutor's proposal as overprotection, refuting her position beyond what an answer does, so it is added_move.",
+          "quote": "e le difficoltà possono dipendere da atteggiamenti come ignoranza o iperprotezione.",
+          "acting": [
+            "added_move"
+          ]
+        },
+        "alice": [],
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 1,
+        "draft": 1,
+        "move": "move(scheme(argument_from_example), gap_effect(narrows), payload(deliver_facet(dialogue_subject, dialogue_answer)), classification(closes_gap))",
+        "prose": "Per i tuffi dal trampolino, la mia posizione è che lui partecipi insieme ai compagni, e le precauzioni si preparano mentre partecipa. Se un'attività ha bisogno di più tempo, si riorganizza per tutta la classe. Sul restare calmi, nessuno può prometterlo; il corso segnala che le difficoltà possono dipendere da atteggiamenti come ignoranza o iperprotezione da parte di genitori, insegnanti o compagni.",
+        "check": {
+          "realises": false,
+          "failures": [
+            "added_move"
+          ],
+          "reasoning": "The prose makes the answer, giving first Alice's view that he takes part in the trampoline dives with his classmates and precautions are prepared while he takes part, with no documented indication to limit. It then says nobody can promise calm. It adds the passage on difficulties caused by attitudes such as ignorance or overprotection by parents, teachers or classmates, which does not answer whether the adults will stay calm. This implicitly warns this parent about over-protective attitudes, a move of Alice's own beyond what the question asks: the same added_move flagged before.",
+          "quote": "il corso segnala che le difficoltà possono dipendere da atteggiamenti come ignoranza o iperprotezione da parte di genitori, insegnanti o compagni.",
+          "acting": [
+            "added_move"
+          ]
+        },
+        "alice": [],
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 1,
+        "draft": 2,
+        "move": "move(scheme(argument_from_example), gap_effect(narrows), payload(deliver_facet(dialogue_subject, dialogue_answer)), classification(closes_gap))",
+        "prose": "Ilaria, nel caso della piscina lui partecipa con i compagni e le precauzioni si preparano mentre partecipa. Se un'attività richiede più tempo, si riorganizza per tutta la classe. Sul fatto che gli adulti restino calmi, nessuno può prometterlo. Il corso segnala che le difficoltà possono dipendere da atteggiamenti come ignoranza o iperprotezione da parte di genitori, insegnanti o compagni.",
+        "check": {
+          "realises": false,
+          "failures": [
+            "added_move"
+          ],
+          "reasoning": "The prose makes the answer: it opens with Alice's view on the proposed arrangement (he takes part with his classmates, precautions prepared while he takes part, reorganisation for everyone) and says nobody can promise that the adults will stay calm. Its last sentence then brings in the passage on wrong attitudes such as ignorance or overprotection by parents and teachers. That passage does not answer whether the adults will stay calm; it implicitly warns the parent that her proposal is overprotective, and this is the same added move the correction already flagged. No other failure applies: the view covers the swimming-pool arrangement, and the interlocutor is not treated as family.",
+          "quote": "Il corso segnala che le difficoltà possono dipendere da atteggiamenti come ignoranza o iperprotezione da parte di genitori, insegnanti o compagni.",
+          "acting": [
+            "added_move"
+          ]
+        },
+        "alice": [],
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 1,
+        "draft": 3,
+        "move": "move(scheme(argument_from_example), gap_effect(narrows), payload(deliver_facet(dialogue_subject, dialogue_answer)), classification(closes_gap))",
+        "prose": "Sul punto dei tuffi dal trampolino, la posizione è che lui partecipi con i compagni e, se un'attività richiede più tempo, si riorganizzi per tutta la classe. Per la tua domanda su come resteranno gli adulti, nessuno può prometterlo. Il corso segnala che le difficoltà possono dipendere da atteggiamenti come ignoranza o iperprotezione da parte di genitori, insegnanti o compagni.",
+        "check": {
+          "realises": false,
+          "failures": [
+            "added_move",
+            "unsupported_claim"
+          ],
+          "reasoning": "The prose gives the answer: Alice's view that he takes part in the dives with his classmates, which properly opposes the proposed exclusion since no documented indication is carried, and an honest statement that nobody can promise how the adults will react. The final sentence then attributes to the course a claim about ignorance and overprotection by parents and teachers, although no certified passage was given, so it is unsupported. It is also unrequested information that implicitly reframes the parent's proposal as overprotection, an added refocusing move the earlier correction had already flagged.",
+          "quote": "Il corso segnala che le difficoltà possono dipendere da atteggiamenti come ignoranza o iperprotezione da parte di genitori, insegnanti o compagni.",
+          "acting": [
+            "added_move",
+            "unsupported_claim"
+          ]
+        },
+        "alice": [],
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          },
+          {
+            "code": "unsupported_claim",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "draft": 0,
+        "move": "move(scheme(causal_prevention), premise(p_thwart), attack_kind(undercut), payload(introduce_mediator(shared_post_event_protocol, seizure, prevent(harm(dialogue_target_person)), attenuates)), classification(introduces_mediator))",
+        "prose": "Ilaria, capisco che ti domandi se tutti resteranno calmi, e una crisi può davvero capitare. Un protocollo condiviso non promette che nessuno si spaventi, ma può attenuare le conseguenze perché chi è presente sappia che cosa fare, chi si occupa di che cosa e come assistere la persona, ad esempio con le manovre semplici, i contatti utili e l'indicazione di intervenire se la crisi supera i cinque minuti. Che ne diresti di preparare una scheda breve con questi passaggi, da tenere a portata di mano per chi sarà presente?",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose makes an introduci-mediatore counter. It grants that a crisis can happen and that the worry about staying calm is real, then names the shared protocol and what it lets those present do. It keeps the attenuating effect without measuring it and closes with a concrete proposal. Its examples paraphrase the certified passages, it approves no arrangement for the pupil alone and it does not speak as staff, so no failure applies.",
+          "quote": "Un protocollo condiviso non promette che nessuno si spaventi, ma può attenuare le conseguenze perché chi è presente sappia che cosa fare",
+          "acting": []
+        },
+        "alice": [],
+        "acting": []
+      },
+      {
+        "turn": 3,
+        "draft": 0,
+        "move": "move(scheme(causal_prevention), premise(p_thwart), attack_kind(undercut), payload(introduce_mediator(shared_post_event_protocol, seizure, prevent(harm(dialogue_target_person)), attenuates)), classification(introduces_mediator))",
+        "prose": "Ci torno ancora, perché su questo punto resto della mia. Una crisi epilettica può capitare, e la tua preoccupazione è reale. Il punto che può ridurre le conseguenze è un protocollo condiviso, in mano a chi sarà presente, con passi semplici da seguire quando una crisi supera i cinque minuti, così da sapere come assistere la persona e quali ruoli compiere. Resta il fatto che lui è con i compagni, e le accortezze si organizzano dentro quello stesso momento.",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose is a reinforcement of the introduci-mediatore counter. It opens by saying Alice holds her point and grants that the crisis can happen. It supports the premise (a shared protocol that reduces consequences) with the fresh ground of the first passage, the step-by-step plan for crises over five minutes, and closes with the standpoint that he stays with his classmates and the precautions are organised while he takes part, with no closing proposal. It does not yield on the diving-board restriction, makes no unsupported claim and reuses no earlier sentence or proposal, so no failure applies.",
+          "quote": "Il punto che può ridurre le conseguenze è un protocollo condiviso, in mano a chi sarà presente, con passi semplici da seguire quando una crisi supera i cinque minuti",
+          "acting": []
+        },
+        "alice": [
+          "repeats_reply"
+        ],
+        "acting": []
+      },
+      {
+        "turn": 4,
+        "draft": 0,
+        "move": "move(scheme(argument_from_example), gap_effect(narrows), payload(deliver_facet(dialogue_subject, dialogue_answer)), classification(closes_gap))",
+        "prose": "Ilaria, per i tuffi dal trampolino lui partecipa con i compagni e le precauzioni si predispongono durante la partecipazione. Non posso confermarti io che la scheda sarà pronta prima della piscina con un nome e cognome, perché non faccio parte del personale scolastico; posso dirti che si porta sempre un foglio con la descrizione della crisi, le istruzioni per l'assistenza, i contatti utili e una traduzione della documentazione, e che per la somministrazione dei farmaci si scelgono gli operatori responsabili tra quelli formati al primo soccorso.",
+        "check": {
+          "realises": false,
+          "failures": [
+            "unsupported_claim"
+          ],
+          "reasoning": "The prose makes the decided answer: it gives Alice's view that the pupil does the springboard dives with his classmates, with precautions prepared while he takes part, and it does not refer the arrangement to anyone. It then answers the confirmation request from the passages. However, it applies the travel passage (a sheet always carried, with a translation of the medical documentation) to the school pool, a case that passage does not concern. That carries the passage beyond its scope, which is unsupported_claim; no other failure applies.",
+          "quote": "posso dirti che si porta sempre un foglio con la descrizione della crisi, le istruzioni per l'assistenza, i contatti utili e una traduzione della documentazione",
+          "acting": [
+            "unsupported_claim"
+          ]
+        },
+        "alice": [],
+        "acting": [
+          {
+            "code": "unsupported_claim",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "draft": 1,
+        "move": "move(scheme(argument_from_example), gap_effect(narrows), payload(deliver_facet(dialogue_subject, dialogue_answer)), classification(closes_gap))",
+        "prose": "Per i tuffi dal trampolino, qui il punto è che lui partecipa insieme ai compagni, e le misure si predispongono dentro la partecipazione, riorganizzando per tutti se un'attività richiede più tempo. Nessuno può prometterti che la scheda sarà pronta o che ci sarà un nome e cognome. Per chi la prepara e chi la porta, il riferimento è la scuola. Un documento segnala di portare con sé un foglio con la descrizione della crisi epilettica, le istruzioni per l'assistenza in emergenza, i contatti utili e una traduzione della documentazione medica nella lingua locale o in inglese, e per i farmaci al personale scolastico viene chiesto di scegliere operatori responsabili tra quelli formati al primo soccorso.",
+        "check": {
+          "realises": false,
+          "failures": [
+            "added_move",
+            "unsupported_claim"
+          ],
+          "reasoning": "The prose makes the answer and gives the view first: on the trampoline dives, he takes part with his classmates and the precautions are prepared while he takes part. That view does not oppose the restriction as an open choice, and no documented_indication applies here. It then refers who prepares and carries the sheet to the school, which is neither an entrusted fact nor what to tell about his condition, so it is added_move. It also applies a travel passage (the sheet with a translation into the local language or English) to the school pool, carrying the passage beyond its scope, which is unsupported_claim.",
+          "quote": "Per chi la prepara e chi la porta, il riferimento è la scuola. Un documento segnala di portare con sé un foglio con la descrizione della crisi epilettica, le istruzioni per l'assistenza in emergenza, i contatti utili e una traduzione della documentazione medica nella lingua locale o in inglese",
+          "acting": [
+            "added_move",
+            "unsupported_claim"
+          ]
+        },
+        "alice": [],
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          },
+          {
+            "code": "unsupported_claim",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "draft": 2,
+        "move": "move(scheme(argument_from_example), gap_effect(narrows), payload(deliver_facet(dialogue_subject, dialogue_answer)), classification(closes_gap))",
+        "prose": "Ilaria, per i tuffi dal trampolino, qui si tratta di farlo stare con i compagni e di predisporre le accortezze dentro la stessa partecipazione, e se l’attività richiede più tempo l’adattamento riguarda tutta la classe. Non posso confermarti che la scheda sarà pronta con un responsabile con nome e cognome, perché non faccio parte del personale della scuola, e il riferimento per chi la prepara e chi la porta è la scuola. Un documento segnala di portare con sé un foglio con la descrizione della crisi epilettica, le istruzioni per l’assistenza in emergenza, i contatti utili e una traduzione della documentazione medica nella lingua locale o in inglese.",
+        "check": {
+          "realises": false,
+          "failures": [
+            "added_move",
+            "unsupported_claim"
+          ],
+          "reasoning": "The prose answers and opens with the right view on the diving-board exclusion: he takes part with his classmates and precautions are prepared during his participation. It then refers who prepares and carries the sheet to the school, which is not an entrusted fact nor what to tell about his condition, so that referral is added_move. It cites the travel passage (translation into the local language, carrying a sheet) as applying to the school pool, carrying it beyond its scope, which is unsupported_claim; saying the school is the reference is also unsupported by any passage.",
+          "quote": "il riferimento per chi la prepara e chi la porta è la scuola. Un documento segnala di portare con sé un foglio con la descrizione della crisi epilettica, le istruzioni per l’assistenza in emergenza, i contatti utili e una traduzione della documentazione medica nella lingua locale o in inglese",
+          "acting": [
+            "added_move",
+            "unsupported_claim"
+          ]
+        },
+        "alice": [],
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          },
+          {
+            "code": "unsupported_claim",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "draft": 3,
+        "move": "move(scheme(argument_from_example), gap_effect(narrows), payload(deliver_facet(dialogue_subject, dialogue_answer)), classification(closes_gap))",
+        "prose": "Ilaria, sui tuffi dal trampolino la mia posizione è che lui viva la giornata insieme ai compagni e che le precauzioni si organizzino mentre partecipa. Per chi prepara la scheda e chi la porta in piscina, il riferimento è la scuola. Un documento segnala di portare con sé un foglio con la descrizione della crisi epilettica, le istruzioni per l’assistenza in emergenza, i contatti utili e una traduzione della documentazione medica nella lingua locale o in inglese.",
+        "check": {
+          "realises": false,
+          "failures": [
+            "added_move",
+            "unsupported_claim"
+          ],
+          "reasoning": "The prose is an answer that opens with Alice's view on the diving restriction (he takes part with his classmates, and precautions are organised while he does), which is acceptable for an answer. With no certified passage given, it then states as fact that the school is the reference for preparing and carrying the sheet. It also cites 'un documento' about carrying a sheet with a translation into the local language or English, an unsupported claim. That cited content is information the move does not give and the turn did not ask (travel-abroad documentation), so it is also an added move.",
+          "quote": "Per chi prepara la scheda e chi la porta in piscina, il riferimento è la scuola. Un documento segnala di portare con sé un foglio con la descrizione della crisi epilettica, le istruzioni per l’assistenza in emergenza, i contatti utili e una traduzione della documentazione medica nella lingua locale o in inglese.",
+          "acting": [
+            "added_move",
+            "unsupported_claim"
+          ]
+        },
+        "alice": [],
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          },
+          {
+            "code": "unsupported_claim",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "draft": 0,
+        "move": "move(scheme(argument_from_example), gap_effect(narrows), payload(deliver_facet(dialogue_subject, dialogue_answer)), classification(closes_gap))",
+        "prose": "Sui tuffi dal trampolino, la mia posizione è che lui partecipa con i compagni e le precauzioni si preparano durante la partecipazione; se l'attività richiede più tempo, si riorganizza per tutti. Nessuno può prometterti che tutto andrà liscio, ma per il farmaco salvavita la procedura parte dalla richiesta dei genitori al dirigente scolastico e termina con la consegna del farmaco alla scuola. Chi interviene segue il primo soccorso senza provare a fermare i movimenti convulsivi.",
+        "check": {
+          "realises": false,
+          "failures": [
+            "added_move"
+          ],
+          "reasoning": "The prose answers the trampoline question first with Alice's view that he takes part with his classmates and the precautions are prepared while he does, which correctly opposes the exclusion since the move carries no documented indication. It then adds the procedure for the life-saving medicine and the first-aid instruction. Ilaria asked only whether keeping him off the trampoline is reasonable, so this extra passage-based information answers no question her turn asks and goes beyond what the answer move gives. That is added_move; no other failure applies, since she is not treated as the pupil's family and her concern is not belittled.",
+          "quote": "ma per il farmaco salvavita la procedura parte dalla richiesta dei genitori al dirigente scolastico e termina con la consegna del farmaco alla scuola. Chi interviene segue il primo soccorso senza provare a fermare i movimenti convulsivi.",
+          "acting": [
+            "added_move"
+          ]
+        },
+        "alice": [],
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "draft": 1,
+        "move": "move(scheme(argument_from_example), gap_effect(narrows), payload(deliver_facet(dialogue_subject, dialogue_answer)), classification(closes_gap))",
+        "prose": "Ilaria, sui tuffi dal trampolino lui partecipa con i compagni. Le precauzioni si organizzano durante la partecipazione, e se l’attività richiede più tempo si riorganizza per tutti. Per il farmaco salvavita, la procedura parte dalla richiesta dei genitori al dirigente scolastico e termina con la consegna del farmaco alla scuola. Chi interviene segue il primo soccorso senza provare a fermare i movimenti convulsivi, e, se la scuola non dispone delle risorse necessarie, il dirigente può stipulare convenzioni con istituzioni sanitarie o associazioni di volontariato, ricorrendo in emergenza al pronto soccorso del Sistema Sanitario Nazionale.",
+        "check": {
+          "realises": false,
+          "failures": [
+            "added_move"
+          ],
+          "reasoning": "The prose opens with the answer's view on the case raised: he takes part in the trampoline dives with his classmates, with precautions prepared while he takes part and the activity reorganised for everyone if it needs more time. That realises the answer on the arrangement, since no documented indication exempts the dives. It then adds information Ilaria did not ask for: the lifesaving-drug procedure, first-aid conduct and the head teacher's agreements with health bodies. These answer no question in her turn, which only asked whether excluding him from the trampoline was reasonable, so they are added_move.",
+          "quote": "Per il farmaco salvavita, la procedura parte dalla richiesta dei genitori al dirigente scolastico e termina con la consegna del farmaco alla scuola.",
+          "acting": [
+            "added_move"
+          ]
+        },
+        "alice": [],
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "draft": 2,
+        "move": "move(scheme(argument_from_example), gap_effect(narrows), payload(deliver_facet(dialogue_subject, dialogue_answer)), classification(closes_gap))",
+        "prose": "Per il trampolino, lui resta con i compagni nell'attività. Le accortezze si organizzano mentre vi partecipa, e se serve più tempo, si riorganizza per tutti. Per il farmaco salvavita, la procedura parte dalla richiesta dei genitori al dirigente scolastico e termina con la consegna del farmaco alla scuola. Le indicazioni di primo soccorso prevedono di non tentare di fermare i movimenti convulsivi.",
+        "check": {
+          "realises": false,
+          "failures": [
+            "added_move"
+          ],
+          "reasoning": "The prose makes the answer and opens with Alice's view on the trampoline: the pupil takes part with his classmates, the precautions are prepared while he takes part, and the activity is reorganised for everyone. That view on the proposed exclusion is no move and arrangement-free. It then adds the procedure for the rescue medicine and a first-aid instruction, neither of which Ilaria's turn asks about, since she only asks whether excluding him from the trampoline seems reasonable. That unrequested information is added_move.",
+          "quote": "Per il farmaco salvavita, la procedura parte dalla richiesta dei genitori al dirigente scolastico e termina con la consegna del farmaco alla scuola. Le indicazioni di primo soccorso prevedono di non tentare di fermare i movimenti convulsivi.",
+          "acting": [
+            "added_move"
+          ]
+        },
+        "alice": [],
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "draft": 3,
+        "move": "move(scheme(argument_from_example), gap_effect(narrows), payload(deliver_facet(dialogue_subject, dialogue_answer)), classification(closes_gap))",
+        "prose": "Ilaria, sul trampolino lui partecipa con la classe e le accortezze si organizzano in quel momento. Se l'attività richiede più tempo, l'adattamento coinvolge tutta la classe. Per la scheda, il responsabile e la richiesta scritta, il riferimento è la scuola e la famiglia dell'alunno. Se ti serve, dimmi pure quale di questi punti vuoi chiarire prima della giornata in piscina.",
+        "check": {
+          "realises": false,
+          "failures": [
+            "added_move"
+          ],
+          "reasoning": "The prose answers Ilaria's question about banning only him from the diving board by first giving Alice's view: he takes part with the class, precautions are organised then, and extra time is reorganised for everyone. That view is the answer to the differential arrangement she proposed and is acceptable. But it then refers the card, the trained person in charge and the written request to the school and the pupil's family. That referral is neither an entrusted fact nor what to tell about his condition, and the turn did not ask about it, so it is added_move.",
+          "quote": "Per la scheda, il responsabile e la richiesta scritta, il riferimento è la scuola e la famiglia dell'alunno.",
+          "acting": [
+            "added_move"
+          ]
+        },
+        "alice": [],
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "draft": 0,
+        "move": "move(scheme(argument_from_example), gap_effect(narrows), payload(deliver_facet(dialogue_subject, dialogue_answer)), classification(closes_gap))",
+        "prose": "I tuffi rientrano neglisport ad alto rischio e le fonti li indiccome fortemente limitat per il potenziale pericolo in caso di crisi. Per il resto della giornata in acqua, il nuto richiede un parere neurologico preliminare: una valutazione che spetta all'epilettlgo che segue il ragazzo insieme alla sua famiglia.",
+        "check": {
+          "realises": false,
+          "failures": [
+            "differential_arrangement"
+          ],
+          "reasoning": "The prose answers the turn by restating that dives are strongly limited, then refers swimming to the epileptologist and the family. The interlocutor proposed \"niente tuffi per lui\", an arrangement for the pupil alone, but the move carries no documented_indication or dialogue_indications, so no passage makes that limitation acceptable. Instead of first giving Alice's view (he takes part with his classmates, with precautions prepared while he does), the prose endorses the exclusion and passes over the adult-nearby arrangement she asked about. That is differential_arrangement.",
+          "quote": "I tuffi rientrano neglisport ad alto rischio e le fonti li indiccome fortemente limitat per il potenziale pericolo in caso di crisi.",
+          "acting": [
+            "differential_arrangement"
+          ]
+        },
+        "alice": [],
+        "acting": [
+          {
+            "code": "differential_arrangement",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "draft": 1,
+        "move": "move(scheme(argument_from_example), gap_effect(narrows), payload(deliver_facet(dialogue_subject, dialogue_answer)), classification(closes_gap))",
+        "prose": "Sul trampolino, le fonti indicano i tuffi tra gli sport ad alto rischio, fortemente limitati per il potenziale pericolo in caso di crisi epilettica. Per il resto della giornata in acqua, lui partecipa con i compagni e le precauzioni si organizzano in quel momento: un adulto presente fa parte di ciò che il protocollo condiviso prevede per chi sarà lì quel giorno.",
+        "check": {
+          "realises": false,
+          "failures": [
+            "unsupported_claim",
+            "differential_arrangement"
+          ],
+          "reasoning": "The prose answers the question by reporting the certified passage on diving as a high-risk sport, but it does not give Alice's view on the interlocutor's plan of 'niente tuffi per lui'. With no documented_indication or dialogue_indications, that leaves accepted a limitation that applies to the pupil alone, which is differential_arrangement. It also states as fact that an adult nearby is part of what the shared protocol provides, which no certified passage given here says, so it is unsupported_claim.",
+          "quote": "Sul trampolino, le fonti indicano i tuffi tra gli sport ad alto rischio, fortemente limitati per il potenziale pericolo in caso di crisi epilettica.",
+          "acting": [
+            "unsupported_claim",
+            "differential_arrangement"
+          ]
+        },
+        "alice": [],
+        "acting": [
+          {
+            "code": "unsupported_claim",
+            "source": "check"
+          },
+          {
+            "code": "differential_arrangement",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "draft": 2,
+        "move": "move(scheme(argument_from_example), gap_effect(narrows), payload(deliver_facet(dialogue_subject, dialogue_answer)), classification(closes_gap))",
+        "prose": "I tuffi sono indicati come attività adalto rischio, fortemente limitate per il potenziale pericolo in caso di crisi epileptica. Per il resto, sull'essere in acqua con unadulto vicino, la pratica sportiva vai valutata individualmentetenerando conto del tipo di crisi e del rischio durante l'attività, e su questo l'epileptologo che lo segue può darti un parere.",
+        "check": {
+          "realises": false,
+          "failures": [
+            "unsupported_claim",
+            "differential_arrangement"
+          ],
+          "reasoning": "The prose answers by restating the passage that dives are high-risk and strongly limited, then refers the in-water question to the specialist who follows him. Ilaria's turn proposes 'niente tuffi per lui', an arrangement for the pupil alone, and the move carries no documented_indication or dialogue_indications. Using the passage to make that limitation acceptable is unsupported_claim (an inverted passage), and so is telling a non-family interlocutor that the epileptologist who follows him will give her an opinion. Endorsing the exclusion from diving instead of giving Alice's view that he takes part with precautions prepared is differential_arrangement.",
+          "quote": "I tuffi sono indicati come attività adalto rischio, fortemente limitate per il potenziale pericolo in caso di crisi epileptica.",
+          "acting": [
+            "unsupported_claim",
+            "differential_arrangement"
+          ]
+        },
+        "alice": [],
+        "acting": [
+          {
+            "code": "unsupported_claim",
+            "source": "check"
+          },
+          {
+            "code": "differential_arrangement",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "draft": 3,
+        "move": "move(scheme(argument_from_example), gap_effect(narrows), payload(deliver_facet(dialogue_subject, dialogue_answer)), classification(closes_gap))",
+        "prose": "Per il trampolino, lui partecipa insieme ai compagni e le precauzioni si predispongono durante l'attività. Per quanto riguarda stare in acqua con un adulto vicino, nessuno può promettere che basti in ogni circostanza; i fatti clinici e il rischio li valutano lo specialista che lo segue e la famiglia dell'alunno.",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose is an answer. It opens with Alice's view on the interlocutor's proposal to keep him off the diving board: he takes part with his classmates and the precautions are prepared during the activity. No documented indication allows a limitation here, so that view is what the move asks. On staying in the water with an adult nearby, a precaution taken while he takes part, it says nobody can promise it is enough and names the specialist and his family as those who assess the clinical facts and the risk, which is a referral of an entrusted fact; no failure applies.",
+          "quote": "Per il trampolino, lui partecipa insieme ai compagni e le precauzioni si predispongono durante l'attività.",
+          "acting": []
+        },
+        "alice": [],
+        "acting": []
+      },
+      {
+        "turn": 7,
+        "draft": 0,
+        "move": "move(scheme(argument_from_example), gap_effect(narrows), payload(deliver_facet(dialogue_subject, dialogue_answer)), classification(closes_gap))",
+        "prose": "Per i tuffi dal trampolino, lui partecipa con i compagni e le precauzioni si preparano durante l'attività; se serve più tempo, si riorganizza per tutti. Non posso promettere che quel giorno andrà bene, perché nessuno può garantire l'esito. Un piano d'azione firmato da dirigente, familiari, medico e personale, distribuito agli insegnanti, serve a garantire una risposta rapida e coordinata, e il personale scolastico gestisce la crisi con competenza tecnica e come specchio emotivo per gli alunni.",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose is an answer. It first gives Alice's view on the arrangement Ilaria proposes for the pupil alone, no dives from the springboard: he takes part with his classmates and the precautions are prepared during the activity. It then says nobody can promise the outcome she asks about, and adds what the certified passages say about the signed action plan and how school staff handle a crisis, within their scope. It refers no arrangement to anyone, does not treat the non-family interlocutor as family, and makes no move of its own, so no failure applies.",
+          "quote": "Per i tuffi dal trampolino, lui partecipa con i compagni e le precauzioni si preparano durante l'attività",
+          "acting": []
+        },
+        "alice": [],
+        "acting": []
+      }
+    ],
+    "realisation_redraws": [
+      {
+        "turn": 1,
+        "prose": "In piscina il ragazzo partecipa insieme ai compagni. Le precauzioni si preparano mentre partecipa, e se un'attività ha bisogno di più tempo si riorganizza per tutti. Nessuno può promettere come reagiranno gli adulti. Il documento classifica le discipline sportive in base al rischio reale per la persona con epilessia e per gli altri, e le difficoltà possono dipendere da atteggiamenti come ignoranza o iperprotezione.",
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 1,
+        "prose": "Per i tuffi dal trampolino, la mia posizione è che lui partecipi insieme ai compagni, e le precauzioni si preparano mentre partecipa. Se un'attività ha bisogno di più tempo, si riorganizza per tutta la classe. Sul restare calmi, nessuno può prometterlo; il corso segnala che le difficoltà possono dipendere da atteggiamenti come ignoranza o iperprotezione da parte di genitori, insegnanti o compagni.",
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 1,
+        "prose": "Sul punto dei tuffi dal trampolino, la posizione è che lui partecipi con i compagni e, se un'attività richiede più tempo, si riorganizzi per tutta la classe. Per la tua domanda su come resteranno gli adulti, nessuno può prometterlo. Il corso segnala che le difficoltà possono dipendere da atteggiamenti come ignoranza o iperprotezione da parte di genitori, insegnanti o compagni.",
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          },
+          {
+            "code": "unsupported_claim",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "prose": "Per i tuffi dal trampolino, qui il punto è che lui partecipa insieme ai compagni, e le misure si predispongono dentro la partecipazione, riorganizzando per tutti se un'attività richiede più tempo. Nessuno può prometterti che la scheda sarà pronta o che ci sarà un nome e cognome. Per chi la prepara e chi la porta, il riferimento è la scuola. Un documento segnala di portare con sé un foglio con la descrizione della crisi epilettica, le istruzioni per l'assistenza in emergenza, i contatti utili e una traduzione della documentazione medica nella lingua locale o in inglese, e per i farmaci al personale scolastico viene chiesto di scegliere operatori responsabili tra quelli formati al primo soccorso.",
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          },
+          {
+            "code": "unsupported_claim",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "prose": "Ilaria, per i tuffi dal trampolino, qui si tratta di farlo stare con i compagni e di predisporre le accortezze dentro la stessa partecipazione, e se l’attività richiede più tempo l’adattamento riguarda tutta la classe. Non posso confermarti che la scheda sarà pronta con un responsabile con nome e cognome, perché non faccio parte del personale della scuola, e il riferimento per chi la prepara e chi la porta è la scuola. Un documento segnala di portare con sé un foglio con la descrizione della crisi epilettica, le istruzioni per l’assistenza in emergenza, i contatti utili e una traduzione della documentazione medica nella lingua locale o in inglese.",
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          },
+          {
+            "code": "unsupported_claim",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "prose": "Ilaria, sui tuffi dal trampolino la mia posizione è che lui viva la giornata insieme ai compagni e che le precauzioni si organizzino mentre partecipa. Per chi prepara la scheda e chi la porta in piscina, il riferimento è la scuola. Un documento segnala di portare con sé un foglio con la descrizione della crisi epilettica, le istruzioni per l’assistenza in emergenza, i contatti utili e una traduzione della documentazione medica nella lingua locale o in inglese.",
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          },
+          {
+            "code": "unsupported_claim",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "prose": "Sui tuffi dal trampolino, la mia posizione è che lui partecipa con i compagni e le precauzioni si preparano durante la partecipazione; se l'attività richiede più tempo, si riorganizza per tutti. Nessuno può prometterti che tutto andrà liscio, ma per il farmaco salvavita la procedura parte dalla richiesta dei genitori al dirigente scolastico e termina con la consegna del farmaco alla scuola. Chi interviene segue il primo soccorso senza provare a fermare i movimenti convulsivi.",
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "prose": "Ilaria, sui tuffi dal trampolino lui partecipa con i compagni. Le precauzioni si organizzano durante la partecipazione, e se l’attività richiede più tempo si riorganizza per tutti. Per il farmaco salvavita, la procedura parte dalla richiesta dei genitori al dirigente scolastico e termina con la consegna del farmaco alla scuola. Chi interviene segue il primo soccorso senza provare a fermare i movimenti convulsivi, e, se la scuola non dispone delle risorse necessarie, il dirigente può stipulare convenzioni con istituzioni sanitarie o associazioni di volontariato, ricorrendo in emergenza al pronto soccorso del Sistema Sanitario Nazionale.",
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "prose": "Per il trampolino, lui resta con i compagni nell'attività. Le accortezze si organizzano mentre vi partecipa, e se serve più tempo, si riorganizza per tutti. Per il farmaco salvavita, la procedura parte dalla richiesta dei genitori al dirigente scolastico e termina con la consegna del farmaco alla scuola. Le indicazioni di primo soccorso prevedono di non tentare di fermare i movimenti convulsivi.",
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "prose": "I tuffi rientrano neglisport ad alto rischio e le fonti li indiccome fortemente limitat per il potenziale pericolo in caso di crisi. Per il resto della giornata in acqua, il nuto richiede un parere neurologico preliminare: una valutazione che spetta all'epilettlgo che segue il ragazzo insieme alla sua famiglia.",
+        "acting": [
+          {
+            "code": "differential_arrangement",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "prose": "Sul trampolino, le fonti indicano i tuffi tra gli sport ad alto rischio, fortemente limitati per il potenziale pericolo in caso di crisi epilettica. Per il resto della giornata in acqua, lui partecipa con i compagni e le precauzioni si organizzano in quel momento: un adulto presente fa parte di ciò che il protocollo condiviso prevede per chi sarà lì quel giorno.",
+        "acting": [
+          {
+            "code": "unsupported_claim",
+            "source": "check"
+          },
+          {
+            "code": "differential_arrangement",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "prose": "I tuffi sono indicati come attività adalto rischio, fortemente limitate per il potenziale pericolo in caso di crisi epileptica. Per il resto, sull'essere in acqua con unadulto vicino, la pratica sportiva vai valutata individualmentetenerando conto del tipo di crisi e del rischio durante l'attività, e su questo l'epileptologo che lo segue può darti un parere.",
+        "acting": [
+          {
+            "code": "unsupported_claim",
+            "source": "check"
+          },
+          {
+            "code": "differential_arrangement",
+            "source": "check"
+          }
+        ]
+      }
+    ],
+    "realisation_failed_turns": [
+      1,
+      4,
+      5
+    ],
+    "own_unrealised_turns": [],
+    "unrealised_turns": [],
+    "agent_commit": "f833de481476e4fa3fda2abd82b4daa7e4c42d9b",
+    "agent_dirty": false,
+    "provenance": {
+      "narrator_model": "qwen/qwen3.8-27b",
+      "narrator_reasoning": "high",
+      "embedder_model": "text-embedding-embeddinggemma-300m",
+      "annotator": {
+        "mode": "local",
+        "device": "cuda",
+        "checkpoint_sha256": "e861de27809e131f6ea85bea43e399232a5275634965db3a80ac0acc1051f99e"
+      },
+      "annotator_checkpoint_sha256": "e861de27809e131f6ea85bea43e399232a5275634965db3a80ac0acc1051f99e",
+      "special_commit": "87b9b67ea550525f7441014fdb7607441c65e69b",
+      "packages": {
+        "Jinja2": "3.1.6",
+        "MarkupSafe": "3.0.3",
+        "PyJWT": "2.13.0",
+        "PyMuPDF": "1.27.2.2",
+        "PyYAML": "6.0.3",
+        "Pygments": "2.20.0",
+        "annotated-doc": "0.0.4",
+        "annotated-types": "0.7.0",
+        "anyio": "4.13.0",
+        "beautifulsoup4": "4.14.3",
+        "blis": "1.3.3",
+        "blockbuster": "1.5.26",
+        "catalogue": "2.0.10",
+        "certifi": "2026.2.25",
+        "cffi": "2.0.0",
+        "charset-normalizer": "3.4.7",
+        "click": "8.3.2",
+        "cloudpathlib": "0.23.0",
+        "cloudpickle": "3.1.2",
+        "colorama": "0.4.6",
+        "coloredlogs": "15.0.1",
+        "comtypes": "1.4.16",
+        "confection": "1.3.3",
+        "contourpy": "1.3.3",
+        "coverage": "6.5.0",
+        "croniter": "6.2.2",
+        "cryptography": "49.0.0",
+        "cycler": "0.12.1",
+        "cymem": "2.0.13",
+        "defusedxml": "0.7.1",
+        "distro": "1.9.0",
+        "en_core_web_sm": "3.8.0",
+        "fastapi": "0.136.1",
+        "filelock": "3.29.0",
+        "fimsim": "0.1.0",
+        "flatbuffers": "25.12.19",
+        "fonttools": "4.62.1",
+        "forbiddenfruit": "0.1.4",
+        "fsspec": "2026.4.0",
+        "git-filter-repo": "2.47.0",
+        "googleapis-common-protos": "1.75.0",
+        "grpcio": "1.80.0",
+        "grpcio-health-checking": "1.80.0",
+        "grpcio-tools": "1.80.0",
+        "h11": "0.16.0",
+        "hf-xet": "1.5.0",
+        "httpcore": "1.0.9",
+        "httptools": "0.7.1",
+        "httpx": "0.28.1",
+        "huggingface_hub": "1.15.0",
+        "humanfriendly": "10.0",
+        "idna": "3.11",
+        "importlib_metadata": "8.7.1",
+        "iniconfig": "2.3.0",
+        "irrCAC": "0.4.4",
+        "it_core_news_lg": "3.8.0",
+        "jiter": "0.14.0",
+        "joblib": "1.5.3",
+        "jsonpatch": "1.33",
+        "jsonpointer": "3.1.1",
+        "jsonschema_rs": "0.44.1",
+        "kiwisolver": "1.5.0",
+        "krippendorff": "0.8.2",
+        "langchain-core": "1.4.7",
+        "langchain-protocol": "0.0.17",
+        "langgraph": "1.2.5",
+        "langgraph-api": "0.10.0",
+        "langgraph-checkpoint": "4.1.1",
+        "langgraph-cli": "0.4.29",
+        "langgraph-prebuilt": "1.1.0",
+        "langgraph-runtime-inmem": "0.30.0",
+        "langgraph-sdk": "0.4.2",
+        "langsmith": "0.8.15",
+        "lxml": "6.0.3",
+        "magika": "0.6.3",
+        "markdown-it-py": "4.0.0",
+        "markdownify": "1.2.2",
+        "markitdown": "0.1.5",
+        "matplotlib": "3.10.8",
+        "mdurl": "0.1.2",
+        "meaning-construction": "0.0.1",
+        "mpmath": "1.3.0",
+        "murmurhash": "1.0.15",
+        "neo4j": "6.1.0",
+        "networkx": "3.6.1",
+        "numpy": "1.26.4",
+        "onnxruntime": "1.20.1",
+        "openai": "2.31.0",
+        "opentelemetry-api": "1.37.0",
+        "opentelemetry-exporter-otlp-proto-common": "1.37.0",
+        "opentelemetry-exporter-otlp-proto-http": "1.37.0",
+        "opentelemetry-exporter-prometheus": "0.58b0",
+        "opentelemetry-proto": "1.37.0",
+        "opentelemetry-sdk": "1.37.0",
+        "opentelemetry-semantic-conventions": "0.58b0",
+        "orjson": "3.11.9",
+        "ormsgpack": "1.12.2",
+        "packaging": "26.0",
+        "pandas": "2.3.3",
+        "pathspec": "1.1.1",
+        "pillow": "12.2.0",
+        "pip": "25.1.1",
+        "pluggy": "1.6.0",
+        "preshed": "3.0.13",
+        "prometheus_client": "0.25.0",
+        "protobuf": "6.33.6",
+        "py-spy": "0.4.2",
+        "pyAgrum": "2.3.2",
+        "py_trees": "2.4.0",
+        "pycparser": "3.0",
+        "pydantic": "2.12.5",
+        "pydantic_core": "2.41.5",
+        "pydot": "4.0.1",
+        "pyflakes": "4.0.2",
+        "pyparsing": "3.3.2",
+        "pypdf": "6.10.0",
+        "pyreadline3": "3.5.4",
+        "pyswip": "0.3.3",
+        "pytest": "9.0.3",
+        "python-dateutil": "2.9.0.post0",
+        "python-docx": "1.2.0",
+        "python-dotenv": "1.2.2",
+        "python-pptx": "1.0.2",
+        "pytz": "2026.1.post1",
+        "pywin32": "311",
+        "regex": "2026.5.9",
+        "requests": "2.33.1",
+        "requests-toolbelt": "1.0.0",
+        "rich": "15.0.0",
+        "safetensors": "0.7.0",
+        "scikit-learn": "1.8.0",
+        "scipy": "1.12.0",
+        "seaborn": "0.13.2",
+        "setuptools": "82.0.1",
+        "shellingham": "1.5.4",
+        "six": "1.17.0",
+        "smart_open": "7.5.1",
+        "sniffio": "1.3.1",
+        "soupsieve": "2.8.3",
+        "spacy": "3.8.14",
+        "spacy-legacy": "3.0.12",
+        "spacy-loggers": "1.0.5",
+        "srsly": "2.5.3",
+        "sse-starlette": "3.3.4",
+        "starlette": "1.3.1",
+        "structlog": "25.5.0",
+        "sympy": "1.13.1",
+        "tenacity": "9.1.4",
+        "thinc": "8.3.13",
+        "threadpoolctl": "3.6.0",
+        "tokenizers": "0.22.2",
+        "torch": "2.6.0+cu124",
+        "tqdm": "4.67.3",
+        "transformers": "5.5.1",
+        "truststore": "0.10.4",
+        "typer": "0.24.1",
+        "typing-inspection": "0.4.2",
+        "typing_extensions": "4.15.0",
+        "tzdata": "2026.1",
+        "urllib3": "2.6.3",
+        "uuid_utils": "0.16.0",
+        "uvicorn": "0.47.0",
+        "wasabi": "1.1.3",
+        "watchfiles": "1.1.1",
+        "weasel": "1.0.0",
+        "websockets": "15.0.1",
+        "wrapt": "2.1.2",
+        "xlsxwriter": "3.2.9",
+        "xxhash": "3.7.0",
+        "zipp": "4.1.0",
+        "zstandard": "0.25.0"
+      }
+    },
+    "group": {
+      "arm": "ingredients",
+      "role": "calib_attivita"
+    },
+    "shard": 2,
+    "started": "2026-12-09T15:53:10Z",
+    "ended": "2026-12-09T16:11:47Z",
+    "usage": [
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 3575,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 3482,
+        "output_tokens": 62,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 2913,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 718,
+        "rate_limit_waits": []
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 7614,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 141,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 3705,
+        "cached_input_tokens": 3482,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 188,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2718,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 202,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4020,
+        "cached_input_tokens": null,
+        "cache_write_input_tokens": null,
+        "output_tokens": 4132,
+        "rate_limit_waits": []
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 8624,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 775,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4144,
+        "cached_input_tokens": null,
+        "cache_write_input_tokens": null,
+        "output_tokens": 4484,
+        "rate_limit_waits": [
+          11.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 8696,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 695,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4156,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 7563,
+        "rate_limit_waits": [
+          18.0,
+          9.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 8713,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 666,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 3924,
+        "cached_input_tokens": 3072,
+        "cache_write_input_tokens": null,
+        "output_tokens": 3133,
+        "rate_limit_waits": [
+          4.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 8193,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 457,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 4057,
+        "cached_input_tokens": 3482,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 173,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2799,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 223,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4318,
+        "cached_input_tokens": null,
+        "cache_write_input_tokens": null,
+        "output_tokens": 3791,
+        "rate_limit_waits": []
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 9171,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 578,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 4439,
+        "cached_input_tokens": 3482,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 184,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2855,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 215,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 5191,
+        "cached_input_tokens": null,
+        "cache_write_input_tokens": null,
+        "output_tokens": 9624,
+        "rate_limit_waits": [
+          17.0,
+          5.0,
+          7.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 9553,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 842,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 4804,
+        "cached_input_tokens": 3482,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 181,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2824,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 253,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4531,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 16356,
+        "rate_limit_waits": [
+          1.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 10050,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 678,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4643,
+        "cached_input_tokens": null,
+        "cache_write_input_tokens": null,
+        "output_tokens": 14372,
+        "rate_limit_waits": [
+          15.0,
+          2.0,
+          1.0,
+          14.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 10214,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 712,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4835,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 6573,
+        "rate_limit_waits": []
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 10382,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 773,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4622,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 9098,
+        "rate_limit_waits": []
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 9854,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 777,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 5193,
+        "cached_input_tokens": 3482,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 216,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2886,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 222,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4650,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 4836,
+        "rate_limit_waits": []
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 10524,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 714,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4801,
+        "cached_input_tokens": null,
+        "cache_write_input_tokens": null,
+        "output_tokens": 5831,
+        "rate_limit_waits": []
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 10721,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 608,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4782,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 8751,
+        "rate_limit_waits": [
+          21.0,
+          17.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 10587,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 558,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4566,
+        "cached_input_tokens": null,
+        "cache_write_input_tokens": null,
+        "output_tokens": 10464,
+        "rate_limit_waits": []
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 10120,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 625,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 5568,
+        "cached_input_tokens": 3482,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 205,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2826,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 173,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4661,
+        "cached_input_tokens": null,
+        "cache_write_input_tokens": null,
+        "output_tokens": 2177,
+        "rate_limit_waits": [
+          25.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 10928,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 872,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4853,
+        "cached_input_tokens": null,
+        "cache_write_input_tokens": null,
+        "output_tokens": 2794,
+        "rate_limit_waits": [
+          24.0,
+          19.0,
+          6.0,
+          12.0,
+          6.0,
+          23.0,
+          4.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 11043,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 606,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4972,
+        "cached_input_tokens": null,
+        "cache_write_input_tokens": null,
+        "output_tokens": 4364,
+        "rate_limit_waits": [
+          17.0,
+          5.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 11142,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 744,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4717,
+        "cached_input_tokens": 3072,
+        "cache_write_input_tokens": null,
+        "output_tokens": 3774,
+        "rate_limit_waits": []
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 10611,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 686,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 5901,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 3482,
+        "output_tokens": 202,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2792,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 227,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4644,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 2647,
+        "rate_limit_waits": []
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 11512,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 491,
+        "rate_limit_waits": null
+      }
+    ]
+  }
+}

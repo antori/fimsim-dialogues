@@ -1,0 +1,262 @@
+{
+  "persona": "n0e0o1a1c1_stig_comunicativa",
+  "seed": 3,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Buongiorno Alice, mi chiamo Beatrice.",
+      "agent_response": "Piacere di conoscerti, Beatrice. Sono felice che tu sia qui con me per affrontare insieme questo percorso. Dimmi, c'è qualcosa in particolare che ti preoccupa o che vorresti approfondire subito?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "Sì, c'è una cosa che mi sta a cuore. Ho un ragazzo in classe con epilessia e mi chiedo se sia opportuno parlarne apertamente con gli altri studenti e le famiglie, oppure se sia meglio mantenere la cosa riservata per proteggerlo.",
+      "agent_response": "Beatrice, la tua domanda tocca un nervo molto sensibile e fondamentale per l'inclusione. Per aiutarti a trovare la strada più adatta alla tua classe, mi piacerebbe capire meglio cosa ti spinge verso la riservatezza: c'è una ragione specifica, magari un precedente o una paura particolare, che ti fa pensare che mantenere il silenzio sia la scelta migliore per proteggere il ragazzo?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "elicit_why",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "elicit_why"
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "Temo che se ne parlassimo apertamente, gli altri genitori potrebbero reagire male, magari chiedere che venga allontanato o creare un clima di allarme. E poi i ragazzi potrebbero iniziare a trattarlo diversamente, isolarlo o prenderlo in giro. Mi sembra che il silenzio sia un modo per evitargli tutto questo disagio.",
+      "agent_response": "Beatrice, il tuo timore è comprensibile e mostra quanto ti importi della sua serenità. Per aiutarti a valutare insieme se il silenzio sia davvero la via più sicura, mi chiedo: qual è la ragione specifica che ti porta a credere che parlare apertamente creerebbe inevitabilmente un clima di allarme o isolamento, anziché un’opportunità per costruire empatia?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": true,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": true
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "elicit_why",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "elicit_why"
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "Perché l'epilessia fa paura alla gente, Alice. Le crisi sono qualcosa di impressionante, di incontrollabile: se dovesse averne una davanti ai compagni senza che nessuno sia preparato, sarebbe traumatico per tutti. Ma se ne parlo prima, rischio di amplificare quella paura, di far sembrare il ragazzo un problema o un pericolo. È come camminare su un filo: da una parte il trauma dell'impreparazione, dall'altra lo stigma della sovraesposizione.",
+      "agent_response": "Beatrice, capisco la sensazione di camminare su un filo, ma il rischio di stigma non nasce dal parlare, bensì dalla disinformazione che circola nel silenzio. La vera differenza la fa la preparazione di chi è presente: se i compagni sanno come comportarsi e gli adulti sono formati per intervenire, la reazione di panico si trasforma in un supporto concreto. In questo modo, la crisi non diventa un evento isolante o traumatico, ma una situazione gestita con calma grazie a quella rete di sicurezza attiva. Che ne pensi di provare a costruire insieme questa consapevolezza, trasformando la paura in competenza?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(7444515)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "Capisco il ragionamento, Alice, e riconosco che la preparazione sia importante. Ma anche con tutta la formazione del mondo, rimane il fatto che vedere una crisi epilettica è un'esperienza forte, soprattutto per dei ragazzi. E poi c'è il rischio concreto che, una volta saputo, qualche genitore cominci a fare pressioni, a chiedere garanzie che non posso dare, o peggio a pretendere che il ragazzo non partecipi a certe attività. Il silenzio mi sembra proteggere lui da queste dinamiche, almeno finché non si presenta una situazione concreta.",
+      "agent_response": "Riconosco che il tuo timore sulle pressioni dei genitori sia reale, ma la dinamica che temi non si avvera se a mediare c'è la tua figura di riferimento, preparata e competente. Quando gli adulti sono formati e i compagni sanno come agire, la crisi smette di essere un evento spaventoso e diventa una situazione gestita con calma, eliminando quel senso di allarme che alimenta le richieste di esclusione. In questo modo, la partecipazione del ragazzo alle attività di gruppo non viene messa in discussione, perché la sicurezza è garantita dalla rete attiva che state costruendo insieme.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "Alice, apprezzo l'ottimismo, ma nella realtà le cose sono più complicate. Anche se io fossi preparatissima e i ragazzi informati, non posso controllare le reazioni emotive di trenta famiglie diverse. Basta un genitore che si spaventa, che magari ha avuto un'esperienza negativa con l'epilessia, e la situazione mi sfugge di mano. A quel punto il ragazzo si ritrova al centro di un dibattito, di richieste, di sguardi diversi. Non sarebbe più protettivo evitargli tutto questo, almeno finché possibile? Perché devo esporlo a un rischio sociale quando posso gestire la cosa con discrezione?",
+      "agent_response": "Il timore che un genitore isolato possa far deragliare la classe è comprensibile, ma raramente si verifica quando la comunicazione è guidata da te come mediatore competente. Invece di subire reazioni imprevedibili, puoi gestire l'informazione in modo strutturato, trasformando la paura in una risposta collettiva e ordinata. La presenza di un adulto formato cambia radicalmente la dinamica, impedendo che il singolo timore diventi una pressione di gruppo. Che ne dici di provare a costruire questa rete di supporto attivo, così da togliere terreno a eventuali fraintendimenti?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(7445509)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 6,
+      "utterance": "Capisco che tu veda la comunicazione strutturata come una soluzione, Alice, ma il punto è un altro: perché devo creare una situazione in cui il ragazzo diventa 'il caso da gestire'? Anche con tutta la mediazione del mondo, parlarne apertamente significa comunque metterlo sotto i riflettori, farlo diventare 'quello con l'epilessia'. Il silenzio non è mancanza di preparazione: io posso formarmi, avere il protocollo pronto, sapere esattamente cosa fare. Ma questo non richiede che tutta la classe e tutte le famiglie sappiano. Qual è il vantaggio concreto di esporlo pubblicamente rispetto a una gestione discreta e professionale?",
+      "agent_response": "Immaginiamo per un attimo che, nonostante la tua preparazione, un genitore reagisca in modo molto forte, creando proprio quel clima di tensione e esclusione che temi. Se in quella situazione concreta ti rendessi conto che l'informazione non ha generato lo stigma, ma ha invece attivato la solidarietà e la competenza del gruppo, manterresti la tua scelta di mantenere il silenzio o rivedresti la tua posizione?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "probe",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "probe"
+      }
+    },
+    {
+      "turn": 7,
+      "utterance": "Alice, stai descrivendo uno scenario ideale, ma io devo ragionare sul rischio reale. Se le cose andassero come dici tu, certo, sarei la prima a essere sollevata. Ma il problema è che non posso saperlo in anticipo, e una volta che l'informazione è uscita, non posso più ritirarla. È come aprire un vaso di Pandora: se poi la reazione è negativa, il danno è fatto e il ragazzo ne paga le conseguenze. La discrezione mi lascia un margine di controllo, la trasparenza no. Perché dovrei correre questo rischio quando posso evitarlo?",
+      "agent_response": "Immaginiamo che, a seguito di una reazione iniziale, si crei una tensione moderata nella classe, ma che i compagni, grazie alla tua guida, inizino a chiedere informazioni e a mostrare curiosità invece che rifiuto. In questa situazione, dove l'impatto resta gestibile e non degenera in esclusione, manterresti la scelta di nascondere la condizione o rivedresti l'idea che la discrezione sia l'unica via per proteggerlo?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": true,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "probe",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "probe"
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-4-5",
+    "prompt_sha": "e6fa3f2b8992",
+    "opening_sha": "3d4cacd63387",
+    "errors": [],
+    "refused": false
+  }
+}

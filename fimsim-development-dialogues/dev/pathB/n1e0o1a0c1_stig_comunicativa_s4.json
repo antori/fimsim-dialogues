@@ -1,0 +1,262 @@
+{
+  "persona": "n1e0o1a0c1_stig_comunicativa",
+  "seed": 4,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Roberta. Ho finito il corso, sì.",
+      "agent_response": "Roberta, è un piacere avere l’occasione per parlare con te dopo il percorso che hai appena completato. Sono qui per fare il punto insieme, quindi dimmi pure: qual è l’aspetto della gestione in classe che ti preoccupa di più o che vorresti chiarire subito?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "Mi preoccupa come gestire la comunicazione. Se dovesse succedere una crisi in classe, parlarne apertamente con gli altri genitori o con i ragazzi potrebbe creare allarmismo, no? Non sarebbe meglio mantenere una certa discrezione, evitare che la cosa si diffonda e diventi un problema più grande di quello che è?",
+      "agent_response": "Roberta, proviamo a immaginare uno scenario un po’ diverso per vedere come reagiresti. Supponiamo che in un’altra classe, dopo un episodio di epilessia, il clima tra i compagni sia rimasto solo moderato, senza derive di esclusione o di pettegolezi pesanti, e che i ragazzi abbiano semplicemente chiesto informazioni per capire. In quel caso, con quel livello di reazione, manterresti comunque l’idea della massima discrezione o rivedresti l’approccio?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "probe",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "probe"
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "Anche in quel caso resterei cauta. Il punto non è solo come reagiscono i ragazzi sul momento, ma cosa succede dopo: le voci si diffondono, i genitori iniziano a fare domande, qualcuno potrebbe preoccuparsi eccessivamente. Perché rischiare? Se la situazione è gestibile senza farne un caso pubblico, meglio mantenere il riserbo. Non vedo la necessità di esporre il ragazzo più del necessario.",
+      "agent_response": "Roberta, capisco la tua attenzione a proteggere la privacy dell’alunno, ed è un pensiero molto nobile. Volevo però chiederti se dietro questa scelta di mantenere il massimo riserbo ci sia una ragione particolare, magari legata a una specifica condizione di salute o a un’indicazione clinica precisa che hai ricevuto? Lo chiedo solo per capire meglio il contesto e poter essere davvero d’aiuto nel trovare la strada giusta insieme.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": true
+      },
+      "move": {
+        "kind": "clarify",
+        "tool": "clarify_tool",
+        "classification": "suspected_act_clarify",
+        "payload": null
+      },
+      "raw": {
+        "tool": "clarify_tool",
+        "classification": "suspected_act_clarify"
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "No, non ho ricevuto indicazioni cliniche particolari. È più una questione di buonsenso: l'epilessia resta comunque una condizione delicata, e se ne parli apertamente rischi di innescare reazioni imprevedibili. I ragazzi potrebbero spaventarsi, i genitori potrebbero allarmarsi o addirittura chiedere che il bambino venga gestito diversamente. Meglio evitare tutto questo mantenendo la cosa privata, no? Così si protegge davvero il ragazzo da conseguenze che potrebbero essere pesanti per lui.",
+      "agent_response": "Roberta, il timore che la paura degli altri possa trasformarsi in esclusione è fondato, ma la letteratura ci mostra che l'isolamento e le difficoltà relazionali nei bambini con epilessia sono spesso conseguenze dirette proprio di questi atteggiamenti di pregiudizio e di quel silenzio protettivo che li allontana dal gruppo. La vera variante che cambia l'esito non è nascondere la cosa, ma garantire la presenza di un adulto formato e competente che sappia gestire la situazione con calma e professionalità. Questa preparazione agisce come un mediatore chiave: trasforma la reazione spontanea degli altri, rendendo possibile una gestione serena senza che l'alunno debba essere messo da parte o protetto attraverso l'occultamento, permettendogli così di vivere un'esperienza scolastica piena e serena insieme ai compagni.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "Ma anche con un adulto preparato, non elimini il rischio che qualcuno reagisca male. I genitori parlano tra loro, i ragazzi raccontano a casa, e poi parte il passaparola. Non puoi controllare tutte le reazioni. Perché correre questo rischio se puoi semplicemente evitare di rendere pubblica una cosa che riguarda la salute privata del bambino? La formazione dell'adulto va benissimo, ma questo non giustifica l'esposizione del ragazzo a possibili conseguenze negative che potrebbero evitarsi con più discrezione.",
+      "agent_response": "Roberta, hai ragione che non si possono controllare le parole di tutti, ma il punto è che la paura di un effetto domino non è ciò che accade nella realtà. Quando chi è presente in classe è preparato e gestisce l'evento con calma, la dinamica del gruppo cambia: i compagni vedono una gestione serena e competente, il che spezza il circolo del passaparola allarmante. In pratica, la presenza di un adulto formato agisce come un filtro che impedisce che la situazione diventi un caso pubblico, permettendo al ragazzo di restare nel gruppo senza essere esposto. Invece di nascondere la sua condizione, potresti pensare di coinvolgere la scuola e i genitori in un breve momento di informazione mirata, così da sostituire il timore con la consapevolezza e proteggere davvero la sua integrazione.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "Quindi tu proponi di informare attivamente genitori e ragazzi? Ma questo significa proprio rendere pubblica la condizione del bambino, esattamente ciò che voglio evitare. Anche se l'adulto gestisce bene sul momento, una volta che l'informazione è uscita non puoi più controllarla. Qualcuno potrebbe comunque reagire in modo eccessivo, chiedere garanzie, pretendere misure speciali. Il rischio di stigmatizzazione aumenta, non diminuisce. Perché dovrei esporre deliberatamente il ragazzo a questo quando potrei semplicemente mantenere la cosa riservata e gestirla solo con chi deve sapere?",
+      "agent_response": "Roberta, capisco perfettamente la tua paura di perdere il controllo sulla situazione una volta che l'informazione circola, ma il rischio che descrivi si materializza quasi esclusivamente quando si sceglie il silenzio. È proprio l'occultamento che lascia spazio all'immaginazione e ai pettegolezzi, generando quell'allarme indiscriminato che poi diventa stigma. Invece, se la scuola agisce con chiarezza e prepara preventivamente i genitori e i compagni, si crea un clima di fiducia che neutralizza le reazioni eccessive. Non si tratta di esporre il bambino, ma di fornire a chi gli sta intorno gli strumenti per accoglierlo serenamente, così che la sua condizione non diventi un tabù da sussurrare, ma una realtà gestita con rispetto e normalità all'interno del gruppo classe.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 6,
+      "utterance": "Ma tu stai dando per scontato che tutti reagiranno in modo razionale e sereno se informati. Io non ci credo. Ci sarà sempre qualcuno che si spaventa, che esagera, che magari inizia a trattare il bambino come fragile o diverso proprio perché sa. Il tabù non nasce dal silenzio, nasce dalla paura che la gente ha dell'epilessia. E se questa paura c'è, informare apertamente non la elimina, anzi: la rende esplicita e le dà voce. Preferisco che il ragazzo viva la sua quotidianità senza che tutti sappiano, così almeno viene trattato normalmente finché è possibile.",
+      "agent_response": "Roberta, qui c’è un collegamento che vale la pena rivedere: il pregiudizio non nasce perché qualcuno viene a sapere la verità, ma esiste già a monte, alimentato da disinformazione e scarsa conoscenza dell’epilessia. Dire apertamente la cosa non crea quella paura, che è già presente e radicata; al contrario, è proprio il silenzio che lascia spazio a interpretazioni errate e a quei tabù che poi si trasformano in esclusione. Se informiamo con chiarezza, non stiamo dando voce a una paura nuova, ma stiamo smontando le distorsioni che oggi impediscono ai compagni e alle famiglie di vedere il ragazzo per quello che è.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "negates_cause",
+        "payload": "negate_cause(missed_medication, seizure)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "negates_cause"
+      }
+    },
+    {
+      "turn": 7,
+      "utterance": "Ma se il pregiudizio è già diffuso, come dici tu, allora parlarne apertamente significa esporlo proprio a quel pregiudizio. Finché non sanno, lo trattano come tutti gli altri. Una volta che sanno, anche con tutta la formazione del mondo, alcuni lo vedranno comunque diverso. Non puoi garantirmi che smontare le distorsioni funzioni con tutti: ci sarà sempre qualcuno che resta spaventato o diffidente. E a quel punto il danno è fatto, il ragazzo è etichettato. Io preferisco evitare che arrivi a quel punto, anche se questo significa mantenere riservata la sua condizione. Perché dovrei correre il rischio?",
+      "agent_response": "Roberta, capisco che la tua idea sia che l’ignoranza protegga, ma la realtà documentata ci dice il contrario: è proprio l’assenza di conoscenza a generare quei pregiudizi che oggi sembrano insormontabili. Il fattore che cambia davvero l’esito non è il grado di segretezza, ma la qualità della risposta adulta al momento dell’evento. Se gli adulti presenti sono formati e gestiscono la crisi con calma e competenza, questo agisce come un potente mediatore che trasforma la reazione spontanea del gruppo. Invece di subire il panico o la curiosità invasiva, i compagni vedono una gestione professionale e serena, il che impedisce che la situazione diventi un caso pubblico o un oggetto di pettegolezzo. Non si tratta di scommettere sulla bontà di tutti, ma di usare la competenza di chi è presente per guidare la dinamica del gruppo verso la normalità, permettendo al ragazzo di restare al centro della vita di classe senza che la sua condizione diventi un tabù da sussurrare.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-4-5",
+    "prompt_sha": "d6ebd2dc9b3c",
+    "opening_sha": "3d4cacd63387",
+    "errors": [],
+    "refused": false
+  }
+}

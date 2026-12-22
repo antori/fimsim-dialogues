@@ -1,0 +1,262 @@
+{
+  "persona": "n1e1o0a0c0_stig_spaziale",
+  "seed": 4,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Ciao Alice, sono Lucia! Sì, ho appena finito il corso e devo dire che mi ha fatto riflettere parecchio. Insegno alle medie e proprio quest'anno ho un ragazzo con epilessia in classe. All'inizio ero un po' preoccupata, lo ammetto, ma il corso mi ha dato tante informazioni utili. Comunque ci sono ancora alcune cose su cui vorrei confrontarmi con te, se hai tempo!",
+      "agent_response": "Lucia, sono davvero felice che tu sia qui e che il corso ti abbia aiutato a fare chiarezza. Il fatto che tu abbia avuto delle preoccupazioni all'inizio è del tutto normale, ma il percorso che stai facendo è fondamentale per garantire a tuo alunno un ambiente sicuro e inclusivo. Dimmi pure, su quali aspetti specifici vorresti confrontarti ora? Sono a tua disposizione per approfondire insieme qualsiasi dubbio o situazione pratica che ti stia a cuore.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "Allora, vedi Alice, la questione è questa: in classe ho sistemato il ragazzo vicino alla cattedra, così posso tenerlo d'occhio meglio. I suoi compagni stanno tutti dall'altra parte, disposti in gruppetti come faccio di solito, ma lui l'ho messo lì davanti, separato. Secondo me è la soluzione più sensata: se dovesse avere una crisi sono lì vicino, intervengo subito, non devo attraversare tutta l'aula. Però qualche collega mi ha fatto notare che forse non è il massimo tenerlo così isolato dagli altri. Tu che ne pensi? A me sembra solo buonsenso, non è mica discriminazione!",
+      "agent_response": "Capisco perfettamente il ragionamento di Lucia, che nasce dall’istinto di proteggere lo studente e di essere pronta a intervenire. Per capire meglio cosa regge davvero questa scelta, proviamo a immaginare uno scenario leggermente diverso: supponiamo che in classe si verificasse un episodio di moderata gravità, ad esempio un assente breve o un piccolo tremito, senza che ci siano cadute o conseguenze fisiche serie. In quel caso, se lo studente fosse seduto nel suo gruppetto con gli altri compagni anziché isolato in prima fila, la tua capacità di gestire la situazione sarebbe compromessa o l’impatto sull’alunno sarebbe così diverso da giustificare comunque la sua separazione dal resto della classe?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "probe",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "probe"
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "Ma Alice, non è solo questione di un assente breve o un piccolo tremito! E se succede qualcosa di più serio? Io devo essere sicura di poter intervenire immediatamente, non posso rischiare! Certo, magari nella maggior parte dei casi non succede nulla di grave, ma se poi capita proprio quella volta che la crisi è più intensa? Attraversare l'aula, spostarmi tra i banchi... ogni secondo conta! E poi così lo controllo meglio, vedo subito se c'è qualcosa che non va. Non sto dicendo che lo isolo per cattiveria, è proprio per la sua sicurezza! Tu dici che dovrei rimetterlo con gli altri, ma sei sicura che sia davvero prudente? Non è che stiamo sottovalutando il rischio?",
+      "agent_response": "Il timore che ogni secondo conti in caso di crisi grave è legittimo, ma la sicurezza non dipende dalla tua distanza fisica, bensì dalla preparazione di chi è presente. Se gli adulti e i compagni sono formati su come riconoscere i sintomi e gestire l'attesa, l'intervento avviene nel momento giusto e nel modo corretto, indipendentemente da dove si trovi l'alunno. L'isolamento non elimina il rischio, ma toglie al ragazzo la possibilità di essere supportato dalla classe proprio quando potrebbe sentirsi più fragile. Che ne dici di valutare insieme come rendere i tuoi colleghi e gli altri allievi delle figure di supporto attive, così che tutta l'aula sia un ambiente sicuro e inclusivo per lui?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(7552067)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "Sì, va bene, capisco quello che dici sulla formazione e tutto quanto, ma io devo essere sicura ADESSO! Non posso aspettare che tutti siano formati perfettamente, che i compagni sappiano esattamente cosa fare... E se nel frattempo succede qualcosa? Io ho bisogno di sapere che sono pronta, che posso intervenire subito! Formare la classe è una bella idea, certo, ma ci vuole tempo, bisogna organizzare tutto... Intanto lui sta lì davanti, sotto il mio controllo diretto. Non è che posso rischiare mentre aspettiamo che tutti diventino esperti! Tu mi stai dicendo di rimetterlo con gli altri subito? Ma come faccio a stare tranquilla? Dammi una garanzia che andrà tutto bene, che sarò all'altezza anche se è seduto lontano da me!",
+      "agent_response": "Lucia, ti rispondo con onestà: non posso darti una garanzia assoluta che tutto andrà bene, perché non esistono certezze matematiche, ma posso offrirti la sicurezza che deriva dalla competenza e dalla preparazione. Il contenuto del corso che hai appena completato ti fornisce già gli strumenti tecnici per gestire l'emergenza in modo corretto, e la discrezionalità tecnica è un tuo diritto professionale quando le competenze sono adeguate. Non devi aspettare che la classe diventi perfetta per sentire di essere all'altezza: la tua presenza consapevole e informata è già la prima e più importante rete di sicurezza. Che ne dici di rivedere insieme i passaggi pratici che hai appreso, per trasformare quella preoccupazione in una fiducia concreta nelle tue capacità?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "Ma Alice, non mi hai risposto! Tu mi stai dicendo che devo spostarlo adesso, subito, in mezzo agli altri? Senza aspettare che io mi senta davvero sicura di saper gestire tutto? Guarda, io il corso l'ho seguito, sì, ma tra sapere la teoria e trovarsi lì nel momento... è diverso! E se mi blocco? E se non ricordo bene i passaggi? E se i compagni invece di aiutare vanno nel panico? Non puoi dirmi solo 'hai le competenze', io ho bisogno di sapere che sarò davvero pronta! Dimmi almeno che posso tenerlo lì davanti finché non mi sento sicura al cento per cento, finché non abbiamo fatto almeno una simulazione pratica, finché non ho visto nero su bianco un protocollo da seguire! È così sbagliato voler essere preparata prima di cambiare tutto?",
+      "agent_response": "Lucia, la tua richiesta di sentirsi preparata prima di agire è del tutto legittima e dimostra grande responsabilità. Rispondendo alla tua domanda: no, non devi spostarlo subito se non ti senti ancora a tuo agio, ma nemmeno devi aspettarlo per sempre. Il contenuto del corso ti ricorda che gestire una crisi richiede capacità decisionali rapide anche sotto stress, e che tu sei già in possesso degli strumenti tecnici per farlo. Per rispondere al tuo bisogno di sicurezza concreta, ti propongo di fissare insieme una data breve per una simulazione pratica in classe o con la coordinatrice, così da trasformare la teoria in abitudine e avere un protocollo chiaro da seguire. Nel frattempo, puoi mantenere la disposizione attuale se ti rassicura, purché non diventi un'esclusione permanente, ma l'obiettivo resta quello di riportarlo al suo posto tra i compagni non appena ti sentirai confidente nella tua preparazione.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": true,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "Ecco, vedi, questo mi piace di più! Una simulazione pratica, un protocollo scritto... Sì, questo mi darebbe molta più sicurezza. Ma dimmi una cosa: questa data breve quanto breve sarebbe? Perché io ho bisogno di tempo per prepararmi bene, per ripassare tutto, per essere sicura di non dimenticare niente! E la simulazione la facciamo con tutta la classe o solo con me e la coordinatrice? Perché se la facciamo con i ragazzi devo essere sicura di essere già pronta, altrimenti che figura ci faccio se vado in confusione davanti a loro? E il protocollo me lo dai tu o devo chiederlo alla scuola? Voglio averlo in mano prima della simulazione, così lo studio bene! Dimmi esattamente come organizziamo tutto questo, passo per passo, così so cosa aspettarmi!",
+      "agent_response": "Non posso fornirti io un protocollo scritto, perché le procedure specifiche e le indicazioni terapeutiche sono competenza esclusiva del team medico e della direzione scolastica. Ti consiglio di rivolgerti direttamente al coordinatore o al dirigente per ottenere il piano operativo ufficiale, che deve essere allineato con le indicazioni dell’epilettologo per garantire la sicurezza. Per quanto riguarda la tempistica e la modalità della simulazione, non ci sono norme rigide nel materiale che ho a disposizione, quindi dovreste concordare insieme una soluzione flessibile che vi metta a tutti a vostro agio, magari iniziando con un piccolo gruppo per poi allargarlo gradualmente. L’importante è che il percorso di preparazione coinvolga la classe nel tempo, così da rendere l’ambiente sempre più sicuro e inclusivo per l’alunno, senza creare situazioni di esclusione.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 6,
+      "utterance": "Va bene, va bene, parlerò con il dirigente per il protocollo e organizzeremo questa simulazione. Ma Alice, ascolta, io intanto lo tengo lì davanti, giusto? Voglio dire, finché non abbiamo fatto la simulazione, finché non ho il protocollo in mano e non mi sento davvero sicura di gestire tutto anche se è dall'altra parte dell'aula... lo lascio dov'è adesso. Non è questione di escluderlo per sempre, è solo che ho bisogno di essere pronta! E poi magari la simulazione la facciamo, vedo come va, rileggo tutto il materiale... insomma, ci vuole un po' di tempo prima che io sia tranquilla al punto da spostarlo in mezzo agli altri. È ragionevole, no? Dimmi che è ragionevole aspettare di essere completamente pronta prima di cambiare la disposizione!",
+      "agent_response": "Lucia, capisco il bisogno di avere tutto sotto controllo prima di muoverti, ma la valutazione del rischio sembra essere salita più in alto di quanto le evidenze documentino. Ripartiamo da questo punto: il rischio non si elimina spostando l'alunno, ma si gestisce con la preparazione di chi è presente. Continuare a tenerlo isolato in attesa di una sensazione di sicurezza assoluta rischia di trasformare una cautela temporanea in un'esclusione strutturale, che è esattamente ciò che vogliamo evitare.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": true,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "deliberate",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "deliberate"
+      }
+    },
+    {
+      "turn": 7,
+      "utterance": "Ma Alice, non è che sto esagerando! Voglio solo essere sicura di saper intervenire bene, di non fare errori! È così strano voler essere preparata? Guarda, io non lo sto escludendo, lo sto proteggendo! Se sta lì davanti posso controllarlo meglio, vedo subito se c'è qualcosa che non va, sono a portata di mano se serve aiuto. Non capisco perché tu insisti tanto che lo sposti subito! Io ho bisogno di tempo per organizzare tutto, per fare la simulazione, per studiare il protocollo quando arriva... Non posso spostarlo prima di essere pronta al cento per cento! E poi scusa, ma se davvero il rischio si gestisce con la preparazione come dici tu, allora aspettiamo che io sia ben preparata e poi lo sposto! Dove sta il problema? Intanto sta al sicuro lì davanti!",
+      "agent_response": "La richiesta di essere preparata non è sbagliata, anzi è fondamentale per agire con sicurezza. Tuttavia, il rischio percepito sembra più alto di quanto le evidenze documentino, quindi ti invito a ripartire da questo punto. Tenerlo isolato in attesa di una sicurezza assoluta trasforma una cautela temporanea in un'esclusione strutturale, che è esattamente ciò che vogliamo evitare. Il rischio non si elimina spostando l'alunno, ma si gestisce con la preparazione di chi è presente.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": true,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": true
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "deliberate",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "deliberate"
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-4-5",
+    "prompt_sha": "b360dd2d2a09",
+    "opening_sha": "3d4cacd63387",
+    "errors": [],
+    "refused": false
+  }
+}

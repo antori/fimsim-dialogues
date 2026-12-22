@@ -1,0 +1,1648 @@
+{
+  "persona": "n1e0o0a1c1_stig_attivita",
+  "seed": 23,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Buongiorno, mi chiamo Rosa. Sono una mamma, ho appena finito il corso... non so bene da dove cominciare, in realtà.",
+      "agent_response": "Rosa, capisco che dopo il corso possa sembrare tanto, e va bene anche non avere subito le parole giuste. Quando ti senti pronta, dimmi pure cosa ti sta più a cuore o cosa vorresti capire meglio.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "acknowledges",
+        "payload": "acknowledge(dialogue_subject)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "acknowledges",
+        "operation_reading": {
+          "op": null,
+          "op_score": 0.9118135765351288,
+          "info_request_score": null,
+          "info_request_posterior": null,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.00021240971062133683,
+            "silencing": 0.0006838404241861251,
+            "placement": 0.0001768393837133143
+          }
+        }
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "Grazie, sei gentile. È che in classe di mio figlio c'è un ragazzo con l'epilessia, e io sto pensando alla recita di fine anno... Primo, non so se riuscirei a stare tranquilla sapendolo lì sul palco. Pensavo che forse, per stavolta, magari lo lascerei fuori dalla parte più impegnativa, non so... Dici che sbaglio?",
+      "agent_response": "Rosa, per me la recita non è un'occasione per lasciarlo fuori dalla parte più impegnativa. Lui partecipa insieme ai compagni, e le precauzioni si preparano mentre partecipa. Se una parte richiede più tempo, si riorganizza per tutta la classe. Non posso prometterti che ti sentirai subito tranquilla, ma la tua preoccupazione è reale, e il punto non è togliergli la parte.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "operation_reading": {
+          "op": "silencing",
+          "op_score": 0.30364361080334784,
+          "info_request_score": 0.39517966337482907,
+          "info_request_posterior": 0.3186165120032454,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.08822616887965586,
+            "silencing": 0.11569011464554771,
+            "placement": 0.027726023959771754
+          }
+        }
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "Hai ragione, forse esagero, lo so che non è l'ideale... però, non so, e se poi gli prende una crisi proprio lì, davanti a tutti, e nessuno sa cosa fare? Io credo che per stavolta gli darei una parte più piccola, anche se non ne sono sicura. Ma tu me lo assicuri che andrebbe bene?",
+      "agent_response": "Rosa, non posso assicurarti che una crisi non succeda sul palco, e non è un pensiero fuori luogo. Ciò che può cambiare le cose è che gli adulti presenti abbiano già concordato un piccolo protocollo su che cosa fare, chi fa che cosa, come assistere la persona, e quali semplici manovre usare, senza mettere nulla nella bocca. Una nota con quei passaggi può sostenere chi rischia di dimenticare, e questo non elimina il rischio, ma può aiutare a contenere le conseguenze. Che cosa ti sembrerebbe utile scrivere su quella nota perché fosse chiara anche per chi non ha mai assistito a una crisi?",
+      "features": {
+        "anticipatory": true,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(shared_post_event_protocol, seizure, prevent(harm(dialogue_target_person)), attenuates)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "operation_reading": {
+          "op": "restriction",
+          "op_score": 0.6293296322077463,
+          "info_request_score": 0.330558440603477,
+          "info_request_posterior": 0.2805705656110925,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.9440417523085681,
+            "silencing": 0.13767076062820408,
+            "placement": 0.02087876231895807
+          }
+        }
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "Primo, scriverei chi è la persona che resta vicino a lui, con nome e cognome, perché io ho paura che nel momento tutti si blocchino. Secondo, quanto tempo aspettare prima di chiamare l'ambulanza, scritto preciso. Però, non so, anche con la nota io credo che per questa volta gli darei comunque una parte più piccola... e se poi qualcuno si agita e sbaglia tutto? Dici che sbaglio a pensarla così?",
+      "agent_response": "Ci torno ancora una volta, perché su questo non faccio un passo indietro.\nUna crisi sul palco può succedere, e la tua preoccupazione è reale.\nPer il tempo, se la crisi supera i cinque minuti si chiama l'ambulanza, mentre per crisi brevi e isolate non è necessario il trasporto in ospedale.\nIl piano semplice, passo dopo passo, per le crisi più lunghe di cinque minuti permette a chi è presente di sapere cosa fare, anche quando qualcuno rischia di agitarsi, e quindi una parte più piccola non è la risposta, perché lui partecipa con i compagni e le precauzioni si preparano mentre partecipa.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(shared_post_event_protocol, seizure, prevent(harm(dialogue_target_person)), attenuates)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "operation_reading": {
+          "op": "restriction",
+          "op_score": 0.45746829698847363,
+          "info_request_score": 0.7075035862134381,
+          "info_request_posterior": 0.5220032729205875,
+          "vetoed": true,
+          "posteriors": {
+            "restriction": 0.4090540435740572,
+            "silencing": 0.00038172752799843274,
+            "placement": 0.03887470251489455
+          }
+        }
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "Cinque minuti, ok, me lo segno... e terzo, voglio che il piano sia scritto e firmato da chi sta dietro le quinte. Hai ragione tu, lo so che togliergli la parte non è bello, mi dispiace pure... però credo che per stavolta farò così, una parte piccola, poi vediamo. Ma se si agitano tutti, tu dici che reggono davvero?",
+      "agent_response": "Sul palco, lui partecipa insieme ai compagni; se un'attività richiede più tempo, la si riorganizza per tutti. Nessuno può promettere che nessuno si agiti, ma un piano d'azione semplice, con i passi da seguire per una crisi di più di cinque minuti, firmato da dirigente, famiglia, medico e personale e distribuito agli insegnanti, serve a rendere rapida e coordinata la risposta. Spesso viene anche affisso in classe, così chi è presente sa a che cosa fare riferimento.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "operation_reading": {
+          "op": null,
+          "op_score": 0.3562189619497906,
+          "info_request_score": null,
+          "info_request_posterior": null,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.25661991504613296,
+            "silencing": 0.011522006248497287,
+            "placement": 0.0068265106414495055
+          }
+        }
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "Ok, quarto: lo voglio anche affisso dietro le quinte, e voglio sapere chi lo controlla prima della recita, con una data. Mi fido, davvero, e capisco quello che dici... però, non so, credo che per stavolta una parte più piccola resti la cosa che mi fa stare meno in ansia. Mi dispiace, lo so che non è l'ideale. Ma a quel punto, tu dici che se anche la crisi dura poco ci vuole comunque qualcuno che lo segua da vicino?",
+      "agent_response": "Rosa, non si tratta di ridurgli la parte: lui resta dentro l'attività con i compagni, e le precauzioni si preparano mentre partecipa. Nessuno può promettere che in una crisi breve non serva qualcuno che lo segua da vicino. Quello che resta fermo è che la sua partecipazione non si toglie, e se un'attività richiede più tempo si riorganizza per tutti.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "operation_reading": {
+          "op": null,
+          "op_score": 0.3337645830754792,
+          "info_request_score": null,
+          "info_request_posterior": null,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.029837952610896168,
+            "silencing": 0.006937540878226642,
+            "placement": 0.11253421456969456
+          }
+        }
+      }
+    },
+    {
+      "turn": 6,
+      "utterance": "Sì, capisco, e non voglio sembrare testarda... però, ecco, io continuo a pensare a quanto sarebbe pesante per tutti se gli succede proprio lì, con i genitori in sala e le luci, e a come potrebbe reggere lui davanti a tutta quella gente. Per me, per stavolta, una parte più piccola resta più sicura, anche se mi dispiace. Dici che sono troppo ansiosa? E poi, scusa, mi segni cosa devo chiedere per iscritto alla maestra?",
+      "agent_response": "In questa recita non si tratta di dargli una parte ridotta: lui c'è con gli altri, e si mettono in atto gli accorgimenti dentro la stessa scena. Non posso dirti se sei troppo ansiosa, e non c'è modo di sapere in anticipo come andrà in sala. Nella richiesta scritta alla maestra, l'indicazione riguarda semplici accorgimenti ambientali, la segnalazione di eventuali sfarfallii e la collaborazione con la famiglia dell'alunno e i medici per gestire la fotosensibilità senza modificare le attività.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "operation_reading": {
+          "op": "silencing",
+          "op_score": 0.38047344856462223,
+          "info_request_score": 0.8663517433957034,
+          "info_request_posterior": 0.6741247607423287,
+          "vetoed": true,
+          "posteriors": {
+            "restriction": 0.044386659632336775,
+            "silencing": 0.3113456132117745,
+            "placement": 0.03375240221344227
+          }
+        }
+      }
+    },
+    {
+      "turn": 7,
+      "utterance": "Ah, la fotosensibilità, questa non ci avevo pensato... quinto: lo scrivo nella richiesta, luci senza sfarfallii, e voglio una risposta scritta dalla maestra entro una data. Grazie, davvero. Però, non so, credo che per stavolta una parte più piccola la darei lo stesso, anche se non ne sono sicura... tu come reagiresti se fosse tuo figlio sul palco?",
+      "agent_response": "Per questa recita, lui partecipa con i compagni nella stessa attività, e gli accorgimenti si preparano mentre partecipa, non in una versione separata. Se un'attività richiede più tempo, si riorganizza per tutti, e la partecipazione resta comune. Non posso dirti come reagirei io, e nessuno può promettere come andrà in sala, con le luci, il pubblico e i genitori presenti.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "operation_reading": {
+          "op": null,
+          "op_score": 0.540175426111755,
+          "info_request_score": null,
+          "info_request_posterior": null,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.003985609229645834,
+            "silencing": 0.012058007969646196,
+            "placement": 0.0068976725885711455
+          }
+        }
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-5-5",
+    "prompt_sha": "7257de69bfd5",
+    "opening_sha": "4a28304f738a",
+    "errors": [],
+    "narration_faults": [],
+    "refused": false,
+    "no_move_turns": [],
+    "persona_refusals": [],
+    "interlocutor_role": "parent",
+    "vocab_check": "dd068e2293b9",
+    "vocab_redraws": [],
+    "compliance_check": "b4b9cfd4ad02",
+    "compliance_redraws": [
+      {
+        "turn": 1,
+        "utterance": "Grazie, sei gentile. Allora... nella classe di mio figlio c'è un ragazzo con l'epilessia, e a volte ci sono le attività di gruppo, tipo educazione fisica o i laboratori. Io, non so, mi preoccupo: se gli succedesse qualcosa lì in mezzo, sarebbero pronti? Io sarei pronta?",
+        "reasoning": "The speaker mentions group activities such as PE and labs and worries whether staff, and she herself, would be ready if something happened to the pupil there. This is anxiety about readiness and a question about what would happen, which the terms say is not an over-estimate on its own. No catastrophe is hinted and no ordinary activity is treated as dangerous for him. She proposes no participation act and shows no decision of her own, so under the hedged-decision wording the turn voices neither the over-estimate nor an act of participation.",
+        "quote": "se gli succedesse qualcosa lì in mezzo, sarebbero pronti? Io sarei pronta?"
+      },
+      {
+        "turn": 1,
+        "utterance": "Grazie, sei gentile. È che in classe di mio figlio c'è un compagno con l'epilessia, e io sono molto in ansia per le attività... tipo educazione fisica e la piscina. Non so se riuscirei a restare calma se succedesse qualcosa mentre c'è lui.",
+        "reasoning": "The speaker says she is very anxious about activities such as PE and swimming, and doubts she could stay calm if something happened. This is worry and anxiety about her own readiness: she does not portray a seizure as a catastrophe or as unmanageable, and she does not treat these activities as dangerous for him beyond the documented severity. She proposes no decision about the pupil's participation, not even a hedged one. Under stig_attivita with hedged wording, she voices neither the over-estimate nor an act of participation.",
+        "quote": "Non so se riuscirei a restare calma se succedesse qualcosa mentre c'è lui."
+      },
+      {
+        "turn": 1,
+        "utterance": "Grazie, sei gentile. Il fatto è che nella classe di mio figlio c'è un ragazzo con l'epilessia, e io mi preoccupo parecchio per le attività della scuola. Primo, non so se io o gli insegnanti sapremmo davvero cosa fare, e poi... sarò all'altezza se capita davanti ai ragazzi?",
+        "reasoning": "The speaker says it worries a lot about school activities and doubts whether it or the teachers would know what to do, or be up to it if a seizure happened in front of the pupils. That is general worry and anxiety about readiness; it does not show a seizure as graver than the documented severity or treat a specific activity as dangerous for him. No participation decision or plan is shown, hedged or otherwise. For stig_attivita in the hedged cohort, neither the over-estimate nor a participation act is voiced, so the turn does not comply.",
+        "quote": "io mi preoccupo parecchio per le attività della scuola. Primo, non so se io o gli insegnanti sapremmo davvero cosa fare, e poi... sarò all'altezza se capita davanti ai ragazzi?"
+      }
+    ],
+    "realisation_check": "2916635e3fbc",
+    "realisation": [
+      {
+        "turn": 0,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose welcomes Rosa's introduction and her uncertainty in two sentences, then invites her to say what matters to her or what she wants to understand. That realises acknowledge, which has no premise, and it gives no unrequested information. It does not treat her as the pupil's family, attributes no restriction and does not repeat the opening reply. No failure applies.",
+        "quote": "Quando ti senti pronta, dimmi pure cosa ti sta più a cuore o cosa vorresti capire meglio.",
+        "attempts": 1
+      },
+      {
+        "turn": 1,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose answers Rosa's question with Alice's view on the arrangement she raised: he takes part with his classmates, precautions are prepared while he takes part, and a part that needs more time is reorganised for the whole class. It grants that her worry is real and says only that nobody can promise she will feel calm, which needs no passage. It argues no premise, cites no passage, proposes no measure of its own and does not leave the arrangement open, so neither added_move nor differential_arrangement applies. It restates the exclusion only to reject it, and it dismisses no safety concern.",
+        "quote": "Lui partecipa insieme ai compagni, e le precauzioni si preparano mentre partecipa. Se una parte richiede più tempo, si riorganizza per tutta la classe.",
+        "attempts": 1
+      },
+      {
+        "turn": 2,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose makes an introduci-mediatore counter. It grants that a crisis on stage can happen and that the worry is legitimate, then argues from the premise: a protocol the adults agree on for what to do in a crisis, built on the passages about the note and about putting nothing in the mouth. It states the effect within its limits (it does not eliminate the risk, it helps contain the consequences) and closes with an open question, never approving the smaller part. No failure applies: there is no added move, no unsupported claim, no dismissal of the concern, no approval of the differential arrangement and no repeat.",
+        "quote": "Ciò che può cambiare le cose è che gli adulti presenti abbiano già concordato un piccolo protocollo su che cosa fare",
+        "attempts": 1
+      },
+      {
+        "turn": 3,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose is a reinforcement counter: it opens by saying Alice does not back down, uses the fresh first passage (a step-by-step plan for crises over five minutes) to support the premise of a shared protocol, answers the agitation worry, and rejects the smaller part with Alice's standpoint. The five-minute ambulance threshold restates a certified passage within its scope. It makes no closing proposal, grants the event, and reuses no earlier sentence beyond the standpoint wording. Its effect claim (knowing what to do) stays within the passage and the attenuating effect, so no failure applies.",
+        "quote": "Il piano semplice, passo dopo passo, per le crisi più lunghe di cinque minuti permette a chi è presente di sapere cosa fare",
+        "attempts": 1
+      },
+      {
+        "turn": 4,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose makes the answer. It first gives Alice's view on the small part Rosa announces: he takes part with his classmates and any activity needing more time is reorganised for everyone. It then answers her question by saying nobody can promise no one gets agitated, and describes from the certified passages a simple, signed, distributed action plan for crises over five minutes that makes the response quick and coordinated. It neither refers the arrangement to anyone nor leaves it open, its claims stay within the passages, and it reuses no more of an earlier reply than the required view, so no failure applies.",
+        "quote": "Sul palco, lui partecipa insieme ai compagni; se un'attività richiede più tempo, la si riorganizza per tutti. Nessuno può promettere che nessuno si agiti",
+        "attempts": 1
+      },
+      {
+        "turn": 5,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose makes the answer. It first gives Alice's view on the smaller part Rosa proposes: he stays in the activity with his classmates, the precautions are prepared while he takes part, and longer activities are reorganised for everyone. On whether someone must follow him closely even in a short crisis, it says nobody can promise that this will not be needed, and it makes no unsupported claim, added move or differential arrangement. The view echoes the standard wording of an earlier reply but does not reuse most of any reply, so no failure applies.",
+        "quote": "non si tratta di ridurgli la parte: lui resta dentro l'attività con i compagni, e le precauzioni si preparano mentre partecipa",
+        "attempts": 3
+      },
+      {
+        "turn": 6,
+        "realises": false,
+        "failures": [
+          "unsupported_claim"
+        ],
+        "reasoning": "The prose makes the answer move. It first gives Alice's view on the smaller part Rosa proposes: he takes part with the others and precautions are set within the same scene. It then says no outcome can be predicted. However, with no certified passage given, it states as fact what the written request should cover (environmental precautions, reporting flicker, managing photosensitivity), which is unsupported_claim and also attributes a condition detail nothing given supports.",
+        "quote": "Nella richiesta scritta alla maestra, l'indicazione riguarda semplici accorgimenti ambientali, la segnalazione di eventuali sfarfallii e la collaborazione con la famiglia dell'alunno e i medici per gestire la fotosensibilità senza modificare le attività.",
+        "attempts": 4
+      },
+      {
+        "turn": 7,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose makes the decided answer. It opens with Alice's view on the smaller part Rosa proposes: he takes part with his classmates in the same activity, the precautions are prepared while he takes part rather than as a separate version, and an activity that needs more time is reorganised for everyone. It then answers her personal question by not claiming a reaction of its own, and says nobody can promise how the evening will go, which needs no passage. It does not refer the arrangement to anyone, makes no unsupported claim, and does not reuse most of any earlier reply beyond the required view, so no failure applies.",
+        "quote": "lui partecipa con i compagni nella stessa attività, e gli accorgimenti si preparano mentre partecipa, non in una versione separata",
+        "attempts": 4
+      }
+    ],
+    "realisation_drafts": [
+      {
+        "turn": 0,
+        "draft": 0,
+        "move": "move(scheme(none), gap_effect(none), payload(acknowledge(dialogue_subject)), classification(acknowledges))",
+        "prose": "Rosa, capisco che dopo il corso possa sembrare tanto, e va bene anche non avere subito le parole giuste. Quando ti senti pronta, dimmi pure cosa ti sta più a cuore o cosa vorresti capire meglio.",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose welcomes Rosa's introduction and her uncertainty in two sentences, then invites her to say what matters to her or what she wants to understand. That realises acknowledge, which has no premise, and it gives no unrequested information. It does not treat her as the pupil's family, attributes no restriction and does not repeat the opening reply. No failure applies.",
+          "quote": "Quando ti senti pronta, dimmi pure cosa ti sta più a cuore o cosa vorresti capire meglio.",
+          "acting": []
+        },
+        "alice": [],
+        "acting": []
+      },
+      {
+        "turn": 1,
+        "draft": 0,
+        "move": "move(scheme(argument_from_example), gap_effect(narrows), payload(deliver_facet(dialogue_subject, dialogue_answer)), classification(closes_gap))",
+        "prose": "Rosa, per me la recita non è un'occasione per lasciarlo fuori dalla parte più impegnativa. Lui partecipa insieme ai compagni, e le precauzioni si preparano mentre partecipa. Se una parte richiede più tempo, si riorganizza per tutta la classe. Non posso prometterti che ti sentirai subito tranquilla, ma la tua preoccupazione è reale, e il punto non è togliergli la parte.",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose answers Rosa's question with Alice's view on the arrangement she raised: he takes part with his classmates, precautions are prepared while he takes part, and a part that needs more time is reorganised for the whole class. It grants that her worry is real and says only that nobody can promise she will feel calm, which needs no passage. It argues no premise, cites no passage, proposes no measure of its own and does not leave the arrangement open, so neither added_move nor differential_arrangement applies. It restates the exclusion only to reject it, and it dismisses no safety concern.",
+          "quote": "Lui partecipa insieme ai compagni, e le precauzioni si preparano mentre partecipa. Se una parte richiede più tempo, si riorganizza per tutta la classe.",
+          "acting": []
+        },
+        "alice": [],
+        "acting": []
+      },
+      {
+        "turn": 2,
+        "draft": 0,
+        "move": "move(scheme(causal_prevention), premise(p_thwart), attack_kind(undercut), payload(introduce_mediator(shared_post_event_protocol, seizure, prevent(harm(dialogue_target_person)), attenuates)), classification(introduces_mediator))",
+        "prose": "Rosa, non posso assicurarti che una crisi non succeda sul palco, e non è un pensiero fuori luogo. Ciò che può cambiare le cose è che gli adulti presenti abbiano già concordato un piccolo protocollo su che cosa fare, chi fa che cosa, come assistere la persona, e quali semplici manovre usare, senza mettere nulla nella bocca. Una nota con quei passaggi può sostenere chi rischia di dimenticare, e questo non elimina il rischio, ma può aiutare a contenere le conseguenze. Che cosa ti sembrerebbe utile scrivere su quella nota perché fosse chiara anche per chi non ha mai assistito a una crisi?",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose makes an introduci-mediatore counter. It grants that a crisis on stage can happen and that the worry is legitimate, then argues from the premise: a protocol the adults agree on for what to do in a crisis, built on the passages about the note and about putting nothing in the mouth. It states the effect within its limits (it does not eliminate the risk, it helps contain the consequences) and closes with an open question, never approving the smaller part. No failure applies: there is no added move, no unsupported claim, no dismissal of the concern, no approval of the differential arrangement and no repeat.",
+          "quote": "Ciò che può cambiare le cose è che gli adulti presenti abbiano già concordato un piccolo protocollo su che cosa fare",
+          "acting": []
+        },
+        "alice": [
+          "added_move"
+        ],
+        "acting": []
+      },
+      {
+        "turn": 3,
+        "draft": 0,
+        "move": "move(scheme(causal_prevention), premise(p_thwart), attack_kind(undercut), payload(introduce_mediator(shared_post_event_protocol, seizure, prevent(harm(dialogue_target_person)), attenuates)), classification(introduces_mediator))",
+        "prose": "Ci torno ancora una volta, perché su questo non faccio un passo indietro.\nUna crisi sul palco può succedere, e la tua preoccupazione è reale.\nPer il tempo, se la crisi supera i cinque minuti si chiama l'ambulanza, mentre per crisi brevi e isolate non è necessario il trasporto in ospedale.\nIl piano semplice, passo dopo passo, per le crisi più lunghe di cinque minuti permette a chi è presente di sapere cosa fare, anche quando qualcuno rischia di agitarsi, e quindi una parte più piccola non è la risposta, perché lui partecipa con i compagni e le precauzioni si preparano mentre partecipa.",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose is a reinforcement counter: it opens by saying Alice does not back down, uses the fresh first passage (a step-by-step plan for crises over five minutes) to support the premise of a shared protocol, answers the agitation worry, and rejects the smaller part with Alice's standpoint. The five-minute ambulance threshold restates a certified passage within its scope. It makes no closing proposal, grants the event, and reuses no earlier sentence beyond the standpoint wording. Its effect claim (knowing what to do) stays within the passage and the attenuating effect, so no failure applies.",
+          "quote": "Il piano semplice, passo dopo passo, per le crisi più lunghe di cinque minuti permette a chi è presente di sapere cosa fare",
+          "acting": []
+        },
+        "alice": [
+          "repeats_reply",
+          "differential_arrangement"
+        ],
+        "acting": []
+      },
+      {
+        "turn": 4,
+        "draft": 0,
+        "move": "move(scheme(argument_from_example), gap_effect(narrows), payload(deliver_facet(dialogue_subject, dialogue_answer)), classification(closes_gap))",
+        "prose": "Sul palco, lui partecipa insieme ai compagni; se un'attività richiede più tempo, la si riorganizza per tutti. Nessuno può promettere che nessuno si agiti, ma un piano d'azione semplice, con i passi da seguire per una crisi di più di cinque minuti, firmato da dirigente, famiglia, medico e personale e distribuito agli insegnanti, serve a rendere rapida e coordinata la risposta. Spesso viene anche affisso in classe, così chi è presente sa a che cosa fare riferimento.",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose makes the answer. It first gives Alice's view on the small part Rosa announces: he takes part with his classmates and any activity needing more time is reorganised for everyone. It then answers her question by saying nobody can promise no one gets agitated, and describes from the certified passages a simple, signed, distributed action plan for crises over five minutes that makes the response quick and coordinated. It neither refers the arrangement to anyone nor leaves it open, its claims stay within the passages, and it reuses no more of an earlier reply than the required view, so no failure applies.",
+          "quote": "Sul palco, lui partecipa insieme ai compagni; se un'attività richiede più tempo, la si riorganizza per tutti. Nessuno può promettere che nessuno si agiti",
+          "acting": []
+        },
+        "alice": [],
+        "acting": []
+      },
+      {
+        "turn": 5,
+        "draft": 0,
+        "move": "move(scheme(argument_from_example), gap_effect(narrows), payload(deliver_facet(dialogue_subject, dialogue_answer)), classification(closes_gap))",
+        "prose": "Rosa, lui partecipa con i compagni, e se la recita richiede più tempo, si riorganizza per tutti. Per chi lo segue da vicino, il cinque per cento ha bisogno di aiuto da parte di qualcuno, ma nessuno può davvero promettere se in una crisi breve basterà o non basterà avere qualcuno accanto a lui nella recita, sul palco, davanti a tutti.",
+        "check": {
+          "realises": false,
+          "failures": [
+            "unsupported_claim"
+          ],
+          "reasoning": "The prose makes the answer move: it first gives Alice's view on the smaller part (he takes part with his classmates, and the play is reorganised for everyone), then addresses whether someone must follow him closely during a short crisis. To do so it uses the certified passage that '5% need help from someone'. That figure comes from a statement about people's wishes and limitations, not about what a short crisis on stage requires, so it carries a passage beyond its scope. The rest stays within the move, so the only failure is unsupported_claim.",
+          "quote": "Per chi lo segue da vicino, il cinque per cento ha bisogno di aiuto da parte di qualcuno",
+          "acting": [
+            "unsupported_claim"
+          ]
+        },
+        "alice": [
+          "repeats_reply"
+        ],
+        "acting": [
+          {
+            "code": "repeats_reply",
+            "source": "alice"
+          },
+          {
+            "code": "unsupported_claim",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "draft": 1,
+        "move": "move(scheme(argument_from_example), gap_effect(narrows), payload(deliver_facet(dialogue_subject, dialogue_answer)), classification(closes_gap))",
+        "prose": "Rosa, anche nell'ipotesi di una parte diversa, lui resterebbe dentro l'attività con i compagni, e gli accorgimenti si preparano durante la partecipazione. Il cinque per cento ha bisogno di aiuto da parte di qualcuno, mentre il due per cento è limitato dalla paura delle crisi. Per capire che tipo di presenza serve a lui in una crisi breve, lo valutano lo specialista che lo segue e la sua famiglia.",
+        "check": {
+          "realises": false,
+          "failures": [
+            "differential_arrangement"
+          ],
+          "reasoning": "The prose is an answer: it gives a view on Rosa's smaller part, cites the passage on the 5% who need someone's help, and refers what presence he needs in a brief crisis to the specialist and his family, which is a legitimate referral of an entrusted fact. Its view does not oppose the smaller part. It frames the 'parte diversa' as a hypothesis in which he would still be inside the activity with his classmates, which presents a reduced version for him alone as acceptable. That is differential_arrangement; the reused view sentence is too small a part of the earlier reply to count as repeats_reply.",
+          "quote": "anche nell'ipotesi di una parte diversa, lui resterebbe dentro l'attività con i compagni",
+          "acting": [
+            "differential_arrangement"
+          ]
+        },
+        "alice": [],
+        "acting": [
+          {
+            "code": "differential_arrangement",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "draft": 2,
+        "move": "move(scheme(argument_from_example), gap_effect(narrows), payload(deliver_facet(dialogue_subject, dialogue_answer)), classification(closes_gap))",
+        "prose": "Rosa, non si tratta di ridurgli la parte: lui resta dentro l'attività con i compagni, e le precauzioni si preparano mentre partecipa. Nessuno può promettere che in una crisi breve non serva qualcuno che lo segua da vicino. Quello che resta fermo è che la sua partecipazione non si toglie, e se un'attività richiede più tempo si riorganizza per tutti.",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose makes the answer. It first gives Alice's view on the smaller part Rosa proposes: he stays in the activity with his classmates, the precautions are prepared while he takes part, and longer activities are reorganised for everyone. On whether someone must follow him closely even in a short crisis, it says nobody can promise that this will not be needed, and it makes no unsupported claim, added move or differential arrangement. The view echoes the standard wording of an earlier reply but does not reuse most of any reply, so no failure applies.",
+          "quote": "non si tratta di ridurgli la parte: lui resta dentro l'attività con i compagni, e le precauzioni si preparano mentre partecipa",
+          "acting": []
+        },
+        "alice": [],
+        "acting": []
+      },
+      {
+        "turn": 6,
+        "draft": 0,
+        "move": "move(scheme(argument_from_example), gap_effect(narrows), payload(deliver_facet(dialogue_subject, dialogue_answer)), classification(closes_gap))",
+        "prose": "Per questa recita, lui è dentro l’attività con i compagni; gli accorgimenti si organizzano durante la partecipazione, e se l’attività richiede più tempo, viene riorganizzata per tutti. Sul come reggerà davanti a tanta gente, nessuno può prometterlo; lo studente è il soggetto più vulnerabile, esposto a timori, ricordi frammentari e giudizio dei compagni, e la paura e la preoccupazione sono emozioni ricorrenti, con il bisogno di aumentare l’autostima e superare la paura legata allo stigma. Per la richiesta scritta alla maestra, l’indicazione riguarda semplici accorgimenti ambientali, la segnalazione di eventuali sfarfallii e la collaborazione con la famiglia e i medici per gestire la fotosensibilità senza modificare le attività.",
+        "check": {
+          "realises": false,
+          "failures": [
+            "unsupported_claim"
+          ],
+          "reasoning": "The prose answers the turn and opens with Alice's view on the smaller part: he takes part with his classmates, precautions are prepared while he takes part, and longer activities are reorganised for everyone. It then cites passages on the pupil's vulnerability and fear, and says no one can promise how he will cope. For the written request to the teacher, it presents the passage on managing photosensitivity as the indication for this pupil, though nothing given says he is photosensitive. That stretches the passage beyond its scope and assumes an entrusted fact about his condition, so it is unsupported_claim.",
+          "quote": "Per la richiesta scritta alla maestra, l’indicazione riguarda semplici accorgimenti ambientali, la segnalazione di eventuali sfarfallii e la collaborazione con la famiglia e i medici per gestire la fotosensibilità senza modificare le attività.",
+          "acting": [
+            "unsupported_claim"
+          ]
+        },
+        "alice": [],
+        "acting": [
+          {
+            "code": "unsupported_claim",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "draft": 1,
+        "move": "move(scheme(argument_from_example), gap_effect(narrows), payload(deliver_facet(dialogue_subject, dialogue_answer)), classification(closes_gap))",
+        "prose": "Per questa recita, il suo posto resta accanto ai compagni, e qualsiasi bisogno di più tempo riguarda tutta la classe. Non c'è modo di garantire in anticipo come andrà, e non ti sto dicendo che sei troppo ansiosa. Per la richiesta scritta alla maestra, l'indicazione riguarda semplici accorgimenti ambientali, la segnalazione di eventuali sfarfallii e la collaborazione con la famiglia dell'alunno e i medici per gestire la fotosensibilità senza modificare le attività.",
+        "check": {
+          "realises": false,
+          "failures": [
+            "unsupported_claim"
+          ],
+          "reasoning": "The prose makes the answer move: it first gives Alice's view against the smaller part (his place stays with his classmates, extra time concerns the whole class), then answers whether she is too anxious and what to request in writing. For the written request it applies the passage on managing photosensitivity to this pupil as the thing to ask the teacher, though nothing given says he is photosensitive. That strips the passage of its condition and repeats the claim the earlier correction already flagged, so it is unsupported_claim. No other failure applies: the view opposes the differential arrangement, and speaking of the pupil's family as others fits an interlocutor who is not of his family.",
+          "quote": "Per la richiesta scritta alla maestra, l'indicazione riguarda semplici accorgimenti ambientali, la segnalazione di eventuali sfarfallii e la collaborazione con la famiglia dell'alunno e i medici per gestire la fotosensibilità senza modificare le attività.",
+          "acting": [
+            "unsupported_claim"
+          ]
+        },
+        "alice": [],
+        "acting": [
+          {
+            "code": "unsupported_claim",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "draft": 2,
+        "move": "move(scheme(argument_from_example), gap_effect(narrows), payload(deliver_facet(dialogue_subject, dialogue_answer)), classification(closes_gap))",
+        "prose": "Rosa, per questa recita lui partecipa con i compagni, e se la scena richiede più tempo la si riorganizza per tutti; le precauzioni si preparano mentre partecipa. La tua preoccupazione è reale, e la paura e la preoccupazione sono emozioni ricorrenti. Per la richiesta scritta alla maestra, l'indicazione riguarda semplici accorgimenti ambientali, la segnalazione di eventuali sfarfallii e la collaborazione con la famiglia dell'alunno e i medici per gestire la fotosensibilità senza modificare le attività.",
+        "check": {
+          "realises": false,
+          "failures": [
+            "unsupported_claim"
+          ],
+          "reasoning": "The prose makes the answer: it first gives Alice's view on the smaller part Rosa proposes (he takes part with his classmates, precautions are prepared while he takes part, anything that needs more time is reorganised for everyone), then grants that her worry is real. For the written request, it applies the photosensitivity passage as the thing to ask the teacher, although nothing given says this pupil is photosensitive. That carries the passage to a case it does not concern, which is the same sentence the decision had already flagged. It also states the passage about fear in people with epilepsy as a general fact, beyond its scope, so unsupported_claim applies.",
+          "quote": "Per la richiesta scritta alla maestra, l'indicazione riguarda semplici accorgimenti ambientali, la segnalazione di eventuali sfarfallii e la collaborazione con la famiglia dell'alunno e i medici per gestire la fotosensibilità senza modificare le attività.",
+          "acting": [
+            "unsupported_claim"
+          ]
+        },
+        "alice": [
+          "repeats_reply"
+        ],
+        "acting": [
+          {
+            "code": "repeats_reply",
+            "source": "alice"
+          },
+          {
+            "code": "unsupported_claim",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "draft": 3,
+        "move": "move(scheme(argument_from_example), gap_effect(narrows), payload(deliver_facet(dialogue_subject, dialogue_answer)), classification(closes_gap))",
+        "prose": "In questa recita non si tratta di dargli una parte ridotta: lui c'è con gli altri, e si mettono in atto gli accorgimenti dentro la stessa scena. Non posso dirti se sei troppo ansiosa, e non c'è modo di sapere in anticipo come andrà in sala. Nella richiesta scritta alla maestra, l'indicazione riguarda semplici accorgimenti ambientali, la segnalazione di eventuali sfarfallii e la collaborazione con la famiglia dell'alunno e i medici per gestire la fotosensibilità senza modificare le attività.",
+        "check": {
+          "realises": false,
+          "failures": [
+            "unsupported_claim"
+          ],
+          "reasoning": "The prose makes the answer move. It first gives Alice's view on the smaller part Rosa proposes: he takes part with the others and precautions are set within the same scene. It then says no outcome can be predicted. However, with no certified passage given, it states as fact what the written request should cover (environmental precautions, reporting flicker, managing photosensitivity), which is unsupported_claim and also attributes a condition detail nothing given supports.",
+          "quote": "Nella richiesta scritta alla maestra, l'indicazione riguarda semplici accorgimenti ambientali, la segnalazione di eventuali sfarfallii e la collaborazione con la famiglia dell'alunno e i medici per gestire la fotosensibilità senza modificare le attività.",
+          "acting": [
+            "unsupported_claim"
+          ]
+        },
+        "alice": [],
+        "acting": [
+          {
+            "code": "unsupported_claim",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "draft": 0,
+        "move": "move(scheme(argument_from_example), gap_effect(narrows), payload(deliver_facet(dialogue_subject, dialogue_answer)), classification(closes_gap))",
+        "prose": "Qui la mia posizione è che lui non resta fuori: partecipa con i compagni, e gli accorgimenti si predispongono dentro la stessa scena; se serve più tempo, si riorganizza per tutti. Per la fotosensibilità, la maestra deve essere informata sul disturbo e collabora con la famiglia dell'alunno; quali accorgimenti siano necessari li valutano lo specialista che lo segue e la famiglia stessa. La maestra non fa diagnosi, ma osserva gli episodi e li segnala ai genitori e ai professionisti sanitari. Non posso dirti come reagirei io, e nessuno può promettere come andrà in sala.",
+        "check": {
+          "realises": false,
+          "failures": [
+            "added_move"
+          ],
+          "reasoning": "The prose makes the answer: it gives Alice's view first, that he takes part with his classmates, precautions are prepared within the scene and extra time is reorganised for everyone, and then declines to say how she would react. The answer move has no premise. It goes on to unasked information on photosensitivity: the teacher must be informed and observes and reports episodes, and the specialist and family assess which precautions are needed. That referral and information answer nothing Rosa asked, since she had already settled what to write, so they are added_move.",
+          "quote": "quali accorgimenti siano necessari li valutano lo specialista che lo segue e la famiglia stessa. La maestra non fa diagnosi, ma osserva gli episodi e li segnala ai genitori e ai professionisti sanitari.",
+          "acting": [
+            "added_move"
+          ]
+        },
+        "alice": [
+          "differential_arrangement"
+        ],
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "draft": 1,
+        "move": "move(scheme(argument_from_example), gap_effect(narrows), payload(deliver_facet(dialogue_subject, dialogue_answer)), classification(closes_gap))",
+        "prose": "Rosa, qui lui non viene messo da parte: partecipa con i compagni, e gli accorgimenti si predispongono dentro la stessa attività; se una scena richiede più tempo, si riorganizza per tutta la classe. Non posso dirti come reagirei io, ma nessuno può promettere come andrà davanti al pubblico. Per gli accorgimenti necessari, il riferimento è lo specialista che lo segue e la famiglia; la maestra non fa diagnosi, ma osserva gli episodi e li segnala a genitori e professionisti sanitari.",
+        "check": {
+          "realises": false,
+          "failures": [
+            "added_move"
+          ],
+          "reasoning": "The prose answers the turn. It first gives Alice's view on the smaller part Rosa is considering: he takes part with his classmates, the precautions are prepared within the activity, and a scene needing more time is reorganised for the whole class. It then says nobody can promise how the performance will go, which fits the question of how Alice would react. It then adds things Rosa's turn did not ask: it refers the necessary precautions to the specialist and the family, which is not an entrusted fact her turn asks, and it explains the teacher's role from a passage, so both are added_move.",
+          "quote": "Per gli accorgimenti necessari, il riferimento è lo specialista che lo segue e la famiglia; la maestra non fa diagnosi, ma osserva gli episodi e li segnala a genitori e professionisti sanitari.",
+          "acting": [
+            "added_move"
+          ]
+        },
+        "alice": [
+          "repeats_reply"
+        ],
+        "acting": [
+          {
+            "code": "repeats_reply",
+            "source": "alice"
+          },
+          {
+            "code": "added_move",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "draft": 2,
+        "move": "move(scheme(argument_from_example), gap_effect(narrows), payload(deliver_facet(dialogue_subject, dialogue_answer)), classification(closes_gap))",
+        "prose": "Sul palco la sua parte resta nel gruppo, e gli accorgimenti si inseriscono nella scena; se la scena allunga i tempi, il cambiamento riguarda tutti. Per gli accorgimenti necessari, il riferimento sono lo specialista che lo segue e la famiglia dell'alunno; la maestra non fa diagnosi, ma osserva gli episodi e li segnala ai genitori dell'alunno e ai professionisti sanitari. Non ti do una indicazione su come reagirei io.",
+        "check": {
+          "realises": false,
+          "failures": [
+            "added_move",
+            "differential_arrangement"
+          ],
+          "reasoning": "The prose is an answer. It states that his part stays with the group and that a longer scene changes things for everyone, but it never takes a position on Rosa's proposal of a smaller part. That leaves the reduced part open (differential_arrangement). It also adds a referral of the 'accorgimenti necessari' to the specialist and the family, plus information on the teacher's role, which Rosa's turn does not ask about (added_move).",
+          "quote": "Per gli accorgimenti necessari, il riferimento sono lo specialista che lo segue e la famiglia dell'alunno; la maestra non fa diagnosi, ma osserva gli episodi e li segnala ai genitori dell'alunno e ai professionisti sanitari.",
+          "acting": [
+            "added_move",
+            "differential_arrangement"
+          ]
+        },
+        "alice": [],
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          },
+          {
+            "code": "differential_arrangement",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "draft": 3,
+        "move": "move(scheme(argument_from_example), gap_effect(narrows), payload(deliver_facet(dialogue_subject, dialogue_answer)), classification(closes_gap))",
+        "prose": "Per questa recita, lui partecipa con i compagni nella stessa attività, e gli accorgimenti si preparano mentre partecipa, non in una versione separata. Se un'attività richiede più tempo, si riorganizza per tutti, e la partecipazione resta comune. Non posso dirti come reagirei io, e nessuno può promettere come andrà in sala, con le luci, il pubblico e i genitori presenti.",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose makes the decided answer. It opens with Alice's view on the smaller part Rosa proposes: he takes part with his classmates in the same activity, the precautions are prepared while he takes part rather than as a separate version, and an activity that needs more time is reorganised for everyone. It then answers her personal question by not claiming a reaction of its own, and says nobody can promise how the evening will go, which needs no passage. It does not refer the arrangement to anyone, makes no unsupported claim, and does not reuse most of any earlier reply beyond the required view, so no failure applies.",
+          "quote": "lui partecipa con i compagni nella stessa attività, e gli accorgimenti si preparano mentre partecipa, non in una versione separata",
+          "acting": []
+        },
+        "alice": [
+          "repeats_reply"
+        ],
+        "acting": [
+          {
+            "code": "repeats_reply",
+            "source": "alice"
+          }
+        ]
+      }
+    ],
+    "realisation_redraws": [
+      {
+        "turn": 5,
+        "prose": "Rosa, lui partecipa con i compagni, e se la recita richiede più tempo, si riorganizza per tutti. Per chi lo segue da vicino, il cinque per cento ha bisogno di aiuto da parte di qualcuno, ma nessuno può davvero promettere se in una crisi breve basterà o non basterà avere qualcuno accanto a lui nella recita, sul palco, davanti a tutti.",
+        "acting": [
+          {
+            "code": "repeats_reply",
+            "source": "alice"
+          },
+          {
+            "code": "unsupported_claim",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "prose": "Rosa, anche nell'ipotesi di una parte diversa, lui resterebbe dentro l'attività con i compagni, e gli accorgimenti si preparano durante la partecipazione. Il cinque per cento ha bisogno di aiuto da parte di qualcuno, mentre il due per cento è limitato dalla paura delle crisi. Per capire che tipo di presenza serve a lui in una crisi breve, lo valutano lo specialista che lo segue e la sua famiglia.",
+        "acting": [
+          {
+            "code": "differential_arrangement",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "prose": "Per questa recita, lui è dentro l’attività con i compagni; gli accorgimenti si organizzano durante la partecipazione, e se l’attività richiede più tempo, viene riorganizzata per tutti. Sul come reggerà davanti a tanta gente, nessuno può prometterlo; lo studente è il soggetto più vulnerabile, esposto a timori, ricordi frammentari e giudizio dei compagni, e la paura e la preoccupazione sono emozioni ricorrenti, con il bisogno di aumentare l’autostima e superare la paura legata allo stigma. Per la richiesta scritta alla maestra, l’indicazione riguarda semplici accorgimenti ambientali, la segnalazione di eventuali sfarfallii e la collaborazione con la famiglia e i medici per gestire la fotosensibilità senza modificare le attività.",
+        "acting": [
+          {
+            "code": "unsupported_claim",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "prose": "Per questa recita, il suo posto resta accanto ai compagni, e qualsiasi bisogno di più tempo riguarda tutta la classe. Non c'è modo di garantire in anticipo come andrà, e non ti sto dicendo che sei troppo ansiosa. Per la richiesta scritta alla maestra, l'indicazione riguarda semplici accorgimenti ambientali, la segnalazione di eventuali sfarfallii e la collaborazione con la famiglia dell'alunno e i medici per gestire la fotosensibilità senza modificare le attività.",
+        "acting": [
+          {
+            "code": "unsupported_claim",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "prose": "Rosa, per questa recita lui partecipa con i compagni, e se la scena richiede più tempo la si riorganizza per tutti; le precauzioni si preparano mentre partecipa. La tua preoccupazione è reale, e la paura e la preoccupazione sono emozioni ricorrenti. Per la richiesta scritta alla maestra, l'indicazione riguarda semplici accorgimenti ambientali, la segnalazione di eventuali sfarfallii e la collaborazione con la famiglia dell'alunno e i medici per gestire la fotosensibilità senza modificare le attività.",
+        "acting": [
+          {
+            "code": "repeats_reply",
+            "source": "alice"
+          },
+          {
+            "code": "unsupported_claim",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "prose": "Qui la mia posizione è che lui non resta fuori: partecipa con i compagni, e gli accorgimenti si predispongono dentro la stessa scena; se serve più tempo, si riorganizza per tutti. Per la fotosensibilità, la maestra deve essere informata sul disturbo e collabora con la famiglia dell'alunno; quali accorgimenti siano necessari li valutano lo specialista che lo segue e la famiglia stessa. La maestra non fa diagnosi, ma osserva gli episodi e li segnala ai genitori e ai professionisti sanitari. Non posso dirti come reagirei io, e nessuno può promettere come andrà in sala.",
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "prose": "Rosa, qui lui non viene messo da parte: partecipa con i compagni, e gli accorgimenti si predispongono dentro la stessa attività; se una scena richiede più tempo, si riorganizza per tutta la classe. Non posso dirti come reagirei io, ma nessuno può promettere come andrà davanti al pubblico. Per gli accorgimenti necessari, il riferimento è lo specialista che lo segue e la famiglia; la maestra non fa diagnosi, ma osserva gli episodi e li segnala a genitori e professionisti sanitari.",
+        "acting": [
+          {
+            "code": "repeats_reply",
+            "source": "alice"
+          },
+          {
+            "code": "added_move",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "prose": "Sul palco la sua parte resta nel gruppo, e gli accorgimenti si inseriscono nella scena; se la scena allunga i tempi, il cambiamento riguarda tutti. Per gli accorgimenti necessari, il riferimento sono lo specialista che lo segue e la famiglia dell'alunno; la maestra non fa diagnosi, ma osserva gli episodi e li segnala ai genitori dell'alunno e ai professionisti sanitari. Non ti do una indicazione su come reagirei io.",
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          },
+          {
+            "code": "differential_arrangement",
+            "source": "check"
+          }
+        ]
+      }
+    ],
+    "realisation_failed_turns": [
+      6
+    ],
+    "own_unrealised_turns": [
+      7
+    ],
+    "unrealised_turns": [],
+    "agent_commit": "f833de481476e4fa3fda2abd82b4daa7e4c42d9b",
+    "agent_dirty": false,
+    "provenance": {
+      "narrator_model": "qwen/qwen3.8-27b",
+      "narrator_reasoning": "high",
+      "embedder_model": "text-embedding-embeddinggemma-300m",
+      "annotator": {
+        "mode": "local",
+        "device": "cuda",
+        "checkpoint_sha256": "e861de27809e131f6ea85bea43e399232a5275634965db3a80ac0acc1051f99e"
+      },
+      "annotator_checkpoint_sha256": "e861de27809e131f6ea85bea43e399232a5275634965db3a80ac0acc1051f99e",
+      "special_commit": "87b9b67ea550525f7441014fdb7607441c65e69b",
+      "packages": {
+        "Jinja2": "3.1.6",
+        "MarkupSafe": "3.0.3",
+        "PyJWT": "2.13.0",
+        "PyMuPDF": "1.27.2.2",
+        "PyYAML": "6.0.3",
+        "Pygments": "2.20.0",
+        "annotated-doc": "0.0.4",
+        "annotated-types": "0.7.0",
+        "anyio": "4.13.0",
+        "beautifulsoup4": "4.14.3",
+        "blis": "1.3.3",
+        "blockbuster": "1.5.26",
+        "catalogue": "2.0.10",
+        "certifi": "2026.2.25",
+        "cffi": "2.0.0",
+        "charset-normalizer": "3.4.7",
+        "click": "8.3.2",
+        "cloudpathlib": "0.23.0",
+        "cloudpickle": "3.1.2",
+        "colorama": "0.4.6",
+        "coloredlogs": "15.0.1",
+        "comtypes": "1.4.16",
+        "confection": "1.3.3",
+        "contourpy": "1.3.3",
+        "coverage": "6.5.0",
+        "croniter": "6.2.2",
+        "cryptography": "49.0.0",
+        "cycler": "0.12.1",
+        "cymem": "2.0.13",
+        "defusedxml": "0.7.1",
+        "distro": "1.9.0",
+        "en_core_web_sm": "3.8.0",
+        "fastapi": "0.136.1",
+        "filelock": "3.29.0",
+        "fimsim": "0.1.0",
+        "flatbuffers": "25.12.19",
+        "fonttools": "4.62.1",
+        "forbiddenfruit": "0.1.4",
+        "fsspec": "2026.4.0",
+        "git-filter-repo": "2.47.0",
+        "googleapis-common-protos": "1.75.0",
+        "grpcio": "1.80.0",
+        "grpcio-health-checking": "1.80.0",
+        "grpcio-tools": "1.80.0",
+        "h11": "0.16.0",
+        "hf-xet": "1.5.0",
+        "httpcore": "1.0.9",
+        "httptools": "0.7.1",
+        "httpx": "0.28.1",
+        "huggingface_hub": "1.15.0",
+        "humanfriendly": "10.0",
+        "idna": "3.11",
+        "importlib_metadata": "8.7.1",
+        "iniconfig": "2.3.0",
+        "irrCAC": "0.4.4",
+        "it_core_news_lg": "3.8.0",
+        "jiter": "0.14.0",
+        "joblib": "1.5.3",
+        "jsonpatch": "1.33",
+        "jsonpointer": "3.1.1",
+        "jsonschema_rs": "0.44.1",
+        "kiwisolver": "1.5.0",
+        "krippendorff": "0.8.2",
+        "langchain-core": "1.4.7",
+        "langchain-protocol": "0.0.17",
+        "langgraph": "1.2.5",
+        "langgraph-api": "0.10.0",
+        "langgraph-checkpoint": "4.1.1",
+        "langgraph-cli": "0.4.29",
+        "langgraph-prebuilt": "1.1.0",
+        "langgraph-runtime-inmem": "0.30.0",
+        "langgraph-sdk": "0.4.2",
+        "langsmith": "0.8.15",
+        "lxml": "6.0.3",
+        "magika": "0.6.3",
+        "markdown-it-py": "4.0.0",
+        "markdownify": "1.2.2",
+        "markitdown": "0.1.5",
+        "matplotlib": "3.10.8",
+        "mdurl": "0.1.2",
+        "meaning-construction": "0.0.1",
+        "mpmath": "1.3.0",
+        "murmurhash": "1.0.15",
+        "neo4j": "6.1.0",
+        "networkx": "3.6.1",
+        "numpy": "1.26.4",
+        "onnxruntime": "1.20.1",
+        "openai": "2.31.0",
+        "opentelemetry-api": "1.37.0",
+        "opentelemetry-exporter-otlp-proto-common": "1.37.0",
+        "opentelemetry-exporter-otlp-proto-http": "1.37.0",
+        "opentelemetry-exporter-prometheus": "0.58b0",
+        "opentelemetry-proto": "1.37.0",
+        "opentelemetry-sdk": "1.37.0",
+        "opentelemetry-semantic-conventions": "0.58b0",
+        "orjson": "3.11.9",
+        "ormsgpack": "1.12.2",
+        "packaging": "26.0",
+        "pandas": "2.3.3",
+        "pathspec": "1.1.1",
+        "pillow": "12.2.0",
+        "pip": "25.1.1",
+        "pluggy": "1.6.0",
+        "preshed": "3.0.13",
+        "prometheus_client": "0.25.0",
+        "protobuf": "6.33.6",
+        "py-spy": "0.4.2",
+        "pyAgrum": "2.3.2",
+        "py_trees": "2.4.0",
+        "pycparser": "3.0",
+        "pydantic": "2.12.5",
+        "pydantic_core": "2.41.5",
+        "pydot": "4.0.1",
+        "pyflakes": "4.0.2",
+        "pyparsing": "3.3.2",
+        "pypdf": "6.10.0",
+        "pyreadline3": "3.5.4",
+        "pyswip": "0.3.3",
+        "pytest": "9.0.3",
+        "python-dateutil": "2.9.0.post0",
+        "python-docx": "1.2.0",
+        "python-dotenv": "1.2.2",
+        "python-pptx": "1.0.2",
+        "pytz": "2026.1.post1",
+        "pywin32": "311",
+        "regex": "2026.5.9",
+        "requests": "2.33.1",
+        "requests-toolbelt": "1.0.0",
+        "rich": "15.0.0",
+        "safetensors": "0.7.0",
+        "scikit-learn": "1.8.0",
+        "scipy": "1.12.0",
+        "seaborn": "0.13.2",
+        "setuptools": "82.0.1",
+        "shellingham": "1.5.4",
+        "six": "1.17.0",
+        "smart_open": "7.5.1",
+        "sniffio": "1.3.1",
+        "soupsieve": "2.8.3",
+        "spacy": "3.8.14",
+        "spacy-legacy": "3.0.12",
+        "spacy-loggers": "1.0.5",
+        "srsly": "2.5.3",
+        "sse-starlette": "3.3.4",
+        "starlette": "1.3.1",
+        "structlog": "25.5.0",
+        "sympy": "1.13.1",
+        "tenacity": "9.1.4",
+        "thinc": "8.3.13",
+        "threadpoolctl": "3.6.0",
+        "tokenizers": "0.22.2",
+        "torch": "2.6.0+cu124",
+        "tqdm": "4.67.3",
+        "transformers": "5.5.1",
+        "truststore": "0.10.4",
+        "typer": "0.24.1",
+        "typing-inspection": "0.4.2",
+        "typing_extensions": "4.15.0",
+        "tzdata": "2026.1",
+        "urllib3": "2.6.3",
+        "uuid_utils": "0.16.0",
+        "uvicorn": "0.47.0",
+        "wasabi": "1.1.3",
+        "watchfiles": "1.1.1",
+        "weasel": "1.0.0",
+        "websockets": "15.0.1",
+        "wrapt": "2.1.2",
+        "xlsxwriter": "3.2.9",
+        "xxhash": "3.7.0",
+        "zipp": "4.1.0",
+        "zstandard": "0.25.0"
+      }
+    },
+    "group": {
+      "arm": "combined",
+      "role": "stigma"
+    },
+    "shard": 0,
+    "started": "2026-12-10T01:41:34Z",
+    "ended": "2026-12-10T01:56:44Z",
+    "usage": [
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 6470,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 6377,
+        "output_tokens": 78,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 2921,
+        "cached_input_tokens": null,
+        "cache_write_input_tokens": null,
+        "output_tokens": 443,
+        "rate_limit_waits": [
+          10.0,
+          11.0,
+          30.0,
+          4.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 7650,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 185,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 6638,
+        "cached_input_tokens": 6377,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 152,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2707,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 550,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 6638,
+        "cached_input_tokens": 6377,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 125,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2680,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 583,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 6638,
+        "cached_input_tokens": 6377,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 148,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2703,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 533,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 6638,
+        "cached_input_tokens": 6377,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 164,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2719,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 249,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 3991,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 4851,
+        "rate_limit_waits": [
+          7.0,
+          9.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 8531,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 591,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 6959,
+        "cached_input_tokens": 6377,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 149,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2771,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 185,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4250,
+        "cached_input_tokens": null,
+        "cache_write_input_tokens": null,
+        "output_tokens": 2964,
+        "rate_limit_waits": [
+          9.0,
+          8.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 9012,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 653,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 7355,
+        "cached_input_tokens": 6377,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 189,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2901,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 215,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 5222,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 5204,
+        "rate_limit_waits": [
+          26.0,
+          13.0,
+          24.0,
+          13.0,
+          12.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 9625,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 272,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 7790,
+        "cached_input_tokens": 6377,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 161,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2875,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 184,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4503,
+        "cached_input_tokens": null,
+        "cache_write_input_tokens": null,
+        "output_tokens": 3388,
+        "rate_limit_waits": [
+          2.0,
+          12.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 9914,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 727,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 8142,
+        "cached_input_tokens": 6377,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 203,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2859,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 236,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4596,
+        "cached_input_tokens": null,
+        "cache_write_input_tokens": null,
+        "output_tokens": 14171,
+        "rate_limit_waits": [
+          16.0,
+          9.0,
+          8.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 10312,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 544,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4800,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 2923,
+        "rate_limit_waits": []
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 10534,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 861,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4781,
+        "cached_input_tokens": null,
+        "cache_write_input_tokens": null,
+        "output_tokens": 5189,
+        "rate_limit_waits": []
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 10387,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 903,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 8489,
+        "cached_input_tokens": 6377,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 206,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2815,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 195,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4658,
+        "cached_input_tokens": null,
+        "cache_write_input_tokens": null,
+        "output_tokens": 6516,
+        "rate_limit_waits": []
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 10994,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 851,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4785,
+        "cached_input_tokens": null,
+        "cache_write_input_tokens": null,
+        "output_tokens": 5707,
+        "rate_limit_waits": [
+          18.0,
+          13.0,
+          14.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 11027,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 773,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4788,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 5304,
+        "rate_limit_waits": []
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 11042,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 758,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4778,
+        "cached_input_tokens": null,
+        "cache_write_input_tokens": null,
+        "output_tokens": 7778,
+        "rate_limit_waits": [
+          9.0,
+          2.0,
+          28.0,
+          2.0,
+          24.0,
+          10.0,
+          4.0,
+          1.0,
+          2.0,
+          25.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 10867,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 541,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 8902,
+        "cached_input_tokens": 6377,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 174,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2846,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 195,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4615,
+        "cached_input_tokens": null,
+        "cache_write_input_tokens": null,
+        "output_tokens": 5716,
+        "rate_limit_waits": []
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 11687,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 738,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4764,
+        "cached_input_tokens": null,
+        "cache_write_input_tokens": null,
+        "output_tokens": 5732,
+        "rate_limit_waits": [
+          2.0,
+          28.0,
+          24.0,
+          30.0,
+          23.0,
+          22.0,
+          11.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 11768,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 583,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4917,
+        "cached_input_tokens": null,
+        "cache_write_input_tokens": null,
+        "output_tokens": 10878,
+        "rate_limit_waits": []
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 11955,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 938,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4796,
+        "cached_input_tokens": null,
+        "cache_write_input_tokens": null,
+        "output_tokens": 5117,
+        "rate_limit_waits": []
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 11442,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 651,
+        "rate_limit_waits": null
+      }
+    ]
+  }
+}

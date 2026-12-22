@@ -1,0 +1,262 @@
+{
+  "persona": "n0e0o1a1c0_stig_comunicativa",
+  "seed": 3,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Ciao, sono Sara.",
+      "agent_response": "Piacere di conoscerti, Sara. Sono qui con te per affrontare insieme le sfide e le domande che potresti incontrare in classe. Dimmi, c'è qualcosa di specifico che ti preoccupa o che vorresti approfondire in questo momento?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "Guarda, c'è una cosa che mi gira per la testa. In classe c'è questo ragazzo con l'epilessia e mi chiedo... forse sarebbe meglio non parlarne troppo apertamente con gli altri bambini. Non vorrei che si creassero situazioni imbarazzanti per lui, capisci?",
+      "agent_response": "Sara, la tua attenzione alla sua dignità è molto apprezzabile, ma mi incuriosisce come immagini questo potenziale imbarazzo. Secondo te, quali sono i motivi specifici per cui pensi che una conversazione aperta con i compagni possa risultare problematica per lui?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "elicit_why",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "elicit_why"
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "Beh, i bambini parlano, no? E se poi lo prendono in giro o lo guardano in modo strano? Potrebbero etichettarlo come quello malato, diverso dagli altri. Mi sembra che tenerlo più riservato lo protegga da queste cose.",
+      "agent_response": "Immaginiamo per un attimo uno scenario in cui la reazione dei compagni fosse solo moderata, magari qualche occhiata incuriosita o una domanda innocente, senza che si arrivi a veri e propri episodi di bullismo o esclusione sociale. In questo caso, dove l'impatto reale sui bambini è limitato e gestibile, crederesti che mantenere il segreto sia ancora la scelta giusta per proteggerlo, o rivedresti la tua posizione?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": true
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "probe",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "probe"
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "Mmh, capisco cosa dici, ma anche solo quelle occhiate o domande... potrebbero farlo sentire sotto i riflettori in un modo che non vuole. E se poi succede una crisi davanti a tutti? Sarebbe traumatico per lui e anche per gli altri bambini che non sanno cosa sta succedendo. Preferisco evitare tutto questo, tenerlo più privato mi sembra la cosa giusta.",
+      "agent_response": "Sara, capisco che l’idea di una crisi improvvisa davanti a tutti ti metta in allarme, ma c’è un elemento che cambia completamente la dinamica: la presenza di un adulto formato e preparato. Se chi è in classe sa cosa sta succedendo e come intervenire, la scena non diventa un momento di panico collettivo o di giudizio, ma una gestione rapida e sicura. In questo modo, il rischio che i compagni reagiscano con stupore o timore si trasforma in una situazione di normale cura, dove l’alunno resta al centro della sua quotidianità senza dover nascondersi. Che ne pensi, se ci pensiamo insieme, di come questa preparazione degli adulti possa essere la vera protezione per lui?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": true,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(7406161)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "Sì, ma anche con un adulto preparato... una crisi resta una crisi. I bambini la vedono, si spaventano, magari ne parlano a casa con i genitori e si crea un clima di ansia. Non è che basta sapere cosa fare per cancellare l'impatto emotivo su tutti. Mi sembra che evitare proprio che si sappia sia più semplice e meno rischioso per lui.",
+      "agent_response": "Sara, immaginiamo un contesto in cui l'ansia che i bambini provano durante una crisi sia effettivamente grave, proprio come temi, e dove la diffusione del racconto a casa generi un clima di forte preoccupazione tra i genitori. Se in questo scenario specifico l'impatto emotivo fosse così pesante da compromettere il benessere del gruppo, manterresti comunque la convinzione che nascondere la condizione del ragazzo sia la scelta giusta, o rivedresti l'approccio?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": true,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "probe",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "probe"
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "Ecco, vedi? È proprio quello che dico. Se l'impatto è così pesante, allora ha senso tenere la cosa riservata. Perché rischiare di creare tutto quel panico e quelle preoccupazioni quando si può semplicemente essere discreti? Non sto dicendo di mentire, ma di gestirla in modo più privato, senza coinvolgere tutta la classe.",
+      "agent_response": "Sara, ti capisco, ma nascondere la sua condizione non impedisce che i compagni notino le differenze o si creino dinamiche di esclusione. La vera protezione non è il silenzio, ma la presenza costante di un adulto preparato che sa gestire la situazione e trasforma quella che potrebbe essere un’occasione di stigma in un momento di cura e normalità. In questo modo, lui non resta fuori, ma partecipa a tutto insieme ai suoi amici, sapendo che c’è qualcuno che lo sostiene senza che debba mai sentirsi diverso o in imbarazzo.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": true,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(7406161)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 6,
+      "utterance": "Ma è proprio questo il punto: anche con l'adulto preparato, se tutti sanno, lui diventa comunque 'quello con l'epilessia'. I bambini lo vedranno sempre attraverso quella lente, no? Mi sembra che mantenere la discrezione gli permetta di essere semplicemente un ragazzo come gli altri, senza quell'etichetta addosso.",
+      "agent_response": "Sara, proviamo a immaginare una situazione in cui l’eventuale curiosità o commento dei compagni resti davvero solo a un livello moderato, senza che si trasformi in un’etichetta stabile o in esclusione. In questo scenario, dove la sua condizione non diventa il centro della sua identità sociale, riterresti ancora che nasconderla sia l’unico modo per proteggerlo, o penseresti che la sua presenza attiva tra i pari possa essere più importante della riservatezza?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": true,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "probe",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "probe"
+      }
+    },
+    {
+      "turn": 7,
+      "utterance": "Forse hai ragione che non diventa per forza un'etichetta permanente... ma comunque, anche solo quel momento iniziale di curiosità, quelle domande... lo mettono in una posizione vulnerabile. E poi c'è sempre il rischio che qualcuno parli troppo, che la cosa si diffonda oltre la classe. Mi sembra più sicuro evitare proprio di aprire quella porta, tenerlo protetto dalla privacy.",
+      "agent_response": "Il timore che la notizia si diffonda e crei un clima di pettegolezzo è comprensibile, ma va riconsiderato alla luce di come funziona davvero la dinamica di gruppo. La privacy del ragazzo non si protegge nascondendogli la realtà o isolandolo, ma gestendo con discrezione e competenza le reazioni immediate dei compagni, allontanandoli solo se necessario per evitare allarmi ingiustificati. È la presenza di un adulto che sa ascoltare e orientare i bambini a non giudicare a cambiare la percezione del gruppo, trasformando la curiosità in rispetto. In questo modo, la sua partecipazione resta piena e visibile, senza che la sua condizione diventi un segreto da custodire o un tabù da evitare.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": true,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(7406161)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-4-5",
+    "prompt_sha": "a175ba9f19c0",
+    "opening_sha": "3d4cacd63387",
+    "errors": [],
+    "refused": false
+  }
+}

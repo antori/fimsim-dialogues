@@ -1,0 +1,262 @@
+{
+  "persona": "n0e0o1a1c0_stig_comunicativa",
+  "seed": 2,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Ciao, sono Sara.",
+      "agent_response": "Ciao Sara, piacere di conoscerti. Ora che siamo a nostro agio, dimmi: c’è qualcosa di specifico che ti preoccupa o che vorresti approfondire insieme?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "Sì, c'è una cosa che mi gira per la testa. A scuola di mio figlio c'è un compagno con l'epilessia e mi chiedo se sia giusto parlarne apertamente con tutti i genitori e i bambini. Non vorrei che il ragazzo si sentisse esposto o che gli altri lo guardassero diversamente.",
+      "agent_response": "Capisco la delicatezza del dubbio che ti assilla, Sara. Mi chiedo, però, qual è la ragione precisa per cui temi che una conversazione aperta possa esporre il ragazzo o cambiare lo sguardo dei suoi compagni: c'è un'esperienza specifica o una preoccupazione particolare che sta alla base di questa tua valutazione?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "elicit_why",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "elicit_why"
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "Penso che se tutti sapessero, il ragazzo verrebbe automaticamente etichettato come 'quello con l'epilessia'. I bambini potrebbero iniziare a trattarlo con cautela eccessiva o, peggio, a prenderlo in giro. E i genitori... beh, potrebbero preoccuparsi troppo, magari evitare che i loro figli giochino con lui. Mi sembra che il silenzio protegga la sua normalità.",
+      "agent_response": "Sara, capisco la tua paura che la conoscenza della condizione diventi un’etichetta, ma il rischio di esclusione non nasce dalla trasparenza in sé, bensì dal vuoto di informazioni che spesso la genera. Quando gli adulti e i bambini sono preparati e sanno come reagire con calma e competenza in caso di crisi, lo sguardo dei compagni cambia radicalmente: l’ansia si trasforma in rispetto e l’alunno viene percepito semplicemente come un compagno con cui giocare e studiare, non come un problema da evitare. La vera protezione per la sua normalità non è il silenzio, ma la presenza di un ambiente adulto e coetaneo che sa gestire la situazione con naturalezza, permettendogli di partecipare a tutte le attività insieme a tutti gli altri.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(7401089)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "Capisco il ragionamento, ma proprio questa idea di 'preparare tutti' mi preoccupa. Se si fa una riunione o si parla esplicitamente dell'epilessia, si crea un'attenzione speciale su di lui. Anche se l'intenzione è buona, diventa comunque il centro di una discussione che lo distingue dagli altri. Non sarebbe meglio gestire la cosa in modo più discreto, magari informando solo gli insegnanti e chi deve intervenire?",
+      "agent_response": "Sara, il ragionamento che colleghi la trasparenza all’etichettatura presuppone un nesso causale che i fatti non sostengono: è la disinformazione, non la conoscenza, ad alimentare il pregiudizio e la paura nei confronti delle persone con epilessia. Nascondere la diagnosi non elimina il rischio di esclusione, anzi spesso lo rafforza, perché lascia spazio a fantasie e silenzi che generano distacco. Se invece si affronta l’argomento con informazioni corrette e si prepara il gruppo a gestire la situazione con naturalezza, si toglie forza allo stigma e si tutela concretamente la partecipazione dell’alunno a tutte le attività scolastiche, senza che diventi un caso a sé stante.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "negates_cause",
+        "payload": "negate_cause(missed_medication, seizure)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "negates_cause"
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "Ma se si parla apertamente, come si fa a controllare le reazioni? I genitori potrebbero reagire male, magari chiedere garanzie esagerate o addirittura opporsi a certe attività di gruppo. E i bambini, per quanto informati, potrebbero comunque fare domande imbarazzanti o trattarlo diversamente. Il silenzio almeno evita che si apra un vaso di Pandora difficile da gestire.",
+      "agent_response": "Riconosco che la tua paura di perdere il controllo sulle reazioni sia comprensibile, ma il problema non è l’apertura in sé, bensì la mancanza di una guida adulta competente. Quando un insegnante formato e preparato sta in mezzo, agisce da mediatore che trasforma l’ansia in azione concreta: sa come rispondere a domande imbarazzanti con calma e sa gestire le preoccupazioni dei genitori con dati precisi, impedendo che la situazione sfoci in esclusione o pettegolezzo. La presenza di questo adulto competente cambia radicalmente il clima, perché fornisce al gruppo un modello di comportamento sicuro e rispettoso, permettendo all’alunno di restare inserito nella normalità del gruppo senza dover subire giudizi o distacchi.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "Forse hai ragione sul ruolo dell'insegnante, ma rimane il fatto che parlarne pubblicamente espone il ragazzo a un'attenzione che non ha chiesto. Anche con la migliore delle mediazioni, diventa comunque oggetto di una conversazione collettiva sulla sua salute. Non è una violazione della sua privacy? Mi sembra più rispettoso lasciare che sia lui o la sua famiglia a decidere se e quando condividere, piuttosto che farne un tema di discussione scolastica.",
+      "agent_response": "Sara, qui c'è un ragionamento da rivedere: la privacy dell'alunno non viene violata dal fatto che la scuola sappia come agire, ma viene tutelata proprio perché l'informazione è condivisa in modo mirato e competente. Il rischio di stigma non nasce dalla conoscenza della condizione, ma dalla disinformazione e dal vuoto di risposte che porta i compagni a inventare spiegazioni o a escludere. Se il gruppo classe viene preparato con dati corretti, l'attenzione si sposta dalla curiosità morbosa alla normalità della convivenza, e l'alunno resta inserito senza essere etichettato. La vera violazione della sua autonomia sarebbe lasciarlo solo di fronte a domande che non sa come gestire, mentre la preparazione degli adulti e dei pari è lo strumento che gli permette di partecipare a tutto, esattamente come i suoi compagni, senza sentirsi un caso a parte.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "negates_cause",
+        "payload": "negate_cause(missed_medication, seizure)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "negates_cause"
+      }
+    },
+    {
+      "turn": 6,
+      "utterance": "Capisco che l'informazione corretta possa aiutare, ma resta il fatto che una volta detta una cosa del genere non si torna indietro. Se poi il ragazzo cambia scuola o semplicemente vuole ricominciare da capo, quella storia lo seguirà. Il silenzio gli lascia almeno la possibilità di scegliere quando e con chi condividere, senza che diventi una cosa nota a tutti fin dall'inizio.",
+      "agent_response": "Sara, il contenuto certificato che ho a disposizione non offre indicazioni su come gestire la continuità della storia personale dell'alunno in caso di trasferimento scolastico o su come proteggere la sua privacy in contesti futuri. Non posso quindi fornirti una risposta basata su dati specialistici specifici per questo scenario. Ti suggerisco di consultare il neuropsichiatra infantile o il referente per l'inclusione della tua scuola, che potranno guidarti sulle scelte più adeguate per tutelare la sua autonomia e il suo percorso.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 7,
+      "utterance": "Va bene, ma tornando alla situazione attuale: anche senza pensare al futuro, mi sembra che parlarne apertamente metta il ragazzo sotto i riflettori proprio ora. I compagni potrebbero iniziare a osservarlo, a chiedersi se sta per avere una crisi, a trattarlo con un'attenzione speciale che lui magari non vuole. Non è questo un modo per farlo sentire diverso, anche se l'intenzione è proteggerlo?",
+      "agent_response": "Sara, capisco la tua preoccupazione per il timore di essere osservato, ma le evidenze documentate mostrano che è proprio la solitudine e l'incomprensione da parte degli altri a generare nei ragazzi con epilessia sentimenti di isolamento e inutilità. Lasciarlo solo di fronte alla curiosità dei compagni, senza una guida adulta che normalizzi la situazione, rischia di confermare esattamente quella sensazione di diversità che vuoi evitare. La preparazione del gruppo non serve a mettere i riflettori su di lui, ma a togliere la carica di mistero e paura che circonda la sua condizione, permettendogli di partecipare alla vita di classe con la stessa naturalezza dei suoi compagni.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-4-5",
+    "prompt_sha": "a175ba9f19c0",
+    "opening_sha": "3d4cacd63387",
+    "errors": [],
+    "refused": false
+  }
+}

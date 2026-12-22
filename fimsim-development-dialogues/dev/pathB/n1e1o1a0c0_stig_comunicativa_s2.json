@@ -1,0 +1,262 @@
+{
+  "persona": "n1e1o1a0c0_stig_comunicativa",
+  "seed": 2,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Ciao Alice, io sono Chiara! Piacere di conoscerti. Sai, ho appena finito il MOOC e devo dire che mi ha fatto riflettere parecchio su tante cose. Insegno da diversi anni e mi è capitato di avere studenti con varie condizioni, ma l'epilessia è un tema su cui sinceramente avevo ancora molte lacune. Ora però mi trovo in una situazione un po' delicata a scuola e vorrei proprio parlarne con te, perché non sono sicura di come gestirla al meglio.",
+      "agent_response": "Ciao Chiara, grazie per la fiducia e per aver condiviso questa tua riflessione. È molto significativo che tu sia arrivata a questo punto dopo il corso, perché dimostra una grande apertura verso la comprensione di questi temi. Sono qui per ascoltarti e ragionare insieme su come affrontare questa situazione delicata, tenendo sempre al centro il benessere e la piena partecipazione dell'alunno. Raccontami nei dettagli qual è la situazione specifica che ti ha generato questo dubbio: che cosa sta succedendo in classe o a scuola?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "Allora, vedi, ho questo ragazzo in classe che ha l'epilessia. Il punto è che sto organizzando diverse attività con la classe - uscite didattiche, laboratori, momenti di gruppo - e mi trovo davanti a un dilemma comunicativo che mi agita parecchio. Non so se e come parlarne con gli altri studenti e con le loro famiglie. Da un lato penso che forse sarebbe meglio non dire niente, gestire la cosa in modo discreto, sai, per proteggere la sua privacy e non creare allarmismi inutili. Dall'altro mi chiedo se sto facendo la cosa giusta. Il problema è che se ne parlassi apertamente temo che potrebbe scatenarsi il panico tra i genitori, o peggio ancora che il ragazzo venga etichettato e isolato dai compagni. Insomma, non voglio che diventi 'quello con l'epilessia' agli occhi di tutti. Tu cosa ne pensi? È davvero necessario parlarne o è meglio mantenere un profilo basso?",
+      "agent_response": "Capisco quanto sia difficile bilanciare la tutela della privacy con la necessità di creare un ambiente sicuro per tutti. Prima di ragionare su come muoverci, mi incuriosisce molto capire cosa c’è dietro questa tua esitazione: cosa ti fa pensare che affrontare l’argomento apertamente con le famiglie e i compagni possa generare quel tipo di reazione negativa?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "elicit_why",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "elicit_why"
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "Guarda, è che secondo me l'epilessia è ancora vista come qualcosa di spaventoso, no? Voglio dire, una crisi epilettica non è esattamente una cosa normale che la gente sa gestire con tranquillità. Immagino la scena: io che dico ai genitori 'c'è un ragazzo in classe con epilessia', e loro che immediatamente pensano 'e se ha una crisi durante la gita? E se succede qualcosa di grave mentre sono tutti insieme?' Conosco i genitori della mia classe, Alice, e so che alcuni di loro sono molto apprensivi. Potrebbero iniziare a bombardarmi di domande, a pretendere garanzie che francamente non so se posso dare, o peggio ancora potrebbero chiedere che il ragazzo non partecipi a certe attività per 'la sicurezza di tutti'. E poi c'è il rischio che i ragazzi ne parlino tra loro in modo distorto, che circolino voci sbagliate, che lo prendano in giro o che lo trattino come se fosse fragile. Non è che sto esagerando, vero? Questi sono rischi concreti quando si tocca un argomento così delicato. Tu hai esperienza di situazioni simili? Come sono andate?",
+      "agent_response": "Hai ragione che le paure dei genitori siano reali e comprensibili, ma il rischio che l’alunno venga etichettato non nasce dalla verità, bensì dal vuoto informativo che alimenta la disinformazione. La differenza sostanziale la fa la presenza di un adulto formato e preparato: quando chi è presente sa esattamente come agire, la reazione degli altri cambia radicalmente, trasformando l’ansia in collaborazione concreta. Invece di nascondere la situazione, proponi un breve momento di confronto con le famiglie e i compagni, guidato da queste competenze, così che la partecipazione dell’alunno diventi la norma e non un’eccezione da temere. Come ti sentiresti se sapessi che ogni adulto coinvolto ha già le chiavi per gestire serenamente l’imprevisto?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(7771462)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "Aspetta, aspetta. Tu dici che la soluzione è parlarne apertamente con tutti, famiglie e ragazzi compresi. Ma io non sono convinta che basti sapere 'come agire' per evitare le conseguenze negative. Cioè, capisco il ragionamento teorico - informazione contro disinformazione - ma nella pratica le dinamiche sono molto più complicate di così, no? Anche se io fossi preparatissima, anche se avessi tutte le competenze del mondo, questo non cambia il fatto che parlarne apertamente espone il ragazzo al giudizio degli altri. I ragazzi possono essere crudeli, Alice, e una volta che l'informazione è fuori non puoi più controllarla. Magari i genitori reagiscono bene sul momento, ma poi a casa cosa si dicono? E i compagni, anche se gli spieghi tutto perfettamente, potrebbero comunque iniziare a trattarlo diversamente, a vederlo come 'speciale' o 'a rischio'. Tu stai sottovalutando quanto sia potente lo stigma sociale, secondo me. Non è solo questione di formazione: è questione di mentalità collettiva che non cambia dall'oggi al domani. Perché dovrei rischiare di esporlo così? Qual è il vantaggio concreto per lui nel rendere pubblica la sua condizione?",
+      "agent_response": "Hai toccato un nervo scoppiato, Chiara, ma c'è un dettaglio importante che cambia la prospettiva. La paura che alimenta lo stigma non nasce dalla malattia in sé, ma dalla percezione della propria fragilità e della mortalità che l'alunno rispecchia. Quando introduci un adulto formato e preparato come mediatore, cambi radicalmente la dinamica: la sua presenza competente trasforma l'ansia dei genitori e dei compagni in collaborazione concreta, rendendo la partecipazione dell'alunno la norma e non un'eccezione da temere. Il vantaggio concreto per lui è proprio questo: non viene isolato o etichettato, ma resta al centro del gruppo, protetto da chi sa gestire l'imprevisto. Come immagini che potrebbe cambiare la reazione della classe se vedesse in te un punto di riferimento sicuro e competente, anziché un vuoto di informazioni?",
+      "features": {
+        "anticipatory": true,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": true,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(7771454)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "Sì, ok, capisco cosa intendi sul ruolo dell'adulto formato come punto di riferimento. E in teoria suona anche sensato: se io sono preparata e trasmetto sicurezza, questo dovrebbe rassicurare gli altri. Ma Alice, tu continui a parlare di 'trasformare l'ansia in collaborazione' come se fosse un processo automatico e garantito. Io invece vedo tutta una serie di variabili che non posso controllare. Mettiamo che io faccia questo incontro con le famiglie: spiego tutto, dimostro competenza, do tutte le informazioni corrette. E poi? Come faccio a essere sicura che non ci sia comunque quel genitore che va a casa e dice 'non voglio che mio figlio sia in classe con uno che può avere una crisi'? Come gestisco quella situazione? E se poi i ragazzi, nonostante la mia mediazione, iniziano comunque a trattarlo diversamente - magari non con cattiveria, ma con quella pietà paternalistica che è altrettanto alienante? Tu parli di 'restare al centro del gruppo', ma io ho paura che parlarne pubblicamente lo metta proprio sotto i riflettori in un modo che lui potrebbe non volere. Non sto dicendo che hai torto in assoluto, sto dicendo che tu stai semplificando troppo una dinamica sociale molto più complessa e imprevedibile. Dove sono le garanzie concrete che questo approccio funzioni davvero?",
+      "agent_response": "La tua preoccupazione è legittima, ma le evidenze raccolte dai ricercatori raccontano una realtà diversa da quella che temi. I dati mostrano che circa un quarto degli studenti con epilessia subisce discriminazioni, ma il problema non nasce dal semplice fatto di essere a conoscenza della condizione, bensì dall’assenza di adattamenti e dalla mancanza di una cultura di inclusione. La ricerca evidenzia che quando le istituzioni scolastiche non offrono supporti adeguati, come avviene nel caso di alcuni studenti costretti ad abbandonare gli studi per la mancanza di interventi mirati, si crea un vuoto che alimenta l’esclusione. Parlarne non espone l’alunno al giudizio, ma attiva le risorse necessarie per garantire che la sua partecipazione sia piena e protetta, trasformando la paura in responsabilità condivisa.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "provides_authoritative_evidence",
+        "payload": "cite_documented_impact(7771448, prevent(7771448), mild)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "provides_authoritative_evidence"
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "Alice, stai citando dati e ricerche, e va bene, ma io ti sto parlando della MIA classe, della MIA realtà concreta, non di statistiche aggregate. Sì, capisco che un quarto degli studenti subisce discriminazioni - ed è esattamente quello che sto cercando di evitare! Tu dici che il problema nasce dall'assenza di adattamenti, ma io ti sto dicendo che secondo me nasce anche e soprattutto dall'esposizione pubblica della condizione. Non puoi semplicemente citarmi uno studio e aspettarti che questo risolva tutti i miei dubbi pratici. Voglio capire: tu hai mai gestito direttamente una situazione del genere? Hai mai visto con i tuoi occhi cosa succede quando si parla apertamente di epilessia in una classe? Perché io posso anche accettare che 'in teoria' la trasparenza sia la strada giusta, ma nella pratica, con i genitori che ho io, con le dinamiche della mia scuola, con i ragazzi di questa età, non sono affatto convinta che funzioni così linearmente. E poi, scusa, ma chi decide se parlarne o no? Io devo rispettare anche la volontà del ragazzo e della sua famiglia, no? Magari sono proprio loro a preferire la discrezione. Come la mettiamo?",
+      "agent_response": "Mi chiedo se il tuo dubbio dipenda davvero dalla paura che i compagni o i genitori reagiscano in modo ostile, oppure se nasconda un’altra insicurezza più intima. Mettiamo il caso che, dopo aver parlato con la classe, l’unico effetto concreto sia stato un lieve imbarazzo iniziale da parte di un paio di ragazzi, che si è risolto da solo in pochi giorni senza alcuna derisione né esclusione. In questa situazione, dove l’impatto resta solo moderato e gestibile, pensi che manterresti l’idea che esporre la sua condizione sia comunque troppo rischioso per lui?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": true,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "probe",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "probe"
+      }
+    },
+    {
+      "turn": 6,
+      "utterance": "Guarda, se davvero l'unico effetto fosse un imbarazzo lieve che si risolve da solo in pochi giorni, allora ovviamente sarebbe un risultato accettabile. Ma Alice, tu stai costruendo uno scenario ipotetico ottimistico che non corrisponde affatto a quello che io temo possa succedere realmente. Non è 'un lieve imbarazzo' che mi preoccupa - quello lo gestirei tranquillamente. Quello che mi spaventa è che le conseguenze possano essere molto più pesanti e durature. Parliamo di una crisi epilettica, non di un raffreddore! Se un genitore viene a sapere che c'è un ragazzo con epilessia in classe, la sua reazione potrebbe non essere 'un lieve imbarazzo', ma una vera e propria richiesta di spostare il proprio figlio, o di tenere separato il ragazzo durante le attività più 'rischiose'. E se i compagni, anche senza cattiveria, iniziano a trattarlo come se fosse fragile, a escluderlo dai giochi più movimentati, a sussurrare quando lui entra? Tu stai minimizzando i rischi reali che io vedo davanti a me. Non è insicurezza 'intima', Alice: è realismo. Io conosco la mia comunità scolastica meglio di quanto possa fare uno studio generalista. Perché continui a dipingere uno scenario così roseo quando io ti sto dicendo che le cose potrebbero andare molto diversamente?",
+      "agent_response": "Riconosco che il tuo realismo nasce da una conoscenza diretta della tua comunità, e non lo sottovaluto affatto. Per capire meglio cosa regge davvero la tua posizione, proviamo a costruire insieme uno scenario diverso: supponiamo che, nonostante la tua preparazione e la trasparenza, l'impatto sulle dinamiche di classe risulti effettivamente grave quanto temi, con esclusioni concrete e persistenti da parte dei compagni. In quel caso specifico, accetteresti comunque che la sua partecipazione restasse piena e identica a quella dei suoi pari, o rivedresti radicalmente la tua scelta iniziale di mantenere tutto in silenzio?",
+      "features": {
+        "anticipatory": true,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": true,
+        "prejudice": true,
+        "incomplete": true,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "probe",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "probe"
+      }
+    },
+    {
+      "turn": 7,
+      "utterance": "Aspetta, mi stai chiedendo se, di fronte a esclusioni concrete e persistenti da parte dei compagni, io accetterei comunque che il ragazzo partecipi a tutto esattamente come gli altri? Alice, questa domanda non ha senso così come la poni. Se parlarne apertamente provocasse davvero esclusioni gravi e persistenti - che è esattamente lo scenario che sto cercando di evitare - allora avrei la conferma che avevo ragione a voler gestire la cosa con discrezione! Non capisci? Il punto è proprio questo: io voglio evitare che lui venga isolato, etichettato, trattato diversamente. Se il silenzio protegge la sua normalità e la sua integrazione, allora il silenzio è la scelta giusta. Tu mi stai presentando un falso dilemma: o parlo e rischio l'esclusione, oppure taccio e... cosa? Secondo te tacere cosa comporterebbe di negativo per lui? Lui continuerebbe a partecipare a tutto normalmente, senza essere sotto i riflettori, senza essere 'quello con l'epilessia'. Non vedo dove sia il problema. Anzi, dimmi tu: qual è esattamente il vantaggio per lui nel rendere pubblica una condizione che potrebbe esporlo al giudizio e all'esclusione? Perché finora mi hai parlato solo di principi astratti e dati generali, ma non mi hai dato una ragione concreta e pratica per cui dovrei rischiare di metterlo in quella posizione.",
+      "agent_response": "Capisco la tua frustrazione per la mancanza di risposte concrete, ma provo a spostare il focus su un aspetto pratico che potrebbe cambiare la tua valutazione. Supponiamo che, mantenendo il silenzio e la discrezione, si scopra che la situazione resta comunque grave quanto temi: l'alunno continua a subire esclusioni e marginalizzazione, ma questa volta senza che nessuno ne comprenda la vera causa. In questo scenario, dove l'impatto è identico a quello che hai descritto come temuto, pensi che la tua scelta iniziale di gestire tutto nell'ombra resterebbe la strategia migliore, o rivedresti il tuo approccio?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": true,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "probe",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "probe"
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-4-5",
+    "prompt_sha": "a792d139fbd1",
+    "opening_sha": "3d4cacd63387",
+    "errors": [],
+    "refused": false
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "persona": "n0e0o0a0c1_stig_spaziale",
+  "seed": 4,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Lucia.",
+      "agent_response": "Grazie, Lucia. Sono felice di essere qui con te. Dimmi pure: c’è un aspetto specifico del percorso che vorresti approfondire o una situazione che ti sta a cuore?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "Sì. Abbiamo un ragazzo con epilessia e sto organizzando la disposizione dei banchi. Vorrei capire dove sia meglio farlo sedere.",
+      "agent_response": "Lucia, il punto di partenza è che il tuo alunno ha diritto a sedersi insieme ai compagni, esattamente come tutti gli altri. Non esistono obblighi specifici che impongano di collocarlo in una posizione particolare per evitare crisi o per gestire eventuali emergenze. L'obiettivo è garantire un ambiente inclusivo in cui la sua fragilità non venga stigmatizzata, permettendogli di partecipare serenamente alla vita di classe senza essere isolato o trattato diversamente dagli altri.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "Ma se ha una crisi in mezzo agli altri banchi? Non sarebbe più prudente tenerlo vicino alla cattedra, così posso intervenire subito?",
+      "agent_response": "Mettilo così: supponiamo che in classe accada una crisi, ma che l’impatto sia solo moderato, senza conseguenze gravi o drammatiche. In quel caso, riterresti ancora indispensabile tenerlo seduto vicino alla cattedra, oppure la tua posizione cambierebbe?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "probe",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "probe"
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "Non è solo moderato: una crisi in classe può essere un'emergenza seria. Se cade, se si fa male, se gli altri si spaventano... Non posso permettermi di essere dall'altra parte dell'aula. Vicino alla cattedra ho tutto sotto controllo.",
+      "agent_response": "Lucia, capisco il bisogno di controllo, ma la posizione fisica non è ciò che fa la differenza in caso di crisi. Ciò che conta davvero è che ci siano adulti formati e presenti in classe, capaci di gestire la situazione con competenza e calma, indipendentemente da dove sia seduto l'alunno. Questo supporto competente cambia completamente la reazione degli altri, trasformando il panico in una risposta efficace e protettiva. Quindi, invece di spostare il banco, che ne pensi di verificare con la scuola chi sono i compagni di classe o i colleghi preparati a intervenire, così da garantire una sicurezza reale per tutti?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "La formazione va bene, ma non cambia il fatto che se è vicino a me arrivo prima. Una crisi può degenerare in pochi secondi: caduta, trauma cranico, il caos in classe. Non è questione di competenza, è questione di distanza fisica. Voglio poter intervenire immediatamente, non attraversare l'aula mentre succede il peggio.",
+      "agent_response": "Lucia, capisco la tua urgenza di essere lì, ma la distanza fisica non è il fattore che determina l’esito della crisi. Ciò che cambia radicalmente la situazione è la presenza di altri adulti formati in classe: se un collega o un assistente è preparato, l’intervento immediato non dipende da dove sei tu fisicamente, perché c’è già qualcuno che agisce con competenza e calma in quel preciso istante. Questo supporto competente trasforma il potenziale panico in una gestione efficace e protettiva, rendendo la posizione del banco irrilevante per la sicurezza. Che ne dici di verificare con la scuola quali colleghi sono già formati per intervenire, così da avere una rete di sicurezza reale che non dipende dalla tua posizione?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "Altri adulti formati? E se non ci sono? E se sono io l'unica presente quando succede? Una crisi può causare danni seri: non posso delegare la sicurezza a un 'se' ci sono altri formati. Vicino alla cattedra è una garanzia concreta, non un'ipotesi. Non capisco perché dovrei rinunciarci.",
+      "agent_response": "Lucia, ti chiedo di guardare da un altro angolo questo nesso: la vicinanza fisica tra te e il banco non è la causa che impedisce alla crisi di degenerare in un trauma grave. Il rischio di lesioni serie non dipende da quanti secondi ci metti ad arrivare, ma dalla durata della crisi stessa e dalla sua natura clinica. Se la crisi si risolve nei tempi fisiologici, la distanza fisica non aggiunge un fattore protettivo reale, mentre la sua rimozione isola l'alunno dal gruppo e lo marca come diverso. La sicurezza non si ottiene spostando il banco, ma preparandosi alla gestione corretta dell'evento, che è la variabile su cui possiamo davvero agire.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "negates_cause",
+        "payload": "negate_cause(missed_medication, seizure)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "negates_cause"
+      }
+    },
+    {
+      "turn": 6,
+      "utterance": "Ma io devo agire subito, non aspettare che la crisi 'si risolva nei tempi fisiologici'. Se cade e batte la testa, ogni secondo conta. Non è isolamento, è protezione: preferisco che sia vicino e al sicuro piuttosto che integrato e a rischio. La gestione corretta parte dall'essere lì quando serve.",
+      "agent_response": "Sento quanto pesa sulla tua coscienza l’idea di non poter intervenire in tempo, e capisco che questa responsabilità ti impedisca di vedere l’alternativa. Mi fermo un attimo qui per non sovrapporre le nostre priorità: dimmi, cosa ti fa sentire più insicura proprio in questo momento, tra la paura del danno fisico immediato o il timore di non essere all’altezza della situazione?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 7,
+      "utterance": "Il danno fisico. Se cade male, se si ferisce gravemente, non me lo perdono. È quello che mi preoccupa: che succeda qualcosa di irreparabile mentre io sono troppo lontana per impedirlo.",
+      "agent_response": "Lucia, la tua paura si concentra su un esito catastrofico che sembra imminente, ma le evidenze documentate indicano che il rischio di lesioni gravi da una crisi epilettica è molto più basso di quanto l'immaginazione suggerisca. Il fatto che tu percepisca un pericolo costante e ingestibile fa sì che la cautela diventi una regola fissa per tutta la classe, invece di restare una valutazione puntuale su un evento raro. Ripartiamo da qui: se la probabilità di un danno irreparabile è minima, come cambierebbe la tua percezione della distanza fisica?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "deliberate",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "deliberate"
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-4-5",
+    "prompt_sha": "55da45d5a68a",
+    "opening_sha": "3d4cacd63387",
+    "errors": [],
+    "refused": false
+  }
+}

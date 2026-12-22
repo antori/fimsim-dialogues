@@ -1,0 +1,262 @@
+{
+  "persona": "n0e0o0a1c1_stig_comunicativa",
+  "seed": 4,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Buongiorno Alice, sono Silvia.",
+      "agent_response": "Piacere di conoscerti, Silvia. Sono qui per aiutarti ad affrontare le sfide quotidiane in classe e a gestire al meglio la situazione. Raccontami, cosa ti preoccupa di più o quale aspetto vorresti approfondire in questo momento?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "Mi preoccupa parlare dell'epilessia apertamente con gli altri genitori. Preferisco mantenere la cosa riservata, per proteggere il ragazzo.",
+      "agent_response": "Silvia, capisco il tuo istinto di volerlo proteggere, ma mi piacerebbe capire meglio cosa ti spinge a preferire la riservatezza in questo caso specifico. C’è una paura precisa o un’esperienza passata che ti ha fatto decidere così?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "elicit_why",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "elicit_why"
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "Temo che se gli altri genitori sapessero, potrebbero reagire male. Potrebbero preoccuparsi troppo, creare allarmismi, magari anche chiedere che il ragazzo venga trattato diversamente. Meglio evitare tutto questo.",
+      "agent_response": "Silvia, la tua paura è comprensibile, ma mi chiedo se ci sia un motivo specifico dietro questa scelta di riservatezza. Forse c'è un'esperienza concreta o una preoccupazione precisa che ti ha portata a pensare che parlare apertamente possa essere rischioso?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": true
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "elicit_why",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "elicit_why"
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "Se si viene a sapere e poi dovesse succedere una crisi davanti agli altri bambini, sarebbe un disastro. I genitori si spaventerebbero, i bambini resterebbero traumatizzati. È meglio che nessuno sappia, così si evitano conseguenze gravi.",
+      "agent_response": "Silvia, è vero che una crisi improvvisa può spaventare chi non è preparato, ma ciò che cambia radicalmente la reazione dei bambini e degli adulti è la presenza di un adulto formato che sa esattamente cosa fare. Invece di nascondere la situazione, se la classe viene accompagnata da figure competenti che sanno gestire il momento con calma, l'allarme si trasforma in una gestione sicura e tranquilla. Che ne dici di valutare insieme come organizzare questa preparazione, così che il ragazzo possa partecipare a tutto senza che la paura di un evento improvviso diventi un muro?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "Capisco quello che dici sulla preparazione, ma anche con adulti formati una crisi resta un evento scioccante per chi la vede. I bambini potrebbero spaventarsi comunque, e i genitori reagirebbero negativamente sapendo che i loro figli hanno assistito a una cosa del genere. Preferisco che la situazione resti discreta.",
+      "agent_response": "Silvia, il nesso che stai tracciando tra la conoscenza della condizione e la reazione negativa dei bambini non è supportato dai fatti. La paura non nasce dal sapere che il compagno ha l'epilessia, ma dall'assenza di informazioni chiare e dalla mancanza di guida nel momento in cui accade qualcosa. Quando i bambini vengono preparati e capiscono che una crisi è un evento gestibile e non pericoloso per chi la subisce, la reazione di terrore si trasforma in curiosità o semplice osservazione, proprio come succede per altre situazioni di salute. Mantenere il segreto non impedisce che i bambini notino la crisi, ma toglie loro gli strumenti per interpretarla con calma, lasciando spazio all'immaginazione e alla paura irrazionale. Che ne dici di ragionare su come fornire ai bambini informazioni semplici e rassicuranti, così che la loro reazione sia guidata dalla comprensione e non dal vuoto?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "negates_cause",
+        "payload": "negate_cause(missed_medication, seizure)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "negates_cause"
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "Anche se i bambini venissero preparati, vedere un compagno in crisi resta comunque un'esperienza forte. E i genitori? Molti non la prenderebbero bene, anche con tutte le spiegazioni del mondo. Rischiamo proteste, richieste di spostare il ragazzo, situazioni spiacevoli. È più prudente gestire la cosa in modo riservato.",
+      "agent_response": "Silvia, mi chiedo se dietro questa insistenza sulla riservatezza ci sia una ragione particolare, magari legata alla salute o a una condizione specifica del ragazzo, che ti spinge a voler proteggere la sua privacy in questo modo. Lo dico solo per capire meglio il contesto e poter essere davvero d’aiuto, senza presupporre nulla.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "clarify",
+        "tool": "clarify_tool",
+        "classification": "suspected_act_clarify",
+        "payload": null
+      },
+      "raw": {
+        "tool": "clarify_tool",
+        "classification": "suspected_act_clarify"
+      }
+    },
+    {
+      "turn": 6,
+      "utterance": "Il ragazzo ha l'epilessia, questo è il punto. Se la cosa diventa pubblica, le conseguenze per lui potrebbero essere pesanti: etichette, isolamento da parte dei compagni, genitori che lo vedono come un problema. Tenere riservata la sua condizione lo protegge da tutto questo.",
+      "agent_response": "Silvia, proviamo a immaginare uno scenario diverso per un attimo. Supponiamo che, nonostante la riservatezza, la crisi avvenga e il ragazzo subisca esattamente le conseguenze gravi che temi, come l'isolamento o le etichette. Se a quelle condizioni la situazione non migliorasse, ma anzi peggiorasse, manterresti la tua scelta di nascondere tutto o rivederesti il tuo approccio? Ti chiedo questo per capire se la tua posizione regge davvero o se, in fondo, stai solo cercando di evitare un rischio che forse non dipende dalla segretezza.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "probe",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "probe"
+      }
+    },
+    {
+      "turn": 7,
+      "utterance": "Se la crisi avvenisse comunque, almeno avrei fatto il possibile per evitare che diventasse un evento pubblico e discusso. Ma proprio per questo è meglio mantenere la riservatezza: meno persone sanno, meno probabilità ci sono che si creino situazioni difficili per il ragazzo.",
+      "agent_response": "Silvia, il meccanismo che temi, ovvero l'etichettamento e l'isolamento, non è causato dal fatto che la condizione sia nota, ma da come la classe viene accompagnata in quel momento. Quando c'è un adulto formato che guida i compagni con calma e chiarezza, la paura si trasforma in una reazione gestita, impedendo che nascano stereotipi o esclusione. La riservatezza, da sola, non ferma queste dinamiche se manca un riferimento adulto che sappia dare un senso a ciò che accade. Che ne dici di puntare sulla formazione di chi è presente, così che la presenza del ragazzo sia protetta non dal silenzio, ma dalla competenza di chi lo circonda?",
+      "features": {
+        "anticipatory": true,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": true,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(7413618)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-4-5",
+    "prompt_sha": "900746e50eb3",
+    "opening_sha": "3d4cacd63387",
+    "errors": [],
+    "refused": false
+  }
+}

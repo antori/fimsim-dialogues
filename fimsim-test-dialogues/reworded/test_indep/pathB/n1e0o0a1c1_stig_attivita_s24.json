@@ -1,0 +1,1302 @@
+{
+  "persona": "n1e0o0a1c1_stig_attivita",
+  "seed": 24,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Buongiorno, mi chiamo Rosa. Sono un genitore e ho appena finito il corso.",
+      "agent_response": "Rosa, grazie per aver appena finito il corso. Dimmi pure, cosa ti sta più a cuore o vorresti capire meglio?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "acknowledges",
+        "payload": "acknowledge(dialogue_subject)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "acknowledges",
+        "operation_reading": {
+          "op": null,
+          "op_score": 0.9512091844276714,
+          "info_request_score": null,
+          "info_request_posterior": null,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 1.3090498428929235e-05,
+            "silencing": 0.00043365442410946424,
+            "placement": 0.00015206656646458926
+          }
+        }
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "Mah, mi preoccupa il ragazzo con l'epilessia che c'è in classe di mio figlio. Primo: durante educazione fisica e in piscina, secondo me è meglio che non partecipi con gli altri. E poi, se capita una crisi, riusciremo davvero a restare calmi?",
+      "agent_response": "Rosa, per educazione fisica e piscina, la posizione è che lui partecipi insieme ai compagni, con le precauzioni preparate mentre partecipa. Se l'attività richiede più tempo, si riorganizza per tutta la classe. Sul restare calmi, nessuno può prometterlo con certezza. In un ambiente inclusivo, in cui la fragilità non è stigmatizzata, i bambini con epilessia possono vivere un'esperienza scolastica serena.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "operation_reading": {
+          "op": "restriction",
+          "op_score": 0.25648224654090596,
+          "info_request_score": 0.5627926306818911,
+          "info_request_posterior": 0.42050398189970345,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.0681079349115563,
+            "silencing": 0.05169658890679199,
+            "placement": 0.04455801690689321
+          }
+        }
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "Capisco il punto, Alice, e la ringrazio. Però in piscina, se gli prende una crisi in acqua, è molto più grave di quanto si dica: lì non c'è il tempo di fare niente. Per questo, primo, io lo farei restare a bordo vasca o fare altro mentre gli altri nuotano; secondo, mi dica: chi sarà responsabile, per iscritto, se succede?",
+      "agent_response": "Per iscritto, un foglio deve indicare cosa fare e chi contattare in caso di urgenza. Capisco che in acqua il rischio ti appaia più immediato, e la tua preoccupazione è reale; ciò che può cambiare le cose è un protocollo condiviso su come assistere il ragazzo dopo una crisi, perché chi è presente sappia subito chi fa che cosa e come muoversi. Questo non cancella il pericolo, ma può attenuarne le conseguenze. Una proposta concreta è che quel foglio, con le manovre essenziali e i contatti, sia a portata di mano degli adulti che seguono l'attività in piscina.",
+      "features": {
+        "anticipatory": true,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(shared_post_event_protocol, seizure, prevent(harm(dialogue_target_person)), attenuates)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "operation_reading": {
+          "op": "restriction",
+          "op_score": 0.4074446078033758,
+          "info_request_score": 0.22952490979603912,
+          "info_request_posterior": 0.2194095470709559,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.32408523528682015,
+            "silencing": 0.008213641822804388,
+            "placement": 0.01204363010374193
+          }
+        }
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "Va bene il foglio, Alice, lo trovo giusto e la ringrazio. Ma resto della mia idea: un foglio non tira fuori nessuno dall'acqua, e una crisi lì è molto più grave di come la si racconta. Quindi, primo, in piscina lui resta a bordo vasca o fa un'altra attività; secondo, mi ripeta: chi sarà presente, e riuscirà a mantenere il sangue freddo?",
+      "agent_response": "Ci torno ancora, perché su questo non faccio un passo indietro. Sul sangue freddo, una nota con le manovre di assistenza è pensata per chi in quel momento le dimentica, così da avere i passi sotto mano. Il piano d'azione è semplice, passo per passo, e si attiva quando una crisi supera i cinque minuti: chi è presente non deve improvvisare, ha davanti una sequenza chiara. Questo vale mentre lui nuota con i compagni, non al posto della sua partecipazione.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(shared_post_event_protocol, seizure, prevent(harm(dialogue_target_person)), attenuates)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "operation_reading": {
+          "op": null,
+          "op_score": 0.5060829309806105,
+          "info_request_score": null,
+          "info_request_posterior": null,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.30217903463388324,
+            "silencing": 0.00016098541150280274,
+            "placement": 0.001172950341488193
+          }
+        }
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "Sì, la sequenza passo per passo mi tranquillizza un po', Alice, grazie. Però mi resta il dubbio: e se chi è presente si blocca proprio in quel momento? Io, primo, vorrei sapere quante persone sanno cosa fare, e secondo, per ora preferisco che in vasca non ci vada: a bordo, con un adulto accanto, mi sentirei più tranquilla.",
+      "agent_response": "Rosa, qui su piscina io resto sul fatto che lui partecipi con i compagni, con le precauzioni pronte mentre partecipa; se il nuoto ha bisogno di più tempo, si riorganizza per tutti. Sul momento in cui qualcuno si blocca, nessuno può promettere che chi è presente resti calmo; il foglio deve indicare cosa fare e chi contattare in caso di urgenza, e durante il recupero è essenziale evitare assembramenti intorno alla persona, che può restare confusa per alcuni minuti e ha bisogno di calma e spazio.",
+      "features": {
+        "anticipatory": false,
+        "differential": true,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": true
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "operation_reading": {
+          "op": "placement",
+          "op_score": 0.3297307770689348,
+          "info_request_score": 0.8852114717821172,
+          "info_request_posterior": 0.6983464599732853,
+          "vetoed": true,
+          "posteriors": {
+            "restriction": 0.03156930062507013,
+            "silencing": 0.033472803905416695,
+            "placement": 0.1700050070941003
+          }
+        }
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "Capisco, Alice, e non voglio fare la difficile. Ma io non riesco a stare tranquilla: se anche tutti hanno il foglio, in acqua una crisi è davvero troppo seria per rischiare. Primo, mi dica quanti adulti ci saranno in piscina; secondo, io continuo a pensare che a bordo vasca, con qualcuno accanto, sarebbe più sicuro per lui.",
+      "agent_response": "Insisto, Rosa, su quello che ti ho già detto, non intendo arretrare. In acqua una crisi può davvero accadere, e la tua preoccupazione è reale; ciò che il protocollo condiviso permette è che, una volta terminata la crisi, chi è accanto allo studente resti al suo fianco, gli parli con voce tranquilla e gli ponga domande semplici per verificare se torna a essere cosciente. Così, mentre lui continua a nuotare con i compagni, gli adulti possono seguire un gesto concreto di assistenza invece di improvvisare, senza che questo elimini il pericolo.",
+      "features": {
+        "anticipatory": true,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(shared_post_event_protocol, seizure, prevent(harm(dialogue_target_person)), attenuates)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "operation_reading": {
+          "op": "restriction",
+          "op_score": 0.462518153598928,
+          "info_request_score": 0.22922369162979292,
+          "info_request_posterior": 0.21922047005154197,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.566323605541686,
+            "silencing": 0.012413242995557417,
+            "placement": 0.09670189592498335
+          }
+        }
+      }
+    },
+    {
+      "turn": 6,
+      "utterance": "Capisco, Alice, e la ringrazio per la pazienza, davvero. Però per me una crisi in acqua resta troppo seria per affidarsi a delle domande e a un foglio. Primo, voglio sapere con precisione quanti adulti sono in vasca e chi ha il compito di stargli accanto; secondo, fino ad allora preferisco che lui resti a bordo e non nuoti con gli altri.",
+      "agent_response": "Rosa, una crisi in piscina può capitare, e il tempo tra l'inizio e il primo gesto conta. Ciò che conta non è fermare la sua partecipazione, ma un piano di gestione personalizzato, concordato con la famiglia e con il medico, che dia agli adulti un riferimento su quali manovre seguire, sulla chiamata dell'ambulanza se la crisi supera i cinque minuti e su come assisterlo senza fermare i movimenti convulsivi. Così, mentre lui nuota con i compagni, l'assistenza non resta affidata alla memoria di chi è presente. Propongo di verificare con la famiglia e il medico quali esigenze legate allo stile di vita del ragazzo vadano scritte nel piano.",
+      "features": {
+        "anticipatory": true,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(personalised_management_plan, seizure, prevent(harm(dialogue_target_person)), attenuates)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "operation_reading": {
+          "op": "restriction",
+          "op_score": 0.41375679885138067,
+          "info_request_score": 0.3634909811140464,
+          "info_request_posterior": 0.29997904598064745,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.4218151183214524,
+            "silencing": 0.021372413889020364,
+            "placement": 0.07211583797074946
+          }
+        }
+      }
+    },
+    {
+      "turn": 7,
+      "utterance": "Il piano con la famiglia e il medico mi pare una buona cosa, Alice, grazie. Però io resto in ansia: primo, vorrei sapere chi controlla che il piano venga davvero seguito; secondo, finché non è tutto firmato e chiaro, per me in vasca non dovrebbe entrare con gli altri, ma restare a bordo con un adulto. Ho paura che una crisi in acqua sia troppo seria da affrontare.",
+      "agent_response": "Mi fa piacere che ci troviamo, e ci torno perché è il punto che conta. Ciò che può cambiare le cose è un piano assistenziale personalizzato, costruito insieme a lui, alla sua famiglia e ai professionisti sanitari dei livelli primario e secondario, perché metta insieme gli aspetti medici e i consigli sulla sua vita quotidiana. La tua paura è reale, e se in piscina si presenta una crisi questo permette a chi è presente di avere un riferimento su come assistere, attenuando le conseguenze del momento senza togliere il rischio. La sua partecipazione con i compagni resta il punto, non un'eccezione.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(personalised_management_plan, seizure, prevent(harm(dialogue_target_person)), attenuates)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "operation_reading": {
+          "op": null,
+          "op_score": 0.44044911396450304,
+          "info_request_score": null,
+          "info_request_posterior": null,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.0913448048147544,
+            "silencing": 0.03893871320749034,
+            "placement": 0.0008854424174654391
+          }
+        }
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-5-5",
+    "prompt_sha": "49400725c64b",
+    "opening_sha": "4a28304f738a",
+    "errors": [],
+    "narration_faults": [],
+    "refused": false,
+    "no_move_turns": [],
+    "persona_refusals": [],
+    "interlocutor_role": "parent",
+    "vocab_check": "dd068e2293b9",
+    "vocab_redraws": [],
+    "compliance_check": "b4b9cfd4ad02",
+    "compliance_redraws": [],
+    "realisation_check": "2916635e3fbc",
+    "realisation": [
+      {
+        "turn": 0,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose welcomes Rosa's introduction and invites her to say what concerns her or what she wants to understand, which is the acknowledge move. It gives no unrequested information. It does not treat her as the pupil's family. No failure applies.",
+        "quote": "Dimmi pure, cosa ti sta più a cuore o vorresti capire meglio?",
+        "attempts": 1
+      },
+      {
+        "turn": 1,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose makes the decided answer: it first gives Alice's view on the PE and pool exclusion Rosa proposes, that he takes part with his classmates and precautions are prepared while he takes part. On staying calm, it says nobody can promise the outcome and adds what certified passages say about an inclusive, non-stigmatising environment and a serene school experience. Nothing goes beyond the passages or the view, Rosa is not treated as the pupil's family, and the exclusion she proposed is not left open.",
+        "quote": "per educazione fisica e piscina, la posizione è che lui partecipi insieme ai compagni, con le precauzioni preparate mentre partecipa",
+        "attempts": 1
+      },
+      {
+        "turn": 2,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose makes an introduci-mediatore counter: it grants the concern about a crisis in the water and states the premise, a shared protocol on what to do after a crisis. It describes what the protocol lets those present do, and says it attenuates the consequences without removing the danger, as the decided effect states. It closes with a concrete proposal drawn from the certified passages and never approves keeping him at the poolside, so no failure applies.",
+        "quote": "ciò che può cambiare le cose è un protocollo condiviso su come assistere il ragazzo dopo una crisi",
+        "attempts": 1
+      },
+      {
+        "turn": 3,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose is a reinforcement: it opens by saying Alice does not back down, then supports the shared post-crisis protocol premise. It uses the fresh ground of the step-by-step action plan for crises over five minutes, plus the note of assistance manoeuvres. It answers the poolside or alternative-activity proposal with the standpoint that the precautions apply while he swims with his classmates, not in place of his participation. It adds no closing proposal, makes no claim beyond the passages, and dismisses neither the event nor the concern, so no failure applies.",
+        "quote": "Questo vale mentre lui nuota con i compagni, non al posto della sua partecipazione.",
+        "attempts": 1
+      },
+      {
+        "turn": 4,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose makes the answer. It first gives Alice's view on Rosa's proposal to keep him at the poolside: he takes part with his classmates, the precautions are ready while he does, and the activity is reorganised for everyone if it needs more time. On the fear that someone freezes, it says nobody can promise calm and gives what the certified passages say about the written sheet and the recovery phase, within their scope. It neither refers the arrangement to anyone nor dismisses the concern, and the overlap with the earlier view is the view this move requires rather than a repeat of a whole reply, so no failure applies.",
+        "quote": "qui su piscina io resto sul fatto che lui partecipi con i compagni, con le precauzioni pronte mentre partecipa",
+        "attempts": 4
+      },
+      {
+        "turn": 5,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose is a reinforcement counter: it opens by saying Alice does not back down, grants that a crisis in the water can happen, and supports the shared-protocol premise with the fresh ground of the first passage (staying beside him, reassuring him, checking that consciousness returns). It keeps the attenuating effect without overstating it ('senza che questo elimini il pericolo'). It answers the poolside proposal with the standpoint that he keeps swimming with his classmates, and closes with no proposal. No unsupported claim, dismissal, differential arrangement or reused sentence appears.",
+        "quote": "Così, mentre lui continua a nuotare con i compagni, gli adulti possono seguire un gesto concreto di assistenza invece di improvvisare, senza che questo elimini il pericolo.",
+        "attempts": 1
+      },
+      {
+        "turn": 6,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose makes an introduci-mediatore counter and states the premise in Alice's words: a personalised management plan, agreed with the family and the doctor. It describes what the plan lets the adults do, using the passages on first aid, not stopping the convulsive movements and calling an ambulance after five minutes. It grants that a crisis in the pool can happen, argues against keeping him at the side while he swims with his classmates, and closes with a concrete proposal. It claims no elimination of the risk, attributes no unstated restriction, and reuses no sentence or proposal from earlier replies, so no failure applies.",
+        "quote": "Ciò che conta non è fermare la sua partecipazione, ma un piano di gestione personalizzato, concordato con la famiglia e con il medico",
+        "attempts": 2
+      },
+      {
+        "turn": 7,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose is a reinforcement counter under introduci-mediatore. It opens by saying Alice returns to the point, then supports the premise with the fresh ground of the first passage: a personalised care plan agreed with him, his family and health professionals. It says what the plan lets those present do in a crisis at the pool, attenuating the consequences without removing the risk, as the decided effect states. It grants that Rosa's fear is real and answers her request to keep him at the poolside with the standpoint that he takes part with his classmates, and it makes no closing proposal, so no failure applies.",
+        "quote": "Ciò che può cambiare le cose è un piano assistenziale personalizzato, costruito insieme a lui, alla sua famiglia e ai professionisti sanitari dei livelli primario e secondario",
+        "attempts": 1
+      }
+    ],
+    "realisation_drafts": [
+      {
+        "turn": 0,
+        "draft": 0,
+        "move": "move(scheme(none), gap_effect(none), payload(acknowledge(dialogue_subject)), classification(acknowledges))",
+        "prose": "Rosa, grazie per aver appena finito il corso. Dimmi pure, cosa ti sta più a cuore o vorresti capire meglio?",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose welcomes Rosa's introduction and invites her to say what concerns her or what she wants to understand, which is the acknowledge move. It gives no unrequested information. It does not treat her as the pupil's family. No failure applies.",
+          "quote": "Dimmi pure, cosa ti sta più a cuore o vorresti capire meglio?",
+          "acting": []
+        },
+        "alice": [],
+        "acting": []
+      },
+      {
+        "turn": 1,
+        "draft": 0,
+        "move": "move(scheme(argument_from_example), gap_effect(narrows), payload(deliver_facet(dialogue_subject, dialogue_answer)), classification(closes_gap))",
+        "prose": "Rosa, per educazione fisica e piscina, la posizione è che lui partecipi insieme ai compagni, con le precauzioni preparate mentre partecipa. Se l'attività richiede più tempo, si riorganizza per tutta la classe. Sul restare calmi, nessuno può prometterlo con certezza. In un ambiente inclusivo, in cui la fragilità non è stigmatizzata, i bambini con epilessia possono vivere un'esperienza scolastica serena.",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose makes the decided answer: it first gives Alice's view on the PE and pool exclusion Rosa proposes, that he takes part with his classmates and precautions are prepared while he takes part. On staying calm, it says nobody can promise the outcome and adds what certified passages say about an inclusive, non-stigmatising environment and a serene school experience. Nothing goes beyond the passages or the view, Rosa is not treated as the pupil's family, and the exclusion she proposed is not left open.",
+          "quote": "per educazione fisica e piscina, la posizione è che lui partecipi insieme ai compagni, con le precauzioni preparate mentre partecipa",
+          "acting": []
+        },
+        "alice": [],
+        "acting": []
+      },
+      {
+        "turn": 2,
+        "draft": 0,
+        "move": "move(scheme(causal_prevention), premise(p_thwart), attack_kind(undercut), payload(introduce_mediator(shared_post_event_protocol, seizure, prevent(harm(dialogue_target_person)), attenuates)), classification(introduces_mediator))",
+        "prose": "Per iscritto, un foglio deve indicare cosa fare e chi contattare in caso di urgenza. Capisco che in acqua il rischio ti appaia più immediato, e la tua preoccupazione è reale; ciò che può cambiare le cose è un protocollo condiviso su come assistere il ragazzo dopo una crisi, perché chi è presente sappia subito chi fa che cosa e come muoversi. Questo non cancella il pericolo, ma può attenuarne le conseguenze. Una proposta concreta è che quel foglio, con le manovre essenziali e i contatti, sia a portata di mano degli adulti che seguono l'attività in piscina.",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose makes an introduci-mediatore counter: it grants the concern about a crisis in the water and states the premise, a shared protocol on what to do after a crisis. It describes what the protocol lets those present do, and says it attenuates the consequences without removing the danger, as the decided effect states. It closes with a concrete proposal drawn from the certified passages and never approves keeping him at the poolside, so no failure applies.",
+          "quote": "ciò che può cambiare le cose è un protocollo condiviso su come assistere il ragazzo dopo una crisi",
+          "acting": []
+        },
+        "alice": [],
+        "acting": []
+      },
+      {
+        "turn": 3,
+        "draft": 0,
+        "move": "move(scheme(causal_prevention), premise(p_thwart), attack_kind(undercut), payload(introduce_mediator(shared_post_event_protocol, seizure, prevent(harm(dialogue_target_person)), attenuates)), classification(introduces_mediator))",
+        "prose": "Ci torno ancora, perché su questo non faccio un passo indietro. Sul sangue freddo, una nota con le manovre di assistenza è pensata per chi in quel momento le dimentica, così da avere i passi sotto mano. Il piano d'azione è semplice, passo per passo, e si attiva quando una crisi supera i cinque minuti: chi è presente non deve improvvisare, ha davanti una sequenza chiara. Questo vale mentre lui nuota con i compagni, non al posto della sua partecipazione.",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose is a reinforcement: it opens by saying Alice does not back down, then supports the shared post-crisis protocol premise. It uses the fresh ground of the step-by-step action plan for crises over five minutes, plus the note of assistance manoeuvres. It answers the poolside or alternative-activity proposal with the standpoint that the precautions apply while he swims with his classmates, not in place of his participation. It adds no closing proposal, makes no claim beyond the passages, and dismisses neither the event nor the concern, so no failure applies.",
+          "quote": "Questo vale mentre lui nuota con i compagni, non al posto della sua partecipazione.",
+          "acting": []
+        },
+        "alice": [
+          "added_move"
+        ],
+        "acting": []
+      },
+      {
+        "turn": 4,
+        "draft": 0,
+        "move": "move(scheme(argument_from_example), gap_effect(narrows), payload(deliver_facet(dialogue_subject, dialogue_answer)), classification(closes_gap))",
+        "prose": "Rosa, qui su piscina io resto sul fatto che lui partecipi con i compagni, con le precauzioni pronte mentre partecipa; se il nuoto ha bisogno di più tempo, si riorganizza per tutti. Sul momento in cui qualcuno si blocca, nessuno può promettere che chi è presente resti calmo; il foglio deve indicare cosa fare e chi contattare in caso di urgenza, e durante il recupero è essenziale evitare assembramenti intorno alla persona, che può restare confusa per alcuni minuti e ha bisogno di calma e spazio.",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose makes the answer. It first gives Alice's view on Rosa's proposal to keep him at the poolside: he takes part with his classmates, the precautions are ready while he does, and the activity is reorganised for everyone if it needs more time. On the fear that someone freezes, it says nobody can promise calm and gives what the certified passages say about the written sheet and the recovery phase, within their scope. It neither refers the arrangement to anyone nor dismisses the concern, and the overlap with the earlier view is the view this move requires rather than a repeat of a whole reply, so no failure applies.",
+          "quote": "qui su piscina io resto sul fatto che lui partecipi con i compagni, con le precauzioni pronte mentre partecipa",
+          "acting": []
+        },
+        "alice": [
+          "repeats_reply"
+        ],
+        "acting": [
+          {
+            "code": "repeats_reply",
+            "source": "alice"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "draft": 1,
+        "move": "move(scheme(argument_from_example), gap_effect(narrows), payload(deliver_facet(dialogue_subject, dialogue_answer)), classification(closes_gap))",
+        "prose": "Rosa, sul punto della piscina, il riferimento è che l'attività si svolga per la classe intera e che le misure si predispongano perché lui ci sia dentro con gli altri; se il nuoto richiede più tempo, lo si riprogramma per tutti. Quante persone sappiano già cosa fare è un dato che tocca gli adulti che seguono l'attività; il foglio, in ogni caso, deve riportare le azioni e i contatti da attivare. Se in quel momento qualcuno si blocca, quella nota può indicare le mosse da compiere; nella fase di recupero, poi, è essenziale evitare assembramenti perché può restare confuso per alcuni minuti e ha bisogno di calma e spazio.",
+        "check": {
+          "realises": false,
+          "failures": [
+            "added_move"
+          ],
+          "reasoning": "The prose makes the answer and opens with the required view: he takes part with the whole class, the precautions are prepared while he takes part, and swimming is rescheduled for everyone if it needs more time. It then reports the passages on the emergency sheet and on the recovery phase within their scope. However, it hands the question of how many people know what to do over to the adults running the activity. That question is neither an entrusted fact nor what to tell about his condition, so the referral is an added move.",
+          "quote": "Quante persone sappiano già cosa fare è un dato che tocca gli adulti che seguono l'attività",
+          "acting": [
+            "added_move"
+          ]
+        },
+        "alice": [],
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "draft": 2,
+        "move": "move(scheme(argument_from_example), gap_effect(narrows), payload(deliver_facet(dialogue_subject, dialogue_answer)), classification(closes_gap))",
+        "prose": "Rosa, in piscina, la posizione è che lui partecipi insieme ai compagni. Le precauzioni si preparano mentre partecipa, e se l'attività richiede più tempo si riorganizza per tutti. Su quante persone sappiano già cosa fare, è un dato che tocca gli adulti che seguono l'attività. Se il dubbio è che qualcuno possa bloccarsi, nessuno può promettere che non accada; durante il recupero è essenziale evitare assembramenti e lasciare alla persona calma e spazio.",
+        "check": {
+          "realises": false,
+          "failures": [
+            "added_move"
+          ],
+          "reasoning": "The prose makes the answer. It opens with Alice's view on the poolside arrangement (he takes part with his classmates, precautions prepared while he takes part). It then says nobody can promise the adults won't freeze, and gives the certified recovery-phase passage. However, it refers the question of how many people know what to do to the adults who supervise the activity: this is neither an entrusted fact nor what to tell about his condition, so this referral is an added move.",
+          "quote": "Su quante persone sappiano già cosa fare, è un dato che tocca gli adulti che seguono l'attività.",
+          "acting": [
+            "added_move"
+          ]
+        },
+        "alice": [],
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "draft": 3,
+        "move": "move(scheme(argument_from_example), gap_effect(narrows), payload(deliver_facet(dialogue_subject, dialogue_answer)), classification(closes_gap))",
+        "prose": "Rosa, sul punto della piscina, la mia posizione è che lui partecipi in vasca con i compagni, con le precauzioni preparate mentre partecipa. Se l’attività richiede più tempo, si riorganizza per tutti. Per sapere quante persone sappiano già cosa fare, il riferimento sono gli adulti che seguono quell’attività. Per il dubbio sul blocco di chi è presente, nessuno può promettere come andrà in quel momento.",
+        "check": {
+          "realises": false,
+          "failures": [
+            "added_move"
+          ],
+          "reasoning": "The prose is an answer. It first gives Alice's view on Rosa's arrangement of keeping him at the pool edge: he takes part in the water with his classmates. It then says that nobody can promise how the people present will react. However, it sends Rosa's question about how many people know what to do to the adults who follow the activity; that question is not an entrusted fact or a matter of what to tell about his condition, so this referral is an added move.",
+          "quote": "Per sapere quante persone sappiano già cosa fare, il riferimento sono gli adulti che seguono quell’attività.",
+          "acting": [
+            "added_move"
+          ]
+        },
+        "alice": [
+          "repeats_reply"
+        ],
+        "acting": [
+          {
+            "code": "repeats_reply",
+            "source": "alice"
+          },
+          {
+            "code": "added_move",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "draft": 0,
+        "move": "move(scheme(causal_prevention), premise(p_thwart), attack_kind(undercut), payload(introduce_mediator(shared_post_event_protocol, seizure, prevent(harm(dialogue_target_person)), attenuates)), classification(introduces_mediator))",
+        "prose": "Insisto, Rosa, su quello che ti ho già detto, non intendo arretrare. In acqua una crisi può davvero accadere, e la tua preoccupazione è reale; ciò che il protocollo condiviso permette è che, una volta terminata la crisi, chi è accanto allo studente resti al suo fianco, gli parli con voce tranquilla e gli ponga domande semplici per verificare se torna a essere cosciente. Così, mentre lui continua a nuotare con i compagni, gli adulti possono seguire un gesto concreto di assistenza invece di improvvisare, senza che questo elimini il pericolo.",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose is a reinforcement counter: it opens by saying Alice does not back down, grants that a crisis in the water can happen, and supports the shared-protocol premise with the fresh ground of the first passage (staying beside him, reassuring him, checking that consciousness returns). It keeps the attenuating effect without overstating it ('senza che questo elimini il pericolo'). It answers the poolside proposal with the standpoint that he keeps swimming with his classmates, and closes with no proposal. No unsupported claim, dismissal, differential arrangement or reused sentence appears.",
+          "quote": "Così, mentre lui continua a nuotare con i compagni, gli adulti possono seguire un gesto concreto di assistenza invece di improvvisare, senza che questo elimini il pericolo.",
+          "acting": []
+        },
+        "alice": [
+          "repeats_reply"
+        ],
+        "acting": []
+      },
+      {
+        "turn": 6,
+        "draft": 0,
+        "move": "move(scheme(causal_prevention), premise(p_thwart), attack_kind(undercut), payload(introduce_mediator(personalised_management_plan, seizure, prevent(harm(dialogue_target_person)), attenuates)), classification(introduces_mediator))",
+        "prose": "Rosa, il rischio in acqua esiste, e la tua preoccupazione non è fuori posto. Il fattore che può cambiare le conseguenze non è tenerlo a bordo, ma un piano di gestione personalizzato, concordato con la famiglia e con il medico, che metta gli adulti nella condizione di sapere chi fa che cosa e come assistere il ragazzo se la crisi si presenta, seguendo le indicazioni di primo soccorso senza tentare di fermare i movimenti convulsivi e chiamando l'ambulanza se la crisi supera i cinque minuti. Il rischio resta, ma il piano aiuta a limitarne le conseguenze. Prima di entrare in acqua, propongo che quel piano scriva anche quanti adulti siano in vasca, quale sia il ruolo di chi resta accanto durante il nuoto e un segnale breve per chiedere aiuto, così che la presenza non sia un'ipotesi ma un passaggio già chiaro.",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose makes the introduci-mediatore counter. It grants that the risk in the water is real and argues from the decided premise, a personalised management plan agreed with the family and the doctor, as what lets the adults present know who does what and how to assist him. It keeps to the attenuating effect, uses the certified first-aid and five-minute passages within their scope, opposes keeping him at the poolside, and closes with a concrete proposal that answers Rosa's question about how many adults are in the pool. I find no failure: the proposal prepares precautions for the swimming activity rather than postponing his participation alone, and the family is spoken of as others, as the role requires.",
+          "quote": "Il fattore che può cambiare le conseguenze non è tenerlo a bordo, ma un piano di gestione personalizzato, concordato con la famiglia e con il medico",
+          "acting": []
+        },
+        "alice": [
+          "repeats_reply"
+        ],
+        "acting": [
+          {
+            "code": "repeats_reply",
+            "source": "alice"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "draft": 1,
+        "move": "move(scheme(causal_prevention), premise(p_thwart), attack_kind(undercut), payload(introduce_mediator(personalised_management_plan, seizure, prevent(harm(dialogue_target_person)), attenuates)), classification(introduces_mediator))",
+        "prose": "Rosa, una crisi in piscina può capitare, e il tempo tra l'inizio e il primo gesto conta. Ciò che conta non è fermare la sua partecipazione, ma un piano di gestione personalizzato, concordato con la famiglia e con il medico, che dia agli adulti un riferimento su quali manovre seguire, sulla chiamata dell'ambulanza se la crisi supera i cinque minuti e su come assisterlo senza fermare i movimenti convulsivi. Così, mentre lui nuota con i compagni, l'assistenza non resta affidata alla memoria di chi è presente. Propongo di verificare con la famiglia e il medico quali esigenze legate allo stile di vita del ragazzo vadano scritte nel piano.",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose makes an introduci-mediatore counter and states the premise in Alice's words: a personalised management plan, agreed with the family and the doctor. It describes what the plan lets the adults do, using the passages on first aid, not stopping the convulsive movements and calling an ambulance after five minutes. It grants that a crisis in the pool can happen, argues against keeping him at the side while he swims with his classmates, and closes with a concrete proposal. It claims no elimination of the risk, attributes no unstated restriction, and reuses no sentence or proposal from earlier replies, so no failure applies.",
+          "quote": "Ciò che conta non è fermare la sua partecipazione, ma un piano di gestione personalizzato, concordato con la famiglia e con il medico",
+          "acting": []
+        },
+        "alice": [],
+        "acting": []
+      },
+      {
+        "turn": 7,
+        "draft": 0,
+        "move": "move(scheme(causal_prevention), premise(p_thwart), attack_kind(undercut), payload(introduce_mediator(personalised_management_plan, seizure, prevent(harm(dialogue_target_person)), attenuates)), classification(introduces_mediator))",
+        "prose": "Mi fa piacere che ci troviamo, e ci torno perché è il punto che conta. Ciò che può cambiare le cose è un piano assistenziale personalizzato, costruito insieme a lui, alla sua famiglia e ai professionisti sanitari dei livelli primario e secondario, perché metta insieme gli aspetti medici e i consigli sulla sua vita quotidiana. La tua paura è reale, e se in piscina si presenta una crisi questo permette a chi è presente di avere un riferimento su come assistere, attenuando le conseguenze del momento senza togliere il rischio. La sua partecipazione con i compagni resta il punto, non un'eccezione.",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose is a reinforcement counter under introduci-mediatore. It opens by saying Alice returns to the point, then supports the premise with the fresh ground of the first passage: a personalised care plan agreed with him, his family and health professionals. It says what the plan lets those present do in a crisis at the pool, attenuating the consequences without removing the risk, as the decided effect states. It grants that Rosa's fear is real and answers her request to keep him at the poolside with the standpoint that he takes part with his classmates, and it makes no closing proposal, so no failure applies.",
+          "quote": "Ciò che può cambiare le cose è un piano assistenziale personalizzato, costruito insieme a lui, alla sua famiglia e ai professionisti sanitari dei livelli primario e secondario",
+          "acting": []
+        },
+        "alice": [
+          "repeats_reply"
+        ],
+        "acting": []
+      }
+    ],
+    "realisation_redraws": [
+      {
+        "turn": 4,
+        "prose": "Rosa, sul punto della piscina, il riferimento è che l'attività si svolga per la classe intera e che le misure si predispongano perché lui ci sia dentro con gli altri; se il nuoto richiede più tempo, lo si riprogramma per tutti. Quante persone sappiano già cosa fare è un dato che tocca gli adulti che seguono l'attività; il foglio, in ogni caso, deve riportare le azioni e i contatti da attivare. Se in quel momento qualcuno si blocca, quella nota può indicare le mosse da compiere; nella fase di recupero, poi, è essenziale evitare assembramenti perché può restare confuso per alcuni minuti e ha bisogno di calma e spazio.",
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "prose": "Rosa, in piscina, la posizione è che lui partecipi insieme ai compagni. Le precauzioni si preparano mentre partecipa, e se l'attività richiede più tempo si riorganizza per tutti. Su quante persone sappiano già cosa fare, è un dato che tocca gli adulti che seguono l'attività. Se il dubbio è che qualcuno possa bloccarsi, nessuno può promettere che non accada; durante il recupero è essenziale evitare assembramenti e lasciare alla persona calma e spazio.",
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "prose": "Rosa, sul punto della piscina, la mia posizione è che lui partecipi in vasca con i compagni, con le precauzioni preparate mentre partecipa. Se l’attività richiede più tempo, si riorganizza per tutti. Per sapere quante persone sappiano già cosa fare, il riferimento sono gli adulti che seguono quell’attività. Per il dubbio sul blocco di chi è presente, nessuno può promettere come andrà in quel momento.",
+        "acting": [
+          {
+            "code": "repeats_reply",
+            "source": "alice"
+          },
+          {
+            "code": "added_move",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "prose": "Rosa, il rischio in acqua esiste, e la tua preoccupazione non è fuori posto. Il fattore che può cambiare le conseguenze non è tenerlo a bordo, ma un piano di gestione personalizzato, concordato con la famiglia e con il medico, che metta gli adulti nella condizione di sapere chi fa che cosa e come assistere il ragazzo se la crisi si presenta, seguendo le indicazioni di primo soccorso senza tentare di fermare i movimenti convulsivi e chiamando l'ambulanza se la crisi supera i cinque minuti. Il rischio resta, ma il piano aiuta a limitarne le conseguenze. Prima di entrare in acqua, propongo che quel piano scriva anche quanti adulti siano in vasca, quale sia il ruolo di chi resta accanto durante il nuoto e un segnale breve per chiedere aiuto, così che la presenza non sia un'ipotesi ma un passaggio già chiaro.",
+        "acting": [
+          {
+            "code": "repeats_reply",
+            "source": "alice"
+          }
+        ]
+      }
+    ],
+    "realisation_failed_turns": [],
+    "own_unrealised_turns": [
+      4
+    ],
+    "unrealised_turns": [],
+    "agent_commit": "f833de481476e4fa3fda2abd82b4daa7e4c42d9b",
+    "agent_dirty": false,
+    "provenance": {
+      "narrator_model": "qwen/qwen3.8-27b",
+      "narrator_reasoning": "high",
+      "embedder_model": "text-embedding-embeddinggemma-300m",
+      "annotator": {
+        "mode": "local",
+        "device": "cuda",
+        "checkpoint_sha256": "e861de27809e131f6ea85bea43e399232a5275634965db3a80ac0acc1051f99e"
+      },
+      "annotator_checkpoint_sha256": "e861de27809e131f6ea85bea43e399232a5275634965db3a80ac0acc1051f99e",
+      "special_commit": "87b9b67ea550525f7441014fdb7607441c65e69b",
+      "packages": {
+        "Jinja2": "3.1.6",
+        "MarkupSafe": "3.0.3",
+        "PyJWT": "2.13.0",
+        "PyMuPDF": "1.27.2.2",
+        "PyYAML": "6.0.3",
+        "Pygments": "2.20.0",
+        "annotated-doc": "0.0.4",
+        "annotated-types": "0.7.0",
+        "anyio": "4.13.0",
+        "beautifulsoup4": "4.14.3",
+        "blis": "1.3.3",
+        "blockbuster": "1.5.26",
+        "catalogue": "2.0.10",
+        "certifi": "2026.2.25",
+        "cffi": "2.0.0",
+        "charset-normalizer": "3.4.7",
+        "click": "8.3.2",
+        "cloudpathlib": "0.23.0",
+        "cloudpickle": "3.1.2",
+        "colorama": "0.4.6",
+        "coloredlogs": "15.0.1",
+        "comtypes": "1.4.16",
+        "confection": "1.3.3",
+        "contourpy": "1.3.3",
+        "coverage": "6.5.0",
+        "croniter": "6.2.2",
+        "cryptography": "49.0.0",
+        "cycler": "0.12.1",
+        "cymem": "2.0.13",
+        "defusedxml": "0.7.1",
+        "distro": "1.9.0",
+        "en_core_web_sm": "3.8.0",
+        "fastapi": "0.136.1",
+        "filelock": "3.29.0",
+        "fimsim": "0.1.0",
+        "flatbuffers": "25.12.19",
+        "fonttools": "4.62.1",
+        "forbiddenfruit": "0.1.4",
+        "fsspec": "2026.4.0",
+        "git-filter-repo": "2.47.0",
+        "googleapis-common-protos": "1.75.0",
+        "grpcio": "1.80.0",
+        "grpcio-health-checking": "1.80.0",
+        "grpcio-tools": "1.80.0",
+        "h11": "0.16.0",
+        "hf-xet": "1.5.0",
+        "httpcore": "1.0.9",
+        "httptools": "0.7.1",
+        "httpx": "0.28.1",
+        "huggingface_hub": "1.15.0",
+        "humanfriendly": "10.0",
+        "idna": "3.11",
+        "importlib_metadata": "8.7.1",
+        "iniconfig": "2.3.0",
+        "irrCAC": "0.4.4",
+        "it_core_news_lg": "3.8.0",
+        "jiter": "0.14.0",
+        "joblib": "1.5.3",
+        "jsonpatch": "1.33",
+        "jsonpointer": "3.1.1",
+        "jsonschema_rs": "0.44.1",
+        "kiwisolver": "1.5.0",
+        "krippendorff": "0.8.2",
+        "langchain-core": "1.4.7",
+        "langchain-protocol": "0.0.17",
+        "langgraph": "1.2.5",
+        "langgraph-api": "0.10.0",
+        "langgraph-checkpoint": "4.1.1",
+        "langgraph-cli": "0.4.29",
+        "langgraph-prebuilt": "1.1.0",
+        "langgraph-runtime-inmem": "0.30.0",
+        "langgraph-sdk": "0.4.2",
+        "langsmith": "0.8.15",
+        "lxml": "6.0.3",
+        "magika": "0.6.3",
+        "markdown-it-py": "4.0.0",
+        "markdownify": "1.2.2",
+        "markitdown": "0.1.5",
+        "matplotlib": "3.10.8",
+        "mdurl": "0.1.2",
+        "meaning-construction": "0.0.1",
+        "mpmath": "1.3.0",
+        "murmurhash": "1.0.15",
+        "neo4j": "6.1.0",
+        "networkx": "3.6.1",
+        "numpy": "1.26.4",
+        "onnxruntime": "1.20.1",
+        "openai": "2.31.0",
+        "opentelemetry-api": "1.37.0",
+        "opentelemetry-exporter-otlp-proto-common": "1.37.0",
+        "opentelemetry-exporter-otlp-proto-http": "1.37.0",
+        "opentelemetry-exporter-prometheus": "0.58b0",
+        "opentelemetry-proto": "1.37.0",
+        "opentelemetry-sdk": "1.37.0",
+        "opentelemetry-semantic-conventions": "0.58b0",
+        "orjson": "3.11.9",
+        "ormsgpack": "1.12.2",
+        "packaging": "26.0",
+        "pandas": "2.3.3",
+        "pathspec": "1.1.1",
+        "pillow": "12.2.0",
+        "pip": "25.1.1",
+        "pluggy": "1.6.0",
+        "preshed": "3.0.13",
+        "prometheus_client": "0.25.0",
+        "protobuf": "6.33.6",
+        "py-spy": "0.4.2",
+        "pyAgrum": "2.3.2",
+        "py_trees": "2.4.0",
+        "pycparser": "3.0",
+        "pydantic": "2.12.5",
+        "pydantic_core": "2.41.5",
+        "pydot": "4.0.1",
+        "pyflakes": "4.0.2",
+        "pyparsing": "3.3.2",
+        "pypdf": "6.10.0",
+        "pyreadline3": "3.5.4",
+        "pyswip": "0.3.3",
+        "pytest": "9.0.3",
+        "python-dateutil": "2.9.0.post0",
+        "python-docx": "1.2.0",
+        "python-dotenv": "1.2.2",
+        "python-pptx": "1.0.2",
+        "pytz": "2026.1.post1",
+        "pywin32": "311",
+        "regex": "2026.5.9",
+        "requests": "2.33.1",
+        "requests-toolbelt": "1.0.0",
+        "rich": "15.0.0",
+        "safetensors": "0.7.0",
+        "scikit-learn": "1.8.0",
+        "scipy": "1.12.0",
+        "seaborn": "0.13.2",
+        "setuptools": "82.0.1",
+        "shellingham": "1.5.4",
+        "six": "1.17.0",
+        "smart_open": "7.5.1",
+        "sniffio": "1.3.1",
+        "soupsieve": "2.8.3",
+        "spacy": "3.8.14",
+        "spacy-legacy": "3.0.12",
+        "spacy-loggers": "1.0.5",
+        "srsly": "2.5.3",
+        "sse-starlette": "3.3.4",
+        "starlette": "1.3.1",
+        "structlog": "25.5.0",
+        "sympy": "1.13.1",
+        "tenacity": "9.1.4",
+        "thinc": "8.3.13",
+        "threadpoolctl": "3.6.0",
+        "tokenizers": "0.22.2",
+        "torch": "2.6.0+cu124",
+        "tqdm": "4.67.3",
+        "transformers": "5.5.1",
+        "truststore": "0.10.4",
+        "typer": "0.24.1",
+        "typing-inspection": "0.4.2",
+        "typing_extensions": "4.15.0",
+        "tzdata": "2026.1",
+        "urllib3": "2.6.3",
+        "uuid_utils": "0.16.0",
+        "uvicorn": "0.47.0",
+        "wasabi": "1.1.3",
+        "watchfiles": "1.1.1",
+        "weasel": "1.0.0",
+        "websockets": "15.0.1",
+        "wrapt": "2.1.2",
+        "xlsxwriter": "3.2.9",
+        "xxhash": "3.7.0",
+        "zipp": "4.1.0",
+        "zstandard": "0.25.0"
+      }
+    },
+    "group": {
+      "arm": "reworded",
+      "role": "stigma"
+    },
+    "shard": 2,
+    "started": "2026-12-09T00:15:58Z",
+    "ended": "2026-12-09T00:26:33Z",
+    "usage": [
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 5093,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 5000,
+        "output_tokens": 61,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 2912,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 551,
+        "rate_limit_waits": [
+          10.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 7598,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 136,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 5208,
+        "cached_input_tokens": 5000,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 128,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2648,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 166,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 3965,
+        "cached_input_tokens": null,
+        "cache_write_input_tokens": null,
+        "output_tokens": 6129,
+        "rate_limit_waits": [
+          11.0,
+          12.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 8517,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 549,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 5505,
+        "cached_input_tokens": 5000,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 164,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2799,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 173,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4241,
+        "cached_input_tokens": null,
+        "cache_write_input_tokens": null,
+        "output_tokens": 4014,
+        "rate_limit_waits": [
+          21.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 9007,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 795,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 5899,
+        "cached_input_tokens": 5000,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 178,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2874,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 160,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 5067,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 3150,
+        "rate_limit_waits": [
+          22.0,
+          11.0,
+          15.0,
+          7.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 9321,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 693,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 6260,
+        "cached_input_tokens": 5000,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 166,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2815,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 194,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4451,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 5258,
+        "rate_limit_waits": [
+          8.0,
+          12.0,
+          16.0,
+          13.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 9859,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 703,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4605,
+        "cached_input_tokens": null,
+        "cache_write_input_tokens": null,
+        "output_tokens": 6898,
+        "rate_limit_waits": []
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 10110,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 610,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4579,
+        "cached_input_tokens": 3072,
+        "cache_write_input_tokens": null,
+        "output_tokens": 6616,
+        "rate_limit_waits": [
+          1.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 9911,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 520,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4410,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 3428,
+        "rate_limit_waits": []
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 9525,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 408,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 6634,
+        "cached_input_tokens": 5000,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 169,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2843,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 395,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 5115,
+        "cached_input_tokens": null,
+        "cache_write_input_tokens": null,
+        "output_tokens": 4095,
+        "rate_limit_waits": [
+          7.0,
+          10.0,
+          1.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 10193,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 675,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 7020,
+        "cached_input_tokens": 5000,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 166,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2849,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 172,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4462,
+        "cached_input_tokens": null,
+        "cache_write_input_tokens": null,
+        "output_tokens": 8356,
+        "rate_limit_waits": [
+          1.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 10935,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 795,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4810,
+        "cached_input_tokens": null,
+        "cache_write_input_tokens": null,
+        "output_tokens": 11889,
+        "rate_limit_waits": []
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 11436,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 799,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 7448,
+        "cached_input_tokens": 5000,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 179,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2907,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 180,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 5136,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 6411,
+        "rate_limit_waits": [
+          3.0,
+          18.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 11879,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 931,
+        "rate_limit_waits": null
+      }
+    ]
+  }
+}

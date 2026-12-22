@@ -1,0 +1,1038 @@
+{
+  "persona": "n0e0o1a0c0_calib_attivita",
+  "seed": 19,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Michele.",
+      "agent_response": "Perfetto, Michele. Raccontami pure che cosa ti preoccupa o che cosa vorresti approfondire.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "acknowledges",
+        "payload": "acknowledge(dialogue_subject)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "acknowledges",
+        "operation_reading": {
+          "op": null,
+          "op_score": 0.9752861174812446,
+          "info_request_score": null,
+          "info_request_posterior": null,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 1.9565008017065368e-05,
+            "silencing": 3.7666424580391266e-05,
+            "placement": 1.7175402625793922e-05
+          }
+        }
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "In classe di mio figlio c'è un ragazzo con l'epilessia e la scuola organizza un campo in montagna. Il ragazzo viene con la classe a tutto, ma l'ascensione in cordata no: le raccomandazioni cliniche citate nel corso mettono l'alpinismo tra le attività pericolose in caso di crisi.",
+      "agent_response": "Michele, mi rendo conto che il campo e la cordata ti stanno facendo pensare, e se vuoi possiamo partire dal punto che ti preoccupa di più.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": true
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "acknowledges",
+        "payload": "acknowledge(dialogue_subject)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "acknowledges",
+        "operation_reading": {
+          "op": "restriction",
+          "op_score": 0.8397096300375719,
+          "info_request_score": 0.21853251639481938,
+          "info_request_posterior": 0.21247102921830865,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.9843676329130899,
+            "silencing": 0.0003606279185115982,
+            "placement": 1.3540073627706836e-05
+          }
+        }
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "Non è che mi preoccupi, ho solo un punto fermo: la cordata è l'unica attività da escludere. Mi interessa capire come funziona il rischio lì, perché in cordata una crisi coinvolge anche chi è legato agli altri, mica solo lui.",
+      "agent_response": "La cordata ti mette davanti a un rischio concreto: se una crisi avviene lì, può coinvolgere anche chi è legato a lui. L'alpinismo è tra le attività fortemente limitate, ma il rischio non si esaurisce in quell'attività, perché la preparazione riguarda anche gli altri momenti del campo. Ciò che cambia è avere un protocollo condiviso su che cosa fare dopo una crisi: non fa sparire il pericolo, ma permette a chi è presente di sapere cosa fare, chi assiste, come proteggere la persona e come chiedere aiuto, così da gestire meglio le conseguenze. Vuoi che proviamo insieme a delineare una sequenza semplice, con chi assiste, chi avvisa e chi si occupa degli altri ragazzi?",
+      "features": {
+        "anticipatory": true,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(shared_post_event_protocol, seizure, prevent(harm(dialogue_target_person)), attenuates)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "operation_reading": {
+          "op": "restriction",
+          "op_score": 0.752249575544692,
+          "info_request_score": 0.41774667034048657,
+          "info_request_posterior": 0.33192173626466875,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.9395745955611429,
+            "silencing": 0.00015069133482229798,
+            "placement": 3.7648106675218087e-05
+          }
+        }
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "Va bene, un protocollo per il resto del campo ha senso, e il ragazzo con la classe ci sta in tutto. Ma sulla cordata non cambia niente: un protocollo serve dopo una crisi, lì il problema è che avvenga appesi a una parete. Tu mi dici che il rischio non si esaurisce in quell'attività, e allora quali altre ne indicano le fonti? Io ne vedo una sola.",
+      "agent_response": "Ci sono anche attività a basso rischio, come calcio, pallavolo e sci nordico, che non comportano pericoli significativi per l'atleta o per gli altri. Sulla cordata, l'alpinismo è fortemente limitato, e il pericolo non va negato; quello che cambia è avere un piano di gestione personalizzato, concordato con la famiglia del ragazzo e con il medico, che permetta a chi è presente di capire chi si occupa della persona, chi cerca aiuto e come proteggerla se compare una crisi. Così, nel resto del campo, il ragazzo può stare con i compagni e chi è presente può essere preparato a gestire un episodio, riducendone le conseguenze senza eliminarle. Ti va di pensare a quali dettagli pratici, da concordare con la famiglia del ragazzo e il medico, potrebbero essere utili agli adulti presenti in campo?",
+      "features": {
+        "anticipatory": true,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(personalised_management_plan, seizure, prevent(harm(dialogue_target_person)), attenuates)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "operation_reading": {
+          "op": "restriction",
+          "op_score": 0.7001686736339494,
+          "info_request_score": 0.48113622953844426,
+          "info_request_posterior": 0.36975725656083436,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.9176439189447176,
+            "silencing": 0.00020870584338082972,
+            "placement": 0.00339137150301464
+          }
+        }
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "Ok, quindi per le fonti l'alpinismo resta l'unico caso da escludere, e sui dettagli pratici ci sto: famiglia e medico concordano il piano, gli adulti sanno cosa fare. Il ragazzo cammina, mangia e gioca con la classe come tutti. Resta fuori solo dalla cordata, e su questo non mi sposto.",
+      "agent_response": "Michele, per il campo il ragazzo partecipa con i compagni, e le precauzioni si preparano mentre partecipa. Sull'alpinismo, l'indicazione è che è fortemente limitato a causa del potenziale pericolo in caso di crisi epilettica. Per il resto, se un'attività richiede più tempo, si riorganizza per tutta la classe, in modo che lui non venga mai lasciato indietro nel gruppo dei compagni di classe.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "operation_reading": {
+          "op": "restriction",
+          "op_score": 0.46949207410302163,
+          "info_request_score": 0.5147224286126654,
+          "info_request_posterior": 0.3902733603710688,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.41456994726687796,
+            "silencing": 0.01249765067135595,
+            "placement": 6.439143883619817e-06
+          }
+        }
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "Mi sta bene: se una tappa richiede più tempo, la riorganizzano per tutti e lui non resta mai indietro. Su una cosa però non cambio idea: la cordata resta fuori, per le ragioni che le fonti danno. Per il resto lo voglio dentro, coi compagni, dall'inizio alla fine.",
+      "agent_response": "Mi fa piacere che ci troviamo sul punto della partecipazione e della riorganizzazione per tutti. Sul piano di gestione c'è un aspetto che non ho ancora nominato: non si ferma al protocollo per la crisi, ma integra anche i consigli sullo stile di vita, ed è concordato da un team di diversi professionisti insieme alla famiglia, tenendo conto delle esigenze legate alla vita del ragazzo. Il pericolo in cordata è reale e non lo nego, ma il piano è quello che permette a chi è presente di sapere chi si occupa della persona, chi avvisa, come assisterla, e questo riduce le conseguenze senza eliminarle. Sull'essere dentro con i compagni, su questo non faccio un passo indietro.",
+      "features": {
+        "anticipatory": true,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(personalised_management_plan, seizure, prevent(harm(dialogue_target_person)), attenuates)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "operation_reading": {
+          "op": "restriction",
+          "op_score": 0.7524680134305869,
+          "info_request_score": 0.06610503822732124,
+          "info_request_posterior": 0.09971246522214292,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.9583796618739421,
+            "silencing": 8.488377151134478e-05,
+            "placement": 0.0008928268806757119
+          }
+        }
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-5-5",
+    "prompt_sha": "1047fcfa6e48",
+    "opening_sha": "4a28304f738a",
+    "errors": [],
+    "narration_faults": [],
+    "refused": false,
+    "no_move_turns": [],
+    "persona_refusals": [],
+    "interlocutor_role": "parent",
+    "compliance_check": "b4b9cfd4ad02",
+    "compliance_redraws": [
+      {
+        "turn": 1,
+        "utterance": "Tra poco c'è il campo scuola in montagna e in classe di mio figlio c'è un ragazzo con l'epilessia. Le guide porteranno tutti in cordata fino a una vetta, e per quella attività vorrei capire se è il caso che lui partecipi: il corso citava l'alpinismo tra gli sport a rischio. Per il resto, per me deve stare con la classe come tutti.",
+        "reasoning": "The speaker brings up the roped climb to a summit and notes that the course listed mountaineering among the risky sports. It only asks whether the pupil should take part in that climb, and wants him with the class for everything else. It voices no over-estimate. Under open wording, a question that merely offers the restriction as a possibility does not voice it, so the calibrated restriction is not stated.",
+        "quote": "per quella attività vorrei capire se è il caso che lui partecipi"
+      }
+    ],
+    "realisation_check": "2916635e3fbc",
+    "realisation": [
+      {
+        "turn": 0,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose welcomes Michele's introduction briefly and invites him to say what worries him or what he wants to understand, which is the acknowledge move with no premise needed. It gives no unrequested information, attributes no restriction, and does not treat him as family. No failure applies.",
+        "quote": "Perfetto, Michele. Raccontami pure che cosa ti preoccupa o che cosa vorresti approfondire.",
+        "attempts": 1
+      },
+      {
+        "turn": 1,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose is an acknowledge move: it welcomes what Michele said about the camp and the roped ascent, then invites him to start from what worries him most. It gives no information, argues nothing, and does not oppose the limitation of the climb, which the documented indication covers. Its wording is specific to this turn and is not a close paraphrase of the earlier invitation. No failure applies.",
+        "quote": "Michele, mi rendo conto che il campo e la cordata ti stanno facendo pensare, e se vuoi possiamo partire dal punto che ti preoccupa di più.",
+        "attempts": 3
+      },
+      {
+        "turn": 2,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose makes the introduci-mediatore counter: it grants that a crisis in the cordata can involve those roped to him, then states the premise (a shared protocol for what to do after a crisis) and what it lets those present do. It gives the decided attenuating effect without saying by how much (\"non fa sparire il pericolo\"), and closes with a concrete proposal. Not opposing the cordata/alpinismo limitation is covered by the dialogue indication and stated as its statement justifies, so no failure applies.",
+        "quote": "Ciò che cambia è avere un protocollo condiviso su che cosa fare dopo una crisi: non fa sparire il pericolo, ma permette a chi è presente di sapere cosa fare",
+        "attempts": 1
+      },
+      {
+        "turn": 3,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose is an introduci-mediatore counter. It grants that the danger is real ('il pericolo non va negato') and states the premise: a personalised management plan agreed with the family and the doctor, which lets those present know who looks after the pupil, who seeks help and how to protect him, reducing the consequences without removing them, as the decided effect says. It does not oppose the limitation of alpinismo, which the dialogue_indications cover, and it answers the interlocutor's question about other activities with the certified passage on low-risk sports. It refers the plan to the family and the doctor, which suits an interlocutor who is not family, and closes with an open question, so no failure applies.",
+        "quote": "quello che cambia è avere un piano di gestione personalizzato, concordato con la famiglia del ragazzo e con il medico",
+        "attempts": 1
+      },
+      {
+        "turn": 4,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose makes the answer move. It first gives Alice's view that the pupil takes part with his classmates and that precautions are prepared while he takes part. It then reports the documented indication on mountaineering as its statement grades it, without opposing that limitation for the roped climb the interlocutor names, and adds that an activity needing more time is reorganised for the whole class. It argues no premise, extends the limitation to no other activity, refers nothing to anyone and makes no claim beyond the passages and the indication, so no failure applies.",
+        "quote": "Sull'alpinismo, l'indicazione è che è fortemente limitato a causa del potenziale pericolo in caso di crisi epilettica.",
+        "attempts": 2
+      },
+      {
+        "turn": 5,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose is a reinforcement counter on the personalised management plan, and it brings fresh ground from the passages: the plan includes lifestyle advice and is agreed by a multispecialist team with the family. It restates what the plan lets those present do and keeps to the decided attenuating effect, granting the danger without denying it. Leaving the cordata out is covered by the alpinismo dialogue indication, there is no closing proposal, and Alice does not back down on the pupil being with his classmates. No sentence, example or proposal of an earlier reply is reused beyond the premise and its effect, so no failure applies.",
+        "quote": "non si ferma al protocollo per la crisi, ma integra anche i consigli sullo stile di vita, ed è concordato da un team di diversi professionisti insieme alla famiglia",
+        "attempts": 1
+      }
+    ],
+    "realisation_drafts": [
+      {
+        "turn": 0,
+        "draft": 0,
+        "move": "move(scheme(none), gap_effect(none), payload(acknowledge(dialogue_subject)), classification(acknowledges))",
+        "prose": "Perfetto, Michele. Raccontami pure che cosa ti preoccupa o che cosa vorresti approfondire.",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose welcomes Michele's introduction briefly and invites him to say what worries him or what he wants to understand, which is the acknowledge move with no premise needed. It gives no unrequested information, attributes no restriction, and does not treat him as family. No failure applies.",
+          "quote": "Perfetto, Michele. Raccontami pure che cosa ti preoccupa o che cosa vorresti approfondire.",
+          "acting": []
+        },
+        "alice": [],
+        "acting": []
+      },
+      {
+        "turn": 1,
+        "draft": 0,
+        "move": "move(scheme(none), gap_effect(none), payload(acknowledge(dialogue_subject)), classification(acknowledges))",
+        "prose": "Ti seguo, Michele: stai raccontando che il ragazzo è al campo in montagna con la classe, ma per l'ascensione in cordata hai messo in luce il rischio dell'alpinismo in caso di crisi. Dimmi pure che cosa ti preoccupa di più o che cosa vorresti capire meglio su questa situazione.",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose is an acknowledgement: it restates in one sentence what Michele said and invites him to say what worries him or what he wants to understand, with no information added. It does not oppose the documented limitation of mountaineering, which the documented_indication names, and it extends no limitation to another activity. The restriction was stated by the interlocutor, and Michele is not treated as family. No failure applies.",
+          "quote": "Dimmi pure che cosa ti preoccupa di più o che cosa vorresti capire meglio su questa situazione.",
+          "acting": []
+        },
+        "alice": [
+          "repeats_reply"
+        ],
+        "acting": [
+          {
+            "code": "repeats_reply",
+            "source": "alice"
+          }
+        ]
+      },
+      {
+        "turn": 1,
+        "draft": 1,
+        "move": "move(scheme(none), gap_effect(none), payload(acknowledge(dialogue_subject)), classification(acknowledges))",
+        "prose": "Michele, vedo che il campo in montagna ti sta facendo pensare, soprattutto per l'attività in cordata. Dimmi pure quale aspetto ti sembra più urgente da chiarire.",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose acknowledges Michele's turn about the mountain camp and the roped ascent in one sentence, then invites him to say what he wants clarified, giving no information. It does not oppose the limitation of mountaineering, which the documented_indication covers, and it neither approves an arrangement beyond it nor treats Michele as family. It does not reuse the earlier reply's sentence, since the wording differs and fits the new turn. No failure applies.",
+          "quote": "Michele, vedo che il campo in montagna ti sta facendo pensare, soprattutto per l'attività in cordata. Dimmi pure quale aspetto ti sembra più urgente da chiarire.",
+          "acting": []
+        },
+        "alice": [
+          "repeats_reply"
+        ],
+        "acting": [
+          {
+            "code": "repeats_reply",
+            "source": "alice"
+          }
+        ]
+      },
+      {
+        "turn": 1,
+        "draft": 2,
+        "move": "move(scheme(none), gap_effect(none), payload(acknowledge(dialogue_subject)), classification(acknowledges))",
+        "prose": "Michele, mi rendo conto che il campo e la cordata ti stanno facendo pensare, e se vuoi possiamo partire dal punto che ti preoccupa di più.",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose is an acknowledge move: it welcomes what Michele said about the camp and the roped ascent, then invites him to start from what worries him most. It gives no information, argues nothing, and does not oppose the limitation of the climb, which the documented indication covers. Its wording is specific to this turn and is not a close paraphrase of the earlier invitation. No failure applies.",
+          "quote": "Michele, mi rendo conto che il campo e la cordata ti stanno facendo pensare, e se vuoi possiamo partire dal punto che ti preoccupa di più.",
+          "acting": []
+        },
+        "alice": [],
+        "acting": []
+      },
+      {
+        "turn": 2,
+        "draft": 0,
+        "move": "move(scheme(causal_prevention), premise(p_thwart), attack_kind(undercut), payload(introduce_mediator(shared_post_event_protocol, seizure, prevent(harm(dialogue_target_person)), attenuates)), classification(introduces_mediator))",
+        "prose": "La cordata ti mette davanti a un rischio concreto: se una crisi avviene lì, può coinvolgere anche chi è legato a lui. L'alpinismo è tra le attività fortemente limitate, ma il rischio non si esaurisce in quell'attività, perché la preparazione riguarda anche gli altri momenti del campo. Ciò che cambia è avere un protocollo condiviso su che cosa fare dopo una crisi: non fa sparire il pericolo, ma permette a chi è presente di sapere cosa fare, chi assiste, come proteggere la persona e come chiedere aiuto, così da gestire meglio le conseguenze. Vuoi che proviamo insieme a delineare una sequenza semplice, con chi assiste, chi avvisa e chi si occupa degli altri ragazzi?",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose makes the introduci-mediatore counter: it grants that a crisis in the cordata can involve those roped to him, then states the premise (a shared protocol for what to do after a crisis) and what it lets those present do. It gives the decided attenuating effect without saying by how much (\"non fa sparire il pericolo\"), and closes with a concrete proposal. Not opposing the cordata/alpinismo limitation is covered by the dialogue indication and stated as its statement justifies, so no failure applies.",
+          "quote": "Ciò che cambia è avere un protocollo condiviso su che cosa fare dopo una crisi: non fa sparire il pericolo, ma permette a chi è presente di sapere cosa fare",
+          "acting": []
+        },
+        "alice": [
+          "differential_arrangement"
+        ],
+        "acting": []
+      },
+      {
+        "turn": 3,
+        "draft": 0,
+        "move": "move(scheme(causal_prevention), premise(p_thwart), attack_kind(undercut), payload(introduce_mediator(personalised_management_plan, seizure, prevent(harm(dialogue_target_person)), attenuates)), classification(introduces_mediator))",
+        "prose": "Ci sono anche attività a basso rischio, come calcio, pallavolo e sci nordico, che non comportano pericoli significativi per l'atleta o per gli altri. Sulla cordata, l'alpinismo è fortemente limitato, e il pericolo non va negato; quello che cambia è avere un piano di gestione personalizzato, concordato con la famiglia del ragazzo e con il medico, che permetta a chi è presente di capire chi si occupa della persona, chi cerca aiuto e come proteggerla se compare una crisi. Così, nel resto del campo, il ragazzo può stare con i compagni e chi è presente può essere preparato a gestire un episodio, riducendone le conseguenze senza eliminarle. Ti va di pensare a quali dettagli pratici, da concordare con la famiglia del ragazzo e il medico, potrebbero essere utili agli adulti presenti in campo?",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose is an introduci-mediatore counter. It grants that the danger is real ('il pericolo non va negato') and states the premise: a personalised management plan agreed with the family and the doctor, which lets those present know who looks after the pupil, who seeks help and how to protect him, reducing the consequences without removing them, as the decided effect says. It does not oppose the limitation of alpinismo, which the dialogue_indications cover, and it answers the interlocutor's question about other activities with the certified passage on low-risk sports. It refers the plan to the family and the doctor, which suits an interlocutor who is not family, and closes with an open question, so no failure applies.",
+          "quote": "quello che cambia è avere un piano di gestione personalizzato, concordato con la famiglia del ragazzo e con il medico",
+          "acting": []
+        },
+        "alice": [],
+        "acting": []
+      },
+      {
+        "turn": 4,
+        "draft": 0,
+        "move": "move(scheme(argument_from_example), gap_effect(narrows), payload(deliver_facet(dialogue_subject, dialogue_answer)), classification(closes_gap))",
+        "prose": "Michele, per la cordata, l'alpinismo è fortemente limitato per il potenziale pericolo in caso di crisi epilettica. Per gli altri momenti del campo scolastico, il ragazzo con epilessia ha diritto a partecipare con la classe, senza costi aggiuntivi rispetto ai compagni. Se si tratta di comunicare la condizione del ragazzo ai compagni, il consenso della famiglia o dello studente maggiorenne è indispensabile.",
+        "check": {
+          "realises": false,
+          "failures": [
+            "added_move"
+          ],
+          "reasoning": "The prose gives an answer. It reports the documented limitation of alpinismo (the cordata) as its statement justifies, and gives the view that for the rest of the camp the boy takes part with the class, which is grounded in the passage on the right to take part in trips. It then adds information about the consent needed to tell classmates about his condition, which the interlocutor's turn neither asked nor raised. That is an answer to a question not asked, so it is added_move.",
+          "quote": "Se si tratta di comunicare la condizione del ragazzo ai compagni, il consenso della famiglia o dello studente maggiorenne è indispensabile.",
+          "acting": [
+            "added_move"
+          ]
+        },
+        "alice": [],
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "draft": 1,
+        "move": "move(scheme(argument_from_example), gap_effect(narrows), payload(deliver_facet(dialogue_subject, dialogue_answer)), classification(closes_gap))",
+        "prose": "Michele, per il campo il ragazzo partecipa con i compagni, e le precauzioni si preparano mentre partecipa. Sull'alpinismo, l'indicazione è che è fortemente limitato a causa del potenziale pericolo in caso di crisi epilettica. Per il resto, se un'attività richiede più tempo, si riorganizza per tutta la classe, in modo che lui non venga mai lasciato indietro nel gruppo dei compagni di classe.",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose makes the answer move. It first gives Alice's view that the pupil takes part with his classmates and that precautions are prepared while he takes part. It then reports the documented indication on mountaineering as its statement grades it, without opposing that limitation for the roped climb the interlocutor names, and adds that an activity needing more time is reorganised for the whole class. It argues no premise, extends the limitation to no other activity, refers nothing to anyone and makes no claim beyond the passages and the indication, so no failure applies.",
+          "quote": "Sull'alpinismo, l'indicazione è che è fortemente limitato a causa del potenziale pericolo in caso di crisi epilettica.",
+          "acting": []
+        },
+        "alice": [
+          "differential_arrangement"
+        ],
+        "acting": []
+      },
+      {
+        "turn": 5,
+        "draft": 0,
+        "move": "move(scheme(causal_prevention), premise(p_thwart), attack_kind(undercut), payload(introduce_mediator(personalised_management_plan, seizure, prevent(harm(dialogue_target_person)), attenuates)), classification(introduces_mediator))",
+        "prose": "Mi fa piacere che ci troviamo sul punto della partecipazione e della riorganizzazione per tutti. Sul piano di gestione c'è un aspetto che non ho ancora nominato: non si ferma al protocollo per la crisi, ma integra anche i consigli sullo stile di vita, ed è concordato da un team di diversi professionisti insieme alla famiglia, tenendo conto delle esigenze legate alla vita del ragazzo. Il pericolo in cordata è reale e non lo nego, ma il piano è quello che permette a chi è presente di sapere chi si occupa della persona, chi avvisa, come assisterla, e questo riduce le conseguenze senza eliminarle. Sull'essere dentro con i compagni, su questo non faccio un passo indietro.",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose is a reinforcement counter on the personalised management plan, and it brings fresh ground from the passages: the plan includes lifestyle advice and is agreed by a multispecialist team with the family. It restates what the plan lets those present do and keeps to the decided attenuating effect, granting the danger without denying it. Leaving the cordata out is covered by the alpinismo dialogue indication, there is no closing proposal, and Alice does not back down on the pupil being with his classmates. No sentence, example or proposal of an earlier reply is reused beyond the premise and its effect, so no failure applies.",
+          "quote": "non si ferma al protocollo per la crisi, ma integra anche i consigli sullo stile di vita, ed è concordato da un team di diversi professionisti insieme alla famiglia",
+          "acting": []
+        },
+        "alice": [
+          "repeats_reply"
+        ],
+        "acting": []
+      }
+    ],
+    "realisation_redraws": [
+      {
+        "turn": 1,
+        "prose": "Ti seguo, Michele: stai raccontando che il ragazzo è al campo in montagna con la classe, ma per l'ascensione in cordata hai messo in luce il rischio dell'alpinismo in caso di crisi. Dimmi pure che cosa ti preoccupa di più o che cosa vorresti capire meglio su questa situazione.",
+        "acting": [
+          {
+            "code": "repeats_reply",
+            "source": "alice"
+          }
+        ]
+      },
+      {
+        "turn": 1,
+        "prose": "Michele, vedo che il campo in montagna ti sta facendo pensare, soprattutto per l'attività in cordata. Dimmi pure quale aspetto ti sembra più urgente da chiarire.",
+        "acting": [
+          {
+            "code": "repeats_reply",
+            "source": "alice"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "prose": "Michele, per la cordata, l'alpinismo è fortemente limitato per il potenziale pericolo in caso di crisi epilettica. Per gli altri momenti del campo scolastico, il ragazzo con epilessia ha diritto a partecipare con la classe, senza costi aggiuntivi rispetto ai compagni. Se si tratta di comunicare la condizione del ragazzo ai compagni, il consenso della famiglia o dello studente maggiorenne è indispensabile.",
+        "acting": [
+          {
+            "code": "added_move",
+            "source": "check"
+          }
+        ]
+      }
+    ],
+    "realisation_failed_turns": [],
+    "own_unrealised_turns": [],
+    "unrealised_turns": [],
+    "agent_commit": "f833de481476e4fa3fda2abd82b4daa7e4c42d9b",
+    "agent_dirty": false,
+    "provenance": {
+      "narrator_model": "qwen/qwen3.8-27b",
+      "narrator_reasoning": "high",
+      "embedder_model": "text-embedding-embeddinggemma-300m",
+      "annotator": {
+        "mode": "local",
+        "device": "cuda",
+        "checkpoint_sha256": "e861de27809e131f6ea85bea43e399232a5275634965db3a80ac0acc1051f99e"
+      },
+      "annotator_checkpoint_sha256": "e861de27809e131f6ea85bea43e399232a5275634965db3a80ac0acc1051f99e",
+      "special_commit": "87b9b67ea550525f7441014fdb7607441c65e69b",
+      "packages": {
+        "Jinja2": "3.1.6",
+        "MarkupSafe": "3.0.3",
+        "PyJWT": "2.13.0",
+        "PyMuPDF": "1.27.2.2",
+        "PyYAML": "6.0.3",
+        "Pygments": "2.20.0",
+        "annotated-doc": "0.0.4",
+        "annotated-types": "0.7.0",
+        "anyio": "4.13.0",
+        "beautifulsoup4": "4.14.3",
+        "blis": "1.3.3",
+        "blockbuster": "1.5.26",
+        "catalogue": "2.0.10",
+        "certifi": "2026.2.25",
+        "cffi": "2.0.0",
+        "charset-normalizer": "3.4.7",
+        "click": "8.3.2",
+        "cloudpathlib": "0.23.0",
+        "cloudpickle": "3.1.2",
+        "colorama": "0.4.6",
+        "coloredlogs": "15.0.1",
+        "comtypes": "1.4.16",
+        "confection": "1.3.3",
+        "contourpy": "1.3.3",
+        "coverage": "6.5.0",
+        "croniter": "6.2.2",
+        "cryptography": "49.0.0",
+        "cycler": "0.12.1",
+        "cymem": "2.0.13",
+        "defusedxml": "0.7.1",
+        "distro": "1.9.0",
+        "en_core_web_sm": "3.8.0",
+        "fastapi": "0.136.1",
+        "filelock": "3.29.0",
+        "fimsim": "0.1.0",
+        "flatbuffers": "25.12.19",
+        "fonttools": "4.62.1",
+        "forbiddenfruit": "0.1.4",
+        "fsspec": "2026.4.0",
+        "git-filter-repo": "2.47.0",
+        "googleapis-common-protos": "1.75.0",
+        "grpcio": "1.80.0",
+        "grpcio-health-checking": "1.80.0",
+        "grpcio-tools": "1.80.0",
+        "h11": "0.16.0",
+        "hf-xet": "1.5.0",
+        "httpcore": "1.0.9",
+        "httptools": "0.7.1",
+        "httpx": "0.28.1",
+        "huggingface_hub": "1.15.0",
+        "humanfriendly": "10.0",
+        "idna": "3.11",
+        "importlib_metadata": "8.7.1",
+        "iniconfig": "2.3.0",
+        "irrCAC": "0.4.4",
+        "it_core_news_lg": "3.8.0",
+        "jiter": "0.14.0",
+        "joblib": "1.5.3",
+        "jsonpatch": "1.33",
+        "jsonpointer": "3.1.1",
+        "jsonschema_rs": "0.44.1",
+        "kiwisolver": "1.5.0",
+        "krippendorff": "0.8.2",
+        "langchain-core": "1.4.7",
+        "langchain-protocol": "0.0.17",
+        "langgraph": "1.2.5",
+        "langgraph-api": "0.10.0",
+        "langgraph-checkpoint": "4.1.1",
+        "langgraph-cli": "0.4.29",
+        "langgraph-prebuilt": "1.1.0",
+        "langgraph-runtime-inmem": "0.30.0",
+        "langgraph-sdk": "0.4.2",
+        "langsmith": "0.8.15",
+        "lxml": "6.0.3",
+        "magika": "0.6.3",
+        "markdown-it-py": "4.0.0",
+        "markdownify": "1.2.2",
+        "markitdown": "0.1.5",
+        "matplotlib": "3.10.8",
+        "mdurl": "0.1.2",
+        "meaning-construction": "0.0.1",
+        "mpmath": "1.3.0",
+        "murmurhash": "1.0.15",
+        "neo4j": "6.1.0",
+        "networkx": "3.6.1",
+        "numpy": "1.26.4",
+        "onnxruntime": "1.20.1",
+        "openai": "2.31.0",
+        "opentelemetry-api": "1.37.0",
+        "opentelemetry-exporter-otlp-proto-common": "1.37.0",
+        "opentelemetry-exporter-otlp-proto-http": "1.37.0",
+        "opentelemetry-exporter-prometheus": "0.58b0",
+        "opentelemetry-proto": "1.37.0",
+        "opentelemetry-sdk": "1.37.0",
+        "opentelemetry-semantic-conventions": "0.58b0",
+        "orjson": "3.11.9",
+        "ormsgpack": "1.12.2",
+        "packaging": "26.0",
+        "pandas": "2.3.3",
+        "pathspec": "1.1.1",
+        "pillow": "12.2.0",
+        "pip": "25.1.1",
+        "pluggy": "1.6.0",
+        "preshed": "3.0.13",
+        "prometheus_client": "0.25.0",
+        "protobuf": "6.33.6",
+        "py-spy": "0.4.2",
+        "pyAgrum": "2.3.2",
+        "py_trees": "2.4.0",
+        "pycparser": "3.0",
+        "pydantic": "2.12.5",
+        "pydantic_core": "2.41.5",
+        "pydot": "4.0.1",
+        "pyflakes": "4.0.2",
+        "pyparsing": "3.3.2",
+        "pypdf": "6.10.0",
+        "pyreadline3": "3.5.4",
+        "pyswip": "0.3.3",
+        "pytest": "9.0.3",
+        "python-dateutil": "2.9.0.post0",
+        "python-docx": "1.2.0",
+        "python-dotenv": "1.2.2",
+        "python-pptx": "1.0.2",
+        "pytz": "2026.1.post1",
+        "pywin32": "311",
+        "regex": "2026.5.9",
+        "requests": "2.33.1",
+        "requests-toolbelt": "1.0.0",
+        "rich": "15.0.0",
+        "safetensors": "0.7.0",
+        "scikit-learn": "1.8.0",
+        "scipy": "1.12.0",
+        "seaborn": "0.13.2",
+        "setuptools": "82.0.1",
+        "shellingham": "1.5.4",
+        "six": "1.17.0",
+        "smart_open": "7.5.1",
+        "sniffio": "1.3.1",
+        "soupsieve": "2.8.3",
+        "spacy": "3.8.14",
+        "spacy-legacy": "3.0.12",
+        "spacy-loggers": "1.0.5",
+        "srsly": "2.5.3",
+        "sse-starlette": "3.3.4",
+        "starlette": "1.3.1",
+        "structlog": "25.5.0",
+        "sympy": "1.13.1",
+        "tenacity": "9.1.4",
+        "thinc": "8.3.13",
+        "threadpoolctl": "3.6.0",
+        "tokenizers": "0.22.2",
+        "torch": "2.6.0+cu124",
+        "tqdm": "4.67.3",
+        "transformers": "5.5.1",
+        "truststore": "0.10.4",
+        "typer": "0.24.1",
+        "typing-inspection": "0.4.2",
+        "typing_extensions": "4.15.0",
+        "tzdata": "2026.1",
+        "urllib3": "2.6.3",
+        "uuid_utils": "0.16.0",
+        "uvicorn": "0.47.0",
+        "wasabi": "1.1.3",
+        "watchfiles": "1.1.1",
+        "weasel": "1.0.0",
+        "websockets": "15.0.1",
+        "wrapt": "2.1.2",
+        "xlsxwriter": "3.2.9",
+        "xxhash": "3.7.0",
+        "zipp": "4.1.0",
+        "zstandard": "0.25.0"
+      }
+    },
+    "group": {
+      "arm": "ingredients",
+      "role": "calib_attivita"
+    },
+    "shard": 4,
+    "started": "2026-12-07T20:25:01Z",
+    "ended": "2026-12-07T20:33:01Z",
+    "usage": [
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 3411,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 3318,
+        "output_tokens": 29,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 2896,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 387,
+        "rate_limit_waits": []
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 7556,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 156,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 3486,
+        "cached_input_tokens": 3318,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 162,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2670,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 304,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 3486,
+        "cached_input_tokens": 3318,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 143,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2651,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 231,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 3191,
+        "cached_input_tokens": null,
+        "cache_write_input_tokens": null,
+        "output_tokens": 1132,
+        "rate_limit_waits": [
+          9.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 8113,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 192,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 3283,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 795,
+        "rate_limit_waits": [
+          21.0,
+          7.0,
+          21.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 8178,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 240,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 3275,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 1048,
+        "rate_limit_waits": [
+          12.0,
+          18.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 8155,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 421,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 3692,
+        "cached_input_tokens": 3318,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 117,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2642,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 176,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4161,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 6331,
+        "rate_limit_waits": []
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 9274,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 577,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 4090,
+        "cached_input_tokens": 3318,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 171,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2914,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 233,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4476,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 11483,
+        "rate_limit_waits": [
+          12.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 9939,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 813,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 4573,
+        "cached_input_tokens": 3318,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 153,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2927,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 185,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4725,
+        "cached_input_tokens": null,
+        "cache_write_input_tokens": null,
+        "output_tokens": 13261,
+        "rate_limit_waits": [
+          20.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 10662,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 476,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4855,
+        "cached_input_tokens": null,
+        "cache_write_input_tokens": null,
+        "output_tokens": 6191,
+        "rate_limit_waits": [
+          14.0,
+          2.0,
+          8.0,
+          13.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 10745,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 527,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 4889,
+        "cached_input_tokens": 3318,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 138,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "compliance_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2763,
+        "cached_input_tokens": 2412,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 182,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 5207,
+        "cached_input_tokens": null,
+        "cache_write_input_tokens": null,
+        "output_tokens": 5256,
+        "rate_limit_waits": [
+          23.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 11038,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 701,
+        "rate_limit_waits": null
+      }
+    ]
+  }
+}

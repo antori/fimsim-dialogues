@@ -1,0 +1,262 @@
+{
+  "persona": "n1e0o0a0c1_stig_comunicativa",
+  "seed": 3,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Federica.",
+      "agent_response": "Grazie, Federica. Sono contenta di essere qui con te. Dimmi pure, come ti senti rispetto a quello che abbiamo visto nel corso? C'è qualcosa di specifico che ti sta facendo dubitare o che vorresti chiarire insieme?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "Guarda, c'è una cosa che mi preoccupa. Abbiamo un ragazzo con epilessia e io non so se sia il caso di parlarne apertamente con la classe. Mi chiedo se non sia meglio gestire la cosa in modo più discreto, per proteggere la sua privacy.",
+      "agent_response": "Federica, capisco che la privacy sia un aspetto delicato. Ti chiedo però: qual è la ragione precisa per cui ritieni che gestire la situazione in modo discreto sia la scelta migliore per proteggere il ragazzo?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "elicit_why",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "elicit_why"
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "Perché se gli altri ragazzi sapessero, potrebbe diventare un problema enorme. Voglio dire, se dovesse avere una crisi davanti a tutti, senza che siano preparati, sarebbe traumatico per lui e per la classe. Meglio evitare.",
+      "agent_response": "Federica, hai ragione a temere che una crisi improvvisa possa spaventare chi non sa come reagire, ma la paura non nasce dal fatto che la classe sia a conoscenza della situazione, bensì dall’assenza di istruzioni chiare su come comportarsi. Se prepariamo insieme i compagni su cosa osservare e quali semplici gesti di sicurezza compiere, il terrore per l’ignoto si trasforma in una reazione calma e strutturata. In questo modo, il ragazzo non resta isolato dal gruppo, ma viene accompagnato nella sua partecipazione quotidiana da un contesto che sa sostenerlo con competenza. Che ne dici di costruire insieme una piccola guida operativa da condividere con i compagni?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(7531200)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "Ma non stai capendo: se parliamo apertamente dell'epilessia, gli altri genitori potrebbero allarmarsi e creare un clima pesante. Potrebbero preoccuparsi che i loro figli assistano a scene difficili, magari chiedere che il ragazzo venga gestito separatamente. È proprio per evitare tutto questo che penso sia meglio non dirlo.",
+      "agent_response": "Federica, capisco che l’idea di un malessere collettivo tra le famiglie ti spaventi, ma il rischio che i genitori chiedano la separazione non nasce dall’informazione in sé, bensì da come viene veicolata. Se presentiamo la situazione con la serenità di chi ha già predisposto un piano condiviso e mostra che gli adulti in classe sono formati per gestire qualsiasi imprevisto con competenza, il messaggio che arriva alle famiglie cambia radicalmente: non vedranno più una minaccia incontrollabile, ma un ambiente dove la sicurezza è garantita e la normalità è mantenuta. È la presenza di un supporto adulto competente e preparato che trasforma la paura in fiducia, impedendo che il timore si trasformi in esclusione. Che ne dici di pensare a come possiamo comunicare questo senso di sicurezza e preparazione ai genitori, prima ancora che si creino malintesi?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "Alice, tu parli di preparazione e competenza, ma io resto convinta che parlarne apertamente sia rischioso. Anche se noi siamo preparati, non puoi controllare le reazioni degli altri genitori. Potrebbero comunque vedere la cosa come un problema grave e creare tensioni che il ragazzo non merita. Meglio gestirla in modo riservato, senza esporlo.",
+      "agent_response": "Federica, capisco che tu non possa controllare le reazioni di tutti, ma gli specialisti documentano che le difficoltà di inserimento a scuola nascono spesso proprio da atteggiamenti di ignoranza o stigmatizzazione da parte degli adulti e dei compagni. L’epilessia non è un problema grave in sé, ma è la mancanza di informazioni corrette a generare tensioni e timori infondati. Presentare la situazione con trasparenza permette di sgombrare il campo dai pregiudizi, evitando che l’ignoto diventi una fonte di esclusione. Che ne dici di verificare insieme come possiamo condividere queste informazioni precise per dissipare i dubbi delle famiglie?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "provides_authoritative_evidence",
+        "payload": "cite_documented_impact(7531220, prevent(7531220), mild)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "provides_authoritative_evidence"
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "Ma io non sto parlando di pregiudizi o ignoranza. Sto dicendo che una crisi epilettica davanti a tutta la classe potrebbe essere davvero traumatica, soprattutto se i ragazzi non sono abituati a cose del genere. Non è questione di mancanza di informazioni: è che certe situazioni sono oggettivamente difficili da gestire per dei ragazzini. Per questo penso che sia meglio non metterli in quella posizione, tenendo la cosa privata.",
+      "agent_response": "Federica, hai ragione a pensare che assistere a una crisi possa essere un momento intenso per i ragazzi, ma il trauma non deriva dalla semplice presenza del compagno, bensì dall'assenza di un adulto formato che sappia guidare la classe. Quando c'è un operatore preparato che spiega con calma cosa sta succedendo e mostra i gesti di sicurezza, la paura si trasforma in un'esperienza di solidarietà e competenza, evitando che la scena diventi caotica o spaventosa. In questo modo, i compagni non si trovano soli di fronte all'imprevisto, ma sono supportati da una figura di riferimento che gestisce la situazione con professionalità. Che ne dici di individuare insieme quali adulti in classe o in gita potrebbero assumere questo ruolo di guida e supporto?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 6,
+      "utterance": "Alice, continui a dirmi che basta essere preparati, ma io non sono convinta. Anche con adulti formati, una crisi resta una cosa che può sconvolgere i ragazzi. E poi, se ne parliamo apertamente, rischiamo che il ragazzo venga etichettato, che diventi 'quello con l'epilessia'. Non è meglio proteggerlo da questo, gestendo tutto in modo discreto senza coinvolgere gli altri?",
+      "agent_response": "Federica, la preoccupazione che il ragazzo diventi \"quello con l'epilessia\" è reale, ma l'etichetta non nasce dal fatto che la sua condizione sia conosciuta, bensì da come il gruppo viene guidato nel relazionarsi a lui. Quando un adulto formato è presente e modella le interazioni, i compagni imparano a vedere prima la persona e la sua normalità, rendendo la diagnosi un dettaglio clinico e non un'identità sociale. In questo modo, la trasparenza diventa lo strumento che impedisce alla stigmatizzazione di attecchire, perché il contesto è educato a guardare oltre la condizione. Che ne pensi di lavorare insieme su come gli adulti della classe possono guidare i ragazzi per favorire questi legami sani e non riduttivi?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 7,
+      "utterance": "Senti, io capisco quello che dici, ma resto dell'idea che sia meglio non parlarne. Se teniamo la cosa riservata, evitiamo proprio il rischio che si creino etichette o che i genitori si allarmino. È una questione di protezione: meno se ne parla, meno problemi ci sono per tutti, ragazzo compreso.",
+      "agent_response": "La logica del silenzio, che sembra una forma di protezione, in realtà isola l'alunno e lo rende un mistero pericoloso, mentre la riservatezza vera si ottiene con un adulto formato che filtra e guida le informazioni. È la presenza di questa figura competente che impedisce alla classe di creare etichette, trasformando la conoscenza in rispetto e non in esclusione. Se il gruppo viene accompagnato da un riferimento adulto solido, il rischio di stigmatizzazione decade perché l'attenzione viene indirizzata verso la persona e non verso la diagnosi. Che ne dici di affidare a questo adulto il compito di gestire i flussi informativi, così da proteggere la privacy senza dover nascondere la realtà?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": true,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(7531200)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-4-5",
+    "prompt_sha": "d9e45c1937a5",
+    "opening_sha": "3d4cacd63387",
+    "errors": [],
+    "refused": false
+  }
+}

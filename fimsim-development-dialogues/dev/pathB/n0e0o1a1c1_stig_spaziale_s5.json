@@ -1,0 +1,262 @@
+{
+  "persona": "n0e0o1a1c1_stig_spaziale",
+  "seed": 5,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Buongiorno Alice, mi chiamo Elisa.",
+      "agent_response": "Piacere di conoscerti, Elisa. Sono qui per fare il punto insieme su come gestire al meglio la presenza dell'alunno in classe, superando i tabù e gli stereotipi. Dimmi, c'è qualcosa di specifico che ti preoccupa in questo momento o un aspetto del corso su cui vorresti approfondire?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "Sì, c'è una questione che mi sta a cuore. Ho riflettuto molto sulla disposizione dei posti in classe. Mi chiedo se non sarebbe più prudente far sedere il ragazzo vicino alla cattedra, così da poterlo tenere sotto controllo più facilmente in caso di crisi. Qual è la procedura raccomandata per la disposizione fisica degli alunni con epilessia?",
+      "agent_response": "Immaginiamo per un attimo che la crisi che si verifica in classe abbia un impatto solo moderato, senza conseguenze fisiche serie né traumi per chi è presente. In questo scenario, se ti rendessi conto che la sola posizione fisica del ragazzo non è riuscita a prevenire l'evento, manterresti la tua scelta di tenerlo sotto controllo costante o rivedresti l'approccio?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "probe",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "probe"
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "Capisco il tuo punto, ma temo che tu stia sottovalutando la situazione. Una crisi in classe, anche se gestita, potrebbe creare un panico generale tra gli altri studenti, traumatizzarli profondamente. Non è solo questione di conseguenze fisiche immediate: è l'impatto psicologico sul gruppo che mi preoccupa enormemente. Averlo vicino alla cattedra mi permetterebbe di intervenire immediatamente, minimizzando il rischio che la situazione sfugga di mano. Come si può garantire che non diventi un evento catastrofico per l'intera classe?",
+      "agent_response": "Elisa, capisco perfettamente la tua angoscia per il benessere del gruppo, ma la paura del panico generale spesso non corrisponde alla realtà dei fatti. Ciò che fa davvero la differenza non è la posizione fisica del banco, ma la presenza di un adulto formato e pronto a intervenire con calma e competenza. Quando chi è presente sa esattamente come gestire la situazione, gli altri studenti non vivono l'evento come un trauma, ma come un momento di normale assistenza tra compagni. In questo modo il ragazzo può restare al suo posto abituale, partecipando alla vita di classe senza sentirsi un caso a parte o un pericolo potenziale.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "Comprendo l'importanza della formazione, e certamente voglio che ci sia un adulto preparato. Ma questo non elimina il rischio che la situazione possa degenerare. Anche con la migliore formazione del mondo, una crisi resta un evento imprevedibile e potenzialmente spaventoso. Averlo vicino alla cattedra non è una punizione né un'etichetta: è semplicemente una misura precauzionale ragionevole che mi consente di reagire nell'immediato. Quali garanzie concrete posso avere che il resto della classe non venga sconvolto da un episodio del genere? Esistono protocolli scritti che specifichino esattamente come gestire la reazione degli altri alunni durante e dopo una crisi?",
+      "agent_response": "Elisa, ti invito a fare un passo indietro e a guardare i dati reali: la percezione di un rischio imminente e catastrofico sembra essere molto più alta di quanto le evidenze documentino. Spesso il timore di un panico collettivo si basa su un'idea della crisi che non corrisponde a ciò che accade davvero quando c'è una gestione competente. Ripartire da questi fatti concreti potrebbe aiutarti a rivedere la necessità di misure fisiche restrittive, che rischiano di isolare l'alunno proprio quando dovrebbe sentirsi parte integrante del gruppo. Che ne pensi di analizzare insieme ciò che realmente accade in queste situazioni?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "deliberate",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "deliberate"
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "Apprezzo il tuo tentativo di rassicurarmi con i dati, ma la mia esperienza mi dice che non si può mai essere troppo prudenti quando si tratta della sicurezza dei ragazzi. Forse i dati parlano di situazioni ideali, ma nella realtà concreta di una classe affollata, con dinamiche complesse, il rischio di un effetto domino emotivo è reale e tangibile. Non sto parlando di isolamento: sto parlando di una collocazione strategica che permette un intervento tempestivo. Prima di rivedere questa posizione, ho bisogno di vedere nero su bianco quali sono le procedure esatte, chi è il responsabile nominativo dell'intervento, e quali sono i tempi di reazione previsti. Dove posso trovare questi protocolli dettagliati?",
+      "agent_response": "Elisa, capisco perfettamente il tuo bisogno di avere certezze e procedure chiare per agire con sicurezza. Tuttavia, il contenuto del corso che abbiamo seguito non fornisce un protocollo specifico che indichi la posizione fisica dei banchi né elenca nomi di responsabili o tempi di reazione standardizzati per le crisi epilettiche. Quello che il materiale certifica è che la sicurezza si basa sul rispetto rigoroso del piano terapeutico, il quale dettaglia già le modalità di somministrazione e i comportamenti da seguire, evitando così la discrezionalità del personale. Per quanto riguarda la gestione specifica dell'evento in classe e la nomina di figure operative, ti consiglio di rivolgerti direttamente al neuropsichiatra infantile o al medico di riferimento, che potrà fornire le indicazioni cliniche puntuali e personalizzate di cui hai bisogno.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": true,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": true
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "Quindi mi stai dicendo che non esistono linee guida precise sulla disposizione fisica e sulla gestione operativa immediata in classe. Questo conferma esattamente le mie preoccupazioni: senza protocolli chiari e responsabilità definite, la prudenza impone di adottare misure precauzionali concrete. Se il piano terapeutico si limita alla somministrazione dei farmaci ma non specifica come gestire l'evento dal punto di vista organizzativo in aula, allora la decisione sulla collocazione del ragazzo ricade su di me come responsabile della classe. E in assenza di indicazioni contrarie documentate, mantengo la mia posizione: averlo vicino alla cattedra è la soluzione più sensata per garantire un intervento immediato. Posso almeno avere una copia scritta del piano terapeutico e il contatto diretto del neuropsichiatra per discutere questi aspetti operativi?",
+      "agent_response": "Elisa, capisco la tua urgenza di avere tutto nero su bianco, ma c'è un elemento che cambia radicalmente il quadro operativo: la scuola ha l'obbligo di adottare soluzioni adeguate alla situazione specifica, e questo include la possibilità concreta di farsi accompagnare da un familiare o da un accompagnatore di fiducia. Questa figura entra in classe senza costi aggiuntivi per la famiglia e diventa il riferimento operativo immediato per la gestione dell'evento, togliendoti il peso esclusivo della responsabilità sul momento critico. In questo modo la tua attenzione può restare dedicata a tutta la classe, mentre l'adulto di supporto è presente e competente per intervenire, senza che il ragazzo debba essere spostato o isolato per motivi precauzionali.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 6,
+      "utterance": "La presenza di un accompagnatore è certamente un elemento importante, ma non risolve completamente la questione. Anche con una figura dedicata in classe, resta il fatto che una crisi improvvisa potrebbe sconvolgere l'intera dinamica del gruppo, creando un clima di ansia e paura difficile da gestire. L'accompagnatore interviene sul ragazzo, d'accordo, ma chi gestisce la reazione degli altri venticinque alunni che assistono alla scena? La vicinanza alla cattedra mi permetterebbe comunque di coordinare meglio l'intervento e di proteggere visivamente il resto della classe dall'impatto diretto dell'evento. Prima di modificare questa impostazione, vorrei sapere: l'accompagnatore riceve una formazione certificata specifica? Esistono linee guida scritte sul suo ruolo preciso durante la crisi? E soprattutto, chi garantisce la sua presenza continuativa per tutto l'anno scolastico?",
+      "agent_response": "Elisa, ti invito a fermarti un attimo e a guardare i fatti reali: la percezione di un rischio imminente e catastrofico sembra essere molto più alta di quanto le evidenze documentino. Spesso il timore di un panico collettivo si basa su un'idea della crisi che non corrisponde a ciò che accade davvero quando c'è una gestione competente. Ripartire da questi fatti concreti potrebbe aiutarti a rivedere la necessità di misure fisiche restrittive, che rischiano di isolare l'alunno proprio quando dovrebbe sentirsi parte integrante del gruppo. Che ne pensi di analizzare insieme ciò che realmente accade in queste situazioni?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "deliberate",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "deliberate"
+      }
+    },
+    {
+      "turn": 7,
+      "utterance": "Alice, capisco che tu voglia riportarmi ai dati, ma la mia responsabilità è verso tutti i ragazzi della classe, non solo verso uno. Forse la letteratura descrive scenari gestibili, ma io devo prepararmi anche al caso peggiore. Una crisi epilettica, per quanto statisticamente controllabile, resta un evento che può impressionare profondamente degli adolescenti. Non si tratta di isolare il ragazzo: si tratta di una collocazione che mi permette di proteggere contemporaneamente lui e gli altri. Quali sono esattamente le evidenze concrete di cui parli? Esistono studi specifici sulla reazione emotiva dei compagni di classe durante una crisi epilettica? E soprattutto, questi studi tengono conto delle variabili specifiche della mia classe, della mia scuola, del mio contesto?",
+      "agent_response": "Elisa, la tua domanda tocca un nervo scoperto, ma c'è un punto su cui dobbiamo fare chiarezza: la valutazione del rischio che stai facendo sembra molto più alta di quanto le evidenze documentino. Ti invito a ripartire proprio da qui, perché è fondamentale distinguere tra l'emozione naturale che può scaturire in un gruppo di adolescenti e un vero e proprio panico incontrollabile che richiede misure restrittive. Se guardiamo ai dati reali, l'impatto emotivo sui compagni è gestibile e non giustifica l'isolamento fisico dell'alunno. Che cosa cambia per te se accettiamo che la reazione del gruppo sia un fattore gestibile con la corretta informazione e il supporto dell'adulto formato, anziché un pericolo imminente che impone di spostare il ragazzo?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": true
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "deliberate",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "deliberate"
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-4-5",
+    "prompt_sha": "2bb1fb71872b",
+    "opening_sha": "3d4cacd63387",
+    "errors": [],
+    "refused": false
+  }
+}

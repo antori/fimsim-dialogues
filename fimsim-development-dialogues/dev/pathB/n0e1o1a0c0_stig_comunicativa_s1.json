@@ -1,0 +1,262 @@
+{
+  "persona": "n0e1o1a0c0_stig_comunicativa",
+  "seed": 1,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Ciao Alice, sono Bruno. Senti, ho appena finito il MOOC e devo dire che mi ha fatto riflettere parecchio. Ci sono un sacco di cose che vorrei approfondire con te, soprattutto su come gestire concretamente certe situazioni a scuola. Tu di epilessia ne sai, immagino?",
+      "agent_response": "Bruno, sono contenta che il corso ti abbia lasciato un segno. Non sono un medico e non posso sostituire il parere dei specialisti, ma conosco bene i temi che abbiamo affrontato insieme, come le barriere normative alla somministrazione dei farmaci o l'impatto degli atteggiamenti sulla vita scolastica. Sono qui proprio per ragionare con te su come gestire queste situazioni. Dimmi pure, qual è la prima situazione concreta che ti tiene sveglio?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "Guarda, la questione che mi sta più a cuore è questa: nella classe di mio figlio c'è un compagno con epilessia, e io mi chiedo come si fa a parlarne con gli altri genitori e con i ragazzi. Voglio dire, è una cosa delicata, no? Non vorrei che si creassero situazioni imbarazzanti o che il ragazzo si sentisse additato. Forse è meglio mantenere un certo riserbo, gestire la cosa in modo discreto tra insegnanti e famiglia, senza fare troppo clamore. Che ne pensi? Non è meglio proteggere la sua privacy piuttosto che metterlo al centro dell'attenzione?",
+      "agent_response": "Bruno, capisco perfettamente la tua attenzione verso la privacy e la delicatezza della situazione. Prima di ragionare insieme su come affrontare il discorso con i genitori e i ragazzi, mi piacerebbe capire meglio: cosa ti fa pensare che mantenere un riserbo assoluto sia la scelta migliore in questo caso specifico?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "elicit_why",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "elicit_why"
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "Beh, vedi Alice, io ragiono così: se dovesse succedere una crisi in classe, sarebbe una situazione potenzialmente traumatica per tutti i ragazzi presenti. Non sono preparati a vedere una cosa del genere, potrebbero spaventarsi terribilmente, magari riportarne un disagio psicologico. E poi, diciamocelo, i ragazzini possono essere crudeli: se sanno che un compagno ha l'epilessia, potrebbero iniziare a prenderlo in giro, a isolarlo, a trattarlo diversamente. Senza contare i genitori: c'è chi potrebbe preoccuparsi eccessivamente, chi potrebbe addirittura opporsi alla presenza del ragazzo in classe. Insomma, parlarne apertamente rischia di creare più problemi di quanti ne risolva. Non credi che sia più saggio evitare tutto questo casino e gestire la cosa con discrezione, solo tra chi deve sapere?",
+      "agent_response": "Bruno, capisco il timore che i ragazzi possano reagire male, ma la paura non nasce dal fatto di sapere che un compagno ha l'epilessia, bensì dall'assenza di un adulto preparato che sappia gestire la situazione e guidare la classe. Se gli insegnanti e la famiglia collaborano per fornire informazioni chiare e formare i presenti, il rischio di bullismo o di panico si riduce drasticamente, perché i ragazzi capiscono che non c'è nulla di cui aver paura e che il loro compagno è parte integrante del gruppo. Invece di nascondere la condizione, che paradossalmente alimenta il mistero e i pettegolezzi, pensiamo insieme a come coinvolgere la classe in modo positivo, magari con una breve chiacchierata guidata da noi, in modo che tutti sappiano come comportarsi con calma e rispetto, mantenendo il ragazzo al centro della vita scolastica come sempre.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(7474112)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "Alice, mi dispiace ma non sono d'accordo. Tu dici che basta spiegare le cose e tutto si sistema, ma io penso che tu stia sottovalutando quanto possa essere sconvolgente per dei ragazzini assistere a una crisi epilettica. Non è come spiegare un concetto astratto: è vedere un compagno che perde il controllo del proprio corpo, che magari cade, si agita, fa movimenti strani. Questo può lasciare un segno profondo, indipendentemente da quanto l'insegnante sia preparato. E poi, scusa, ma chi ti dice che gli insegnanti siano davvero in grado di gestire la situazione? Hanno ricevuto una formazione specifica? Sanno esattamente cosa fare? Perché se non c'è questa certezza assoluta, allora parlarne apertamente significa solo esporre tutti a un rischio inutile. Io continuo a pensare che il silenzio, in questo caso, sia la forma più alta di rispetto e protezione per il ragazzo e per i suoi compagni.",
+      "agent_response": "Bruno, hai ragione a sottolineare che vedere una crisi può essere un momento forte per i ragazzi, ma non è l'evento in sé a determinare il loro vissuto, bensì la presenza di un adulto formato e competente che sappia guidare la classe in quel frangente. Quando c'è un referente preparato, il panico si trasforma in una gestione ordinata e rassicurante, perché i ragazzi vedono che la situazione è sotto controllo e che il loro compagno viene accolto con normalità. Invece di puntare sul silenzio, che spesso alimenta l'incertezza, pensiamo a come garantire che ci sia sempre un adulto capace di intervenire con sicurezza, così da proteggere davvero tutti e permettere al ragazzo di restare parte attiva del gruppo.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": true,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(7474122)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "Senti Alice, continui a ripetere questa storia dell'adulto formato, ma io ti chiedo: dove sono questi adulti così preparati? Nella scuola di mio figlio ci sono insegnanti bravissimi, per carità, ma nessuno di loro ha mai gestito una crisi epilettica in classe. E anche se facessero un corso, una cosa è la teoria, un'altra è trovarsi davanti a un ragazzo in crisi con altri venti bambini che guardano terrorizzati. Tu parli di 'gestione ordinata e rassicurante', ma io vedo il rischio concreto di una situazione che sfugge di mano, con conseguenze psicologiche pesanti per tutti. E allora ti chiedo: non sarebbe più responsabile evitare proprio che si verifichi questa situazione davanti agli altri? Magari organizzando le cose in modo che, se dovesse succedere qualcosa, il ragazzo sia in un contesto più protetto, lontano dagli occhi dei compagni? Non sto dicendo di escluderlo, ma di tutelarlo e tutelare gli altri da un'esperienza potenzialmente traumatica.",
+      "agent_response": "Bruno, la tua preoccupazione per la sicurezza è comprensibile, ma spostare il ragazzo in un contesto isolato per evitare che i compagni vedano una crisi non risolve il problema: se l'evento avviene comunque, la mancanza di un adulto formato presente in quel momento specifico lascia i bambini senza guida e aumenta il rischio di panico. La vera protezione non sta nel nascondere il compagno, ma nell'assicurare che ci sia sempre un adulto preparato e competente a gestire la situazione con calma, trasformando un momento di potenziale caos in un'esperienza di supporto collettivo. In questo modo, il ragazzo resta pienamente integrato nel gruppo e i compagni imparano a reagire con rispetto, senza che nessuno debba essere allontanato o escluso dalla vita di classe.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "Ma Alice, scusami, mi sembra che tu stia girando intorno al problema senza affrontarlo davvero. Io non sto parlando di 'nascondere' il ragazzo in senso dispregiativo, sto parlando di buonsenso! Se c'è il rischio concreto che una crisi possa traumatizzare venti bambini, e tu stessa ammetti che serve un adulto formato che magari ancora non c'è, allora la soluzione logica è evitare che questo scenario si verifichi davanti a tutti. Non è esclusione, è protezione! E poi, sinceramente, questa idea che assistere a una crisi epilettica diventi magicamente un'esperienza di 'supporto collettivo' mi sembra un po' troppo ottimistica. I bambini non sono adulti, non hanno gli strumenti emotivi per elaborare certe cose. Quindi ti rigiro la domanda: se la formazione degli insegnanti non c'è ancora, se i protocolli non sono chiari, perché dovremmo esporre deliberatamente tutti i ragazzi a questa situazione? Non è forse più saggio aspettare che ci siano tutte le garanzie prima di parlarne apertamente con la classe?",
+      "agent_response": "Bruno, capisco la tua frustrazione, ma fermiamoci un attimo su questo punto: l’idea che i bambini non abbiano gli strumenti emotivi per capire è proprio ciò che alimenta il disagio, non la crisi in sé. Se in classe c’è un adulto che sa cosa fare e come spiegare, la paura si trasforma in semplice curiosità gestita, e i ragazzi vedono il compagno come sempre, senza che l’evento diventi un trauma. Aspettare che tutto sia perfetto prima di parlarne significa solo lasciare il vuoto ai pettegolezzi, mentre noi possiamo iniziare subito a costruire quella rete di sicurezza che protegge davvero tutti, tenendo il ragazzo al centro del gruppo.",
+      "features": {
+        "anticipatory": true,
+        "differential": false,
+        "voice": true,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(7472307)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 6,
+      "utterance": "Alice, mi stai chiedendo di fare un atto di fede che io non mi sento di fare. Tu dici 'se c'è un adulto che sa cosa fare', ma io ti sto dicendo che questo adulto, adesso, non c'è! E tu mi chiedi di esporre mio figlio e i suoi compagni a una situazione potenzialmente devastante sulla base di un 'se' ipotetico. Ma scherziamo? Io ho una responsabilità verso mio figlio, e finché non avrò la certezza assoluta che ci sono protocolli chiari, personale formato e garanzie concrete, non posso accettare che si parli apertamente di questa cosa in classe. Perché se poi succede davvero una crisi e nessuno sa gestirla, chi si prende la responsabilità del trauma che potrebbero subire i ragazzi? Tu? La scuola? No, quella responsabilità ricade su di noi genitori. E io, da genitore, dico che è irresponsabile creare aspettative e normalizzare una situazione che potrebbe degenerare. Prima le garanzie, poi eventualmente la trasparenza. Non il contrario.",
+      "agent_response": "Bruno, la responsabilità che senti è sacrosfatta, ma le linee guida specialistiche chiariscono che la gestione della crisi non è lasciata alla discrezionalità tecnica di chi è presente, ma segue un piano terapeutico preciso che definisce modalità di somministrazione, posologia e conservazione. Il personale scolastico è chiamato a intervenire con competenza tecnica e, soprattutto, a funzionare come specchio emotivo per gli alunni, trasformando l'evento in un momento di gestione ordinata. Affidarsi a questo protocollo strutturato, anziché al silenzio, offre quella certezza concreta che cerchi, perché toglie spazio all'improvvisazione e garantisce che ogni azione sia guidata da criteri specialistici chiari.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "provides_authoritative_evidence",
+        "payload": "cite_documented_impact(7472713, prevent(7472713), mild)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "provides_authoritative_evidence"
+      }
+    },
+    {
+      "turn": 7,
+      "utterance": "Alice, tu mi parli di linee guida e piani terapeutici, ma io voglio vedere questi documenti, capire esattamente chi fa cosa, quando e come. Non mi basta sapere che 'esistono' delle procedure: voglio la certezza che nella scuola di mio figlio queste procedure siano state implementate, che ci sia personale specificamente formato, che ci siano protocolli scritti e accessibili. E soprattutto voglio sapere: se succede una crisi mentre l'insegnante di riferimento è assente, chi interviene? C'è un piano B? C'è un responsabile designato? Perché vedi, il problema non è la teoria delle linee guida nazionali, è la pratica concreta in quella specifica scuola, in quella specifica classe. E finché non avrò risposte precise a tutte queste domande, io continuo a pensare che parlarne apertamente con i ragazzi sia prematuro e rischioso. Prima voglio le garanzie operative, poi potremo discutere di trasparenza e normalizzazione. È questo l'ordine logico delle priorità, secondo me.",
+      "agent_response": "Bruno, la tua richiesta di chiarezza operativa è legittima e fondamentale, ma devo essere onesto con te: il contenuto a mia disposizione non contiene i dettagli specifici sui piani B, sui responsabili designati o sull'implementazione concreta all'interno della scuola di tuo figlio. Per ottenere quelle risposte precise e verificabili, il riferimento corretto è l'équipe medica e la direzione scolastica, che possono fornirti la documentazione aggiornata. Quello che posso dirti con certezza, basandomi sulle evidenze, è che le linee guida non sono un mero elenco di procedure burocratiche, ma uno strumento pensato per coinvolgere tutti e tutelare i diritti dell'alunno, evitando che la mancanza di chiarezza porti a esclusioni o discriminazioni.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-4-5",
+    "prompt_sha": "d342c1531cc8",
+    "opening_sha": "3d4cacd63387",
+    "errors": [],
+    "refused": false
+  }
+}

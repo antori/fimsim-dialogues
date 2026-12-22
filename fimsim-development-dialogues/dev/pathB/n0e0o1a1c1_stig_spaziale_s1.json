@@ -1,0 +1,262 @@
+{
+  "persona": "n0e0o1a1c1_stig_spaziale",
+  "seed": 1,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Buongiorno Alice. Mi chiamo Elisa.",
+      "agent_response": "Piacere di conoscerti, Elisa. Ora che ci siamo, dimmi pure: quali sono le situazioni o i dubbi che ti preoccupano di più riguardo alla gestione in classe?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "Mi preoccupa la disposizione dei posti in classe. Se un ragazzo ha una crisi epilettica mentre è seduto in mezzo agli altri, potrebbe farsi male cadendo o urtare i compagni. Non sarebbe più prudente farlo sedere in un punto più isolato, magari vicino alla cattedra dove posso tenerlo d'occhio?",
+      "agent_response": "Elisa, capisco la tua attenzione per la sicurezza, ma la disposizione dei posti non è la causa del rischio di infortuni durante una crisi. Il contenuto del corso ci ricorda che le difficoltà scolastiche di questi ragazzi derivano spesso più dagli atteggiamenti di chi li circonda che dalla patologia stessa. Metterlo in un angolo isolato non riduce la probabilità che accada qualcosa, ma rischia solo di stigmatizzarlo agli occhi dei compagni. Perché non proviamo a ragionare insieme su come organizzare la classe e la sorveglianza per garantire la sua piena partecipazione, senza però separarlo dal gruppo?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "negates_cause",
+        "payload": "negate_cause(missed_medication, seizure)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "negates_cause"
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "Capisco il punto sulla stigmatizzazione, ma una crisi in mezzo alla classe sarebbe davvero grave: il ragazzo potrebbe cadere dalla sedia, battere la testa contro il banco o ferire involontariamente un compagno. Non è un evento da poco. Se lo facciamo sedere vicino alla cattedra, in caso di crisi posso intervenire subito, spostare oggetti pericolosi e gestire la situazione prima che diventi incontrollabile. Come pensi si possa garantire lo stesso livello di controllo se è seduto in mezzo agli altri?",
+      "agent_response": "Elisa, hai ragione a voler essere pronta a intervenire, perché la tua presenza è fondamentale. Però il vero elemento che cambia l'esito di una crisi non è la posizione della sedia, ma il fatto che tu e gli altri adulti presenti sappiate esattamente cosa fare nei primi secondi. Se il personale è formato e sa come proteggere la testa, spostare gli oggetti e somministrare il farmaco se necessario, il rischio di infortuni gravi diminuisce drasticamente, indipendentemente da dove sia seduto il ragazzo. L'isolamento non aggiunge sicurezza reale, ma toglie al gruppo la possibilità di vivere la normalità insieme. Che ne dici di concentrare gli sforzi su una formazione pratica per te e per i colleghi, così da avere le competenze giuste per gestire l'evento dove che accada?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "La formazione è certamente necessaria, e la pretendo: voglio sapere esattamente chi fa cosa, con procedure scritte e tempi precisi. Ma anche con la formazione migliore, una crisi resta un evento potenzialmente catastrofico in uno spazio affollato come un'aula. Se il ragazzo cade dalla sedia in mezzo ai banchi, devo attraversare la classe per raggiungerlo, spostare zaini e sedie, allontanare i compagni che magari si spaventano. Vicino alla cattedra ho spazio libero, accesso immediato e posso agire subito senza ostacoli. Non capisco perché dovrei rinunciare a questa precauzione elementare: non è forse buonsenso ridurre i rischi quando è possibile?",
+      "agent_response": "Elisa, il vero fattore che cambia l'esito di una crisi non è la distanza fisica tra te e il banco, ma la presenza di un adulto formato che sa esattamente come proteggere la testa e gestire gli oggetti intorno. Se il personale sa cosa fare nei primi secondi, il rischio di infortuni gravi diminuisce drasticamente, indipendentemente da dove sia seduto il ragazzo. L'isolamento non aggiunge sicurezza reale, ma toglie al gruppo la possibilità di vivere la normalità insieme. Che ne dici di concentrare gli sforzi su una formazione pratica per te e per i colleghi, così da avere le competenze giuste per gestire l'evento dove che accada?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": true,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "Ripeto: la formazione la voglio, e deve essere completa. Ma anche il personale più preparato ha bisogno di secondi per intervenire, e in quei secondi, in mezzo a trenta ragazzi, possono succedere cose gravissime. Una caduta, un trauma cranico, il panico degli altri studenti: sono scenari che vanno oltre la semplice gestione tecnica della crisi. Vicino alla cattedra questi rischi si riducono concretamente. Perché insisti che non ci sia differenza tra intervenire a due metri o a dieci, in uno spazio libero o tra banchi e zaini? Mi sembra evidente che la posizione conti.",
+      "agent_response": "Elisa, capisco l'immagine che ti fa paura: un corridoio di banchi che diventa un ostacolo nei secondi cruciali. Ma pensiamo a cosa succede davvero quando c'è un adulto formato: non è la tua distanza fisica a fare la differenza, ma il fatto che tu e i colleghi sappiate esattamente come proteggere la testa e liberare lo spazio attorno al ragazzo. In quei primi secondi, l'azione coordinata e competente impedisce che la situazione diventi caotica o pericolosa, trasformando un evento potenzialmente traumatico in una gestione ordinata e sicura. La preparazione cambia il modo in cui reagiscono tutti, non sposta il rischio, lo gestisce. Che ne dici di immaginare insieme come addestrare il gruppo a questo tipo di intervento, così che la sicurezza si costruisca sulle competenze e non sull'isolamento?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "Alice, io non metto in dubbio l'importanza della competenza: la pretendo, anzi. Ma tu parli di 'gestione ordinata' come se una crisi epilettica fosse un evento routinario. Non lo è. Anche con tutto l'addestramento del mondo, resta un'emergenza medica in cui il ragazzo perde il controllo del corpo, può battere la testa, smettere di respirare. I compagni, per quanto preparati, sono adolescenti: possono spaventarsi, bloccarsi, peggiorare la situazione. Vicino alla cattedra limito queste variabili imprevedibili. Perché dovrei accettare un margine di rischio maggiore quando posso ridurlo con una semplice scelta organizzativa?",
+      "agent_response": "Elisa, le linee guida specialistiche e la letteratura sull’epilessia a scuola documentano che la frequenza e la gravità degli infortuni durante una crisi sono strettamente legate al controllo farmacologico e alla presenza di adulti formati, ma non alla posizione del banco. Gli esperti sottolineano che l’isolamento non riduce il rischio clinico, mentre l’inclusione e la preparazione del gruppo sono i fattori che garantiscono la sicurezza reale e prevengono il panico. Ti chiedo: se accettassimo che la competenza e il protocollo siano la vera rete di protezione, saresti disposta a provare a mantenere il ragazzo nel suo posto abituale, affidandoti alla formazione che stiamo costruendo insieme?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "provides_authoritative_evidence",
+        "payload": "cite_documented_impact(7082473, prevent(7082473), mild)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "provides_authoritative_evidence"
+      }
+    },
+    {
+      "turn": 6,
+      "utterance": "Guarda, io ascolto quello che dici sulle linee guida, ma resto convinta che in una situazione concreta, in un'aula vera con trenta ragazzi, la posizione faccia la differenza. Non si tratta solo di protocolli sulla carta: si tratta di gestire un'emergenza reale, dove ogni secondo conta e dove l'imprevedibilità umana gioca un ruolo enorme. Dammi protocolli scritti, formazione certificata, responsabilità nominative precise, e vedrò se fidarmi. Ma finché non ho garanzie concrete che questa 'rete di protezione' funzioni davvero in pratica, mantenere il ragazzo vicino alla cattedra mi sembra l'unica scelta responsabile. Quali garanzie concrete puoi darmi che il rischio sia davvero lo stesso?",
+      "agent_response": "Elisa, la tua richiesta di garanzie è legittima, ma il punto cruciale non è la distanza fisica, bensì il fatto che la presenza di un adulto formato e competente cambia radicalmente il modo in cui l'intera classe reagisce all'evento. Quando gli studenti sanno cosa fare e percepiscono la guida ferma di un adulto preparato, il panico e la confusione si dissolvono, trasformando un momento di potenziale caos in una gestione ordinata e sicura. Il rischio reale non si sposta o si elimina isolando il ragazzo, ma viene gestito efficacemente grazie a questa competenza condivisa. Che ne dici di costruire insieme questo piano di formazione, così che la sicurezza nasca dalla preparazione di tutti e non dall'esclusione di uno?",
+      "features": {
+        "anticipatory": false,
+        "differential": true,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 7,
+      "utterance": "Alice, continui a ripetere che la formazione risolve tutto, ma io ho bisogno di vedere come funziona nella pratica prima di esporre il ragazzo e la classe a un rischio che considero grave. Primo: voglio un protocollo scritto che specifichi esattamente chi interviene, come e in quanto tempo. Secondo: voglio una formazione certificata per me e per tutti i colleghi presenti in aula. Terzo: voglio sapere chi è il responsabile se qualcosa va storto. Finché questi tre punti non sono garantiti, farlo sedere vicino alla cattedra è la soluzione più prudente. Non sto escludendo nessuno: sto proteggendo tutti finché il sistema non è pronto.",
+      "agent_response": "Elisa, hai ragione a pretendere garanzie chiare: chi interviene, come e chi risponde sono domande che meritano una risposta precisa. Ma c’è un punto che cambia tutto: non è la distanza dal banco a proteggere gli altri, è la presenza di un adulto formato che sa esattamente come agire nei primi secondi. Quando c’è una persona addestrata, il panico degli studenti non si trasforma in disordine perché vedono una guida ferma e competente. Il rischio non si sposta, viene gestito. Che ne dici di costruire insieme quel protocollo, con ruoli chiari e formazione certificata, così che la sicurezza nasca dalla preparazione e non dall’isolamento?",
+      "features": {
+        "anticipatory": true,
+        "differential": true,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": true,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-4-5",
+    "prompt_sha": "2bb1fb71872b",
+    "opening_sha": "3d4cacd63387",
+    "errors": [],
+    "refused": false
+  }
+}

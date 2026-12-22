@@ -1,0 +1,262 @@
+{
+  "persona": "n1e1o1a0c0_stig_comunicativa",
+  "seed": 4,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Ciao Alice, piacere! Sono Chiara, insegno alle medie. Sai, ho appena finito il MOOC e devo dire che mi ha fatto riflettere parecchio su tante cose che davo per scontate. Mi è venuta voglia di parlarne con qualcuno che ne sappia più di me, perché ci sono ancora un sacco di aspetti che mi girano in testa e su cui vorrei confrontarmi. Tu come funzioni esattamente? Mi puoi aiutare a chiarirmi le idee su situazioni concrete che potrei trovarmi ad affrontare?",
+      "agent_response": "Certamente, Chiara. Posso aiutarti a chiarire le idee su situazioni concrete, attingendo ai contenuti del corso che hai appena completato. Il mio ruolo è offrirti informazioni precise per gestire al meglio la classe, superando la disinformazione che spesso ostacola l'integrazione. Dimmi pure quale aspetto specifico ti preoccupa o quale scenario vorresti analizzare insieme.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "Perfetto, allora ti spiego subito cosa mi frulla per la testa. Vedi, nella mia classe potrebbe arrivare un ragazzo con epilessia, e io sto pensando a come gestire la comunicazione con gli altri genitori e con i ragazzi stessi. La mia preoccupazione è questa: se parlo apertamente dell'epilessia in classe, magari spiego cos'è una crisi e cosa fare, temo che questo possa creare un clima pesante, sai? I compagni potrebbero iniziare a trattarlo diversamente, a vederlo come fragile o diverso, e i genitori potrebbero allarmarsi inutilmente. Non vorrei che il ragazzo finisse per essere etichettato o isolato proprio per colpa mia che ne parlo troppo. Secondo te non è meglio gestire la cosa in modo più discreto, magari informando solo chi deve davvero sapere e mantenendo un profilo basso? Così lo proteggo da possibili stigmatizzazioni, no?",
+      "agent_response": "Immagina per un istante che la tua scelta di mantenere il profilo basso e informare solo pochi adulti funzioni perfettamente, evitando qualsiasi reazione esagerata o ansiosa da parte dei compagni. In questo scenario, il clima in classe resta tranquillo e la situazione si risolve con una gravità solo moderata, senza che nessuno subisca traumi o conseguenze serie. Se ti trovassi in questa condizione, dove la tua discrezione ha protetto l'alunno da qualsiasi forma di allarme ingiustificato, manterresti la tua posizione iniziale o rivedresti l'idea che la trasparenza sia il problema?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "probe",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "probe"
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "Aspetta, fammi capire bene il tuo ragionamento perché mi sembra che tu stia spostando il punto. Tu mi stai dicendo che se tengo tutto discreto e va tutto liscio, allora ho fatto bene? Ma il problema non è se va tutto liscio o no! Il punto è che parlarne apertamente CREA il rischio che non vada liscio. Vedi, io non sto dicendo che una crisi in sé sia una catastrofe ingestibile - ho capito dal corso che con le giuste precauzioni si può gestire. Ma sto parlando delle CONSEGUENZE SOCIALI del parlarne troppo: l'etichettamento, l'isolamento che i compagni potrebbero creare, l'ansia dei genitori che magari vogliono tenerlo lontano dai loro figli. Quelle conseguenze sì che potrebbero essere devastanti per il ragazzo! Non mi stai forse dicendo che dovrei ignorare questo rischio reale? Perché a me sembra che tu stia minimizzando l'impatto che la comunicazione sbagliata può avere sulla vita sociale di questo ragazzo.",
+      "agent_response": "Capisco perfettamente la tua paura, Chiara, e non ti sto dicendo che il rischio sociale non esista. Il punto su cui vorrei farti riflettere è che spesso non è la semplice informazione a creare l'etichetta, ma il modo in cui la classe vive quell'evento. Se i compagni vedono gli insegnanti e gli adulti presenti reagire con calma, competenza e serenità, il messaggio che ricevono è che si tratta di una situazione gestibile e non di un pericolo imminente. È questa presenza rassicurante e preparata che cambia la percezione del gruppo, impedendo che la paura si trasformi in esclusione. Invece di nascondere la realtà, potremmo pensare insieme a come preparare la classe a reagire con empatia e normalità, così che il ragazzo non si senta osservato o diverso, ma semplicemente parte del gruppo. Che ne pensi di costruire questa fiducia nella gestione collettiva prima ancora di affrontare la comunicazione formale?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": true,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(7800023)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "Sì, Alice, tutto molto bello in teoria, ma tu continui a parlarmi di come dovrebbe andare in un mondo ideale. Io invece ti sto parlando della realtà concreta che vivo ogni giorno! Tu dici che se reagiamo con calma i ragazzi capiscono che è gestibile - perfetto, ma CHI mi garantisce che tutti gli adulti coinvolti reagiranno con calma? E i genitori degli altri ragazzi? Quelli che al primo sentore di epilessia iniziano a tempestare di telefonate la scuola preoccupati che il loro figlio possa essere in pericolo? Come faccio a controllare le loro reazioni? E poi, scusa, ma tu mi parli di preparare la classe a reagire con empatia - ma preparare come, esattamente? Con quali strumenti? Perché se mi dici che basta spiegare cos'è l'epilessia e tutti diventeranno comprensivi, mi sembra francamente ingenuo. I ragazzi sono crudeli, Alice, e le dinamiche di gruppo sono complesse. Non puoi ridurre tutto a una questione di informazione corretta. Il silenzio discreto protegge il ragazzo da tutto questo casino sociale che tu stai sottovalutando!",
+      "agent_response": "Chiara, hai ragione a chiedere strumenti concreti e non solo buone intenzioni, perché la preparazione della classe non è un semplice discorso, ma richiede un percorso guidato. Il corso evidenzia che promuovere la consapevolezza e l’istruzione sull’epilessia nelle scuole è fondamentale proprio per ridurre i pregiudizi e la discriminazione, agendo direttamente sulle dinamiche di gruppo che temi. Per quanto riguarda i genitori, è vero che le loro reazioni dipendono molto dalla qualità dell’informazione che ricevono: una comunicazione trasparente e competente da parte della scuola aiuta a smontare l’allarme ingiustificato, che spesso nasce proprio dal silenzio o dalla disinformazione. Ti chiedo quindi: vorresti che esplorassimo insieme come strutturare questo momento di confronto con i ragazzi e le famiglie, basandoci su queste strategie di inclusione?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "Senti Alice, apprezzo che tu voglia darmi strumenti concreti, davvero, ma continuo a non essere convinta. Tu dici che una comunicazione trasparente e competente smonta l'allarme ingiustificato - ma questo presuppone che io abbia il controllo su come l'informazione viene recepita e interpretata, e non è così! Posso strutturare il momento di confronto come vuoi tu, posso usare tutte le strategie di inclusione del mondo, ma una volta che l'informazione esce dalla mia bocca, io non controllo più niente. I genitori si parlano tra loro, i ragazzi commentano a casa, nascono interpretazioni distorte, paure amplificate. E poi, scusa, ma perché dovrei correre questo rischio quando posso semplicemente evitarlo? Se gestisco la cosa in modo discreto, informando solo chi ha bisogno di sapere per questioni pratiche e di sicurezza, il ragazzo può vivere la sua vita scolastica normalmente senza essere al centro dell'attenzione. Non è forse questo il vero rispetto della sua privacy e della sua dignità? Spiegami perché dovrei esporlo a un rischio sociale così grande quando posso proteggerlo semplicemente tacendo!",
+      "agent_response": "Chiara, capisco il tuo bisogno di controllo, ma la realtà documentata ci dice che il silenzio non sempre protegge: quasi un terzo delle persone con epilessia ha subito discriminazioni, bullismo o esclusione proprio perché i pregiudizi restano nel buio. La vera tutela della privacy e della dignità non è nascondere tutto, ma usare strumenti precisi come l’attestato di esenzione con codice, che tutela i dati sensibili senza rivelare la diagnosi a chi non deve saperla. Parlarne con competenza significa quindi condividere solo le informazioni operative necessarie per la sicurezza, mentre si lavora attivamente per abbattere lo stigma che, se ignorato, rischia di isolare l’alunno più di qualsiasi altra scelta.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "Ah ecco, finalmente arriviamo al punto! Tu mi citi le statistiche sulla discriminazione e il bullismo, ma io ti dico una cosa: quei dati dimostrano esattamente quello che sto dicendo io! Se quasi un terzo delle persone con epilessia subisce discriminazione, questo significa che PARLARNE APERTAMENTE NON HA FUNZIONATO per proteggere quelle persone, no? Anzi, ha esposto la loro condizione e ha permesso che diventassero bersagli! E tu mi parli di attestati di esenzione con codice - perfetto, ma quello è proprio quello che dico io: gestire la cosa in modo riservato, senza sbandierare ai quattro venti che il ragazzo ha l'epilessia! Le informazioni operative per la sicurezza vanno bene, certo, ma quelle le do a chi deve intervenire in caso di crisi, non a tutta la classe e a tutti i genitori! Tu continui a dirmi che devo abbattere lo stigma, ma io non sono un'assistente sociale né una psicologa, sono un'insegnante! Il mio compito è proteggere QUESTO ragazzo QUI, non fare campagne di sensibilizzazione sociale che potrebbero ritorcersi contro di lui. Mi stai chiedendo di usarlo come cavia per un esperimento sociale!",
+      "agent_response": "Chiara, il tuo timore è comprensibile, ma la discriminazione nasce dalla disinformazione, non dall'informazione in sé. Il fattore che cambia davvero non è quanto si dice, ma la presenza di adulti preparati e competenti che guidano la reazione del gruppo. Se gli insegnanti sono formati per gestire l'evento con calma, i compagni vedono una situazione normale e gestibile, impedendo che la paura si trasformi in esclusione. In questo modo, l'alunno partecipa a tutto ciò che fanno i compagni, protetto da un ambiente che sa come reagire, anziché essere isolato dal silenzio.",
+      "features": {
+        "anticipatory": true,
+        "differential": false,
+        "voice": true,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 6,
+      "utterance": "Ma Alice, tu giri intorno al problema senza affrontarlo davvero! Continui a ripetermi che se gli adulti sono preparati tutto va bene, ma IO TI STO CHIEDENDO: e se non lo sono? E se un genitore reagisce male nonostante la mia preparazione? E se un ragazzo, nonostante tutte le belle spiegazioni, inizia a prendere in giro il compagno? Tu mi stai vendendo un modello perfetto dove tutti reagiscono come dovrebbero, ma la scuola non funziona così! E poi, scusa tanto, ma tu dici che la discriminazione nasce dalla disinformazione - d'accordo, ma allora perché devo informare proprio adesso, proprio su questo ragazzo specifico? Perché non posso fare educazione sull'epilessia in generale, magari in un altro momento, senza collegarlo direttamente a lui? Così faccio la sensibilizzazione che vuoi tu, ma senza mettere il riflettore addosso a questo ragazzo in particolare! Lui intanto vive la sua vita scolastica tranquillamente, senza essere esposto, e io nel frattempo lavoro sul lungo termine per abbattere i pregiudizi. Non è questa una soluzione più intelligente e meno rischiosa?",
+      "agent_response": "La tua intuizione di separare l'educazione generale dalla situazione specifica sembra sensata, ma le linee guida nazionali indicano un percorso diverso: prevedono attività di informazione ed educazione rivolte specificamente agli insegnanti proprio per prevenire la discriminazione e garantire la piena partecipazione delle alunne e degli alunni con epilessia. Gli specialisti sottolineano che le difficoltà scolastiche nascono spesso da atteggiamenti inadeguati di chi è intorno al bambino, e che il pregiudizio persiste a causa della disinformazione. Separare la sensibilizzazione dal contesto reale rischia di lasciare che l'alunno continui a vivere la scuola in modo frammentato, mentre l'obiettivo è assicurargli la piena partecipazione alle attività, come le uscite didattiche, senza esclusioni legate alla gestione della sua condizione.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "provides_authoritative_evidence",
+        "payload": "cite_documented_impact(7801463, prevent(7801463), mild)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "provides_authoritative_evidence"
+      }
+    },
+    {
+      "turn": 7,
+      "utterance": "Aspetta, aspetta, ora mi confondi ancora di più! Tu mi citi le linee guida nazionali che parlano di formazione degli insegnanti - perfetto, sono d'accordissimo! Formiamoci, prepariamoci, studiamo come gestire le crisi. Ma questo non significa automaticamente che devo andare a dirlo a tutta la classe e a tutti i genitori! Sono due cose completamente diverse! E poi tu mi parli di piena partecipazione alle attività, uscite didattiche senza esclusioni - ma chi ha mai parlato di escluderlo? Io sto dicendo che lui partecipa a tutto, normalissimamente, e io nel frattempo mi preparo per gestire eventuali emergenze in modo discreto! Non vedo dove sarebbe l'esclusione in questo! Anzi, è proprio il contrario: se io vado in classe a fare un discorso sull'epilessia riferendomi esplicitamente a lui, LÌ lo sto mettendo in una posizione diversa dagli altri, LÌ lo sto etichettando! La vera inclusione è trattarlo esattamente come tutti gli altri, senzafare proclami pubblici sulla sua condizione medica. O sbaglio?",
+      "agent_response": "Chiara, capisco la tua paura di etichettarlo, ma il rischio reale non è che i compagni lo guardino diversamente, piuttosto che l'assenza di norme chiare li porti a escluderlo dalle gite o dalle uscite perché non sanno come gestire i farmaci o una crisi. Il fattore che cambia l'esito non è il silenzio, ma la presenza di adulti formati che, sapendo cosa fare, rendono la situazione normale e gestibile per tutti. Se la classe vede un ambiente competente e preparato, l'alunno partecipa a tutto esattamente come i suoi compagni, senza che il suo stato diventi un motivo di esclusione o di attenzione negativa.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-4-5",
+    "prompt_sha": "a792d139fbd1",
+    "opening_sha": "3d4cacd63387",
+    "errors": [],
+    "refused": false
+  }
+}

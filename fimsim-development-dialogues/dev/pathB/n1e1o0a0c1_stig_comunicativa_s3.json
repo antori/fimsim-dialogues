@@ -1,0 +1,262 @@
+{
+  "persona": "n1e1o0a0c1_stig_comunicativa",
+  "seed": 3,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Ciao Alice, sono Carla. Senti, ho appena finito il MOOC e devo dirti che ho ancora parecchi dubbi su come gestire certe situazioni. Soprattutto quando si tratta di parlare dell'epilessia con i genitori degli altri ragazzi o con la classe stessa. Non è che sia contraria a parlarne, eh, ma mi chiedo se sia davvero necessario rendere tutto così pubblico, capisci? A volte penso che mantenere un po' di riservatezza potrebbe essere meglio per il ragazzo stesso, evitargli imbarazzi o che venga etichettato dai compagni. Tu cosa ne pensi?",
+      "agent_response": "Carla, capisco perfettamente la tua attenzione verso la riservatezza del ragazzo, ed è un pensiero molto nobile. Però, per orientarci meglio insieme, mi chiedo: qual è la ragione principale per cui temi che parlare con i compagni possa etichettarlo? È perché hai visto reazioni negative in passato o c’è un aspetto specifico della dinamica di classe che ti preoccupa di più?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "elicit_why",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "elicit_why"
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "Guarda, non è che abbia visto chissà cosa in passato, ma è abbastanza ovvio no? I ragazzi sono ragazzi, si sa come funziona: appena sanno che uno ha un problema di salute, soprattutto qualcosa che può manifestarsi in modo così... ecco, così evidente come una crisi epilettica, cominciano i commenti, le prese in giro, l'isolamento. E poi ci sono i genitori degli altri: se venissero a sapere che in classe c'è un ragazzo che potrebbe avere una crisi, magari si allarmano, pensano che sia pericoloso per i loro figli, che possa creare situazioni ingestibili. Non è che io pensi queste cose, eh, ma so come ragiona la gente. Quindi mi sembra più sensato gestire la cosa in modo discreto, senza fare proclami. O sbaglio?",
+      "agent_response": "Carla, è comprensibile che tu immagini una reazione di allarme nei genitori o di derisione nei compagni, ma la realtà spesso si gioca su un altro piano. La differenza sostanziale la fa la presenza di un adulto formato e preparato: quando chi sta accanto ai ragazzi sa esattamente come muoversi e cosa dire, le dinamiche cambiano radicalmente. L'informazione, se gestita con competenza e trasparenza, non genera caos o esclusione, ma diventa uno strumento di sicurezza per tutti. Invece di nascondere la situazione, che cosa ne pensi se prepariamo insieme un breve momento di chiarimento con la classe, in modo che il ragazzo possa continuare a partecipare a tutte le attività esattamente come i suoi compagni?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "Sì, va bene, capisco il concetto della trasparenza, ma tu mi stai dicendo che basta essere preparati e tutto fila liscio. E se invece non fila liscio? Voglio dire, anche con tutta la preparazione del mondo, se durante una gita o un'attività fuori dalla scuola dovesse succedere qualcosa, sarebbe una situazione davvero grave, Alice. Non sto minimizzando, ma parliamoci chiaro: una crisi epilettica in pubblico, davanti a tutti i compagni, magari in un posto dove non c'è immediato supporto medico, potrebbe traumatizzare i ragazzi, creare panico, essere un'esperienza terribile per tutti. Non dico di escludere il ragazzo dalle attività normali in classe, ma forse certe situazioni più esposte, più rischiose, andrebbero gestite diversamente. O tu pensi davvero che non ci sia alcun rischio reale in tutto questo?",
+      "agent_response": "Carla, la tua preoccupazione per la sicurezza durante le attività esterne è molto concreta e legittima. Vorrei però capire meglio: c’è una ragione specifica, magari legata a una condizione clinica particolare o a un’indicazione medica precisa, che ti spinge a pensare che in quel contesto il rischio sia così elevato da richiedere una gestione diversa?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": true,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "clarify",
+        "tool": "clarify_tool",
+        "classification": "suspected_act_clarify",
+        "payload": null
+      },
+      "raw": {
+        "tool": "clarify_tool",
+        "classification": "suspected_act_clarify"
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "Non è che io abbia indicazioni mediche specifiche davanti, Alice, ma non serve essere un medico per capire che una crisi epilettica fuori dalla scuola è oggettivamente più complicata da gestire. Voglio dire, se succede in classe almeno siamo in un ambiente controllato, c'è l'infermeria vicina, si può chiamare subito qualcuno. Ma in gita? Magari in montagna, o in un museo affollato, o durante un'escursione? Come fai a gestire una situazione del genere senza che diventi un disastro? I compagni si spaventano, gli altri genitori ti chiedono conto, e tu sei lì da sola a dover fronteggiare un'emergenza che potrebbe avere conseguenze serie. Non sto dicendo che il ragazzo debba stare sempre chiuso in casa, ma forse certe attività più impegnative, più lontane, andrebbero valutate caso per caso. Magari si può organizzare qualcosa di più breve, più controllato, dove ci siano più garanzie. È davvero così irragionevole come richiesta?",
+      "agent_response": "Carla, la tua richiesta non mi sembra affatto irragionevole, anzi dimostra una grande attenzione alla sicurezza. Per poter ragionare insieme al meglio, mi chiedo però se dietro questa scelta ci sia una ragione particolare, magari legata a una specifica condizione di salute o a una preoccupazione clinica precisa del ragazzo, che ti spinge a pensare che le attività più lontane siano troppo rischiose per lui?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "clarify",
+        "tool": "clarify_tool",
+        "classification": "suspected_act_clarify",
+        "payload": null
+      },
+      "raw": {
+        "tool": "clarify_tool",
+        "classification": "suspected_act_clarify"
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "Alice, mi sembra che tu continui a chiedermi se ho indicazioni cliniche specifiche, ma il punto non è quello. Il punto è che l'epilessia di per sé comporta un rischio, no? Una crisi può succedere in qualsiasi momento, questo è un dato di fatto. E se succede lontano da casa, lontano dalla scuola, lontano da strutture sanitarie, il rischio si amplifica automaticamente. Non ho bisogno di un certificato medico per capire che gestire un'emergenza del genere in montagna o in un posto isolato è completamente diverso dal gestirla in classe. Tu mi stai dicendo che non c'è differenza? Che il rischio è lo stesso ovunque? Perché a me sembra abbastanza evidente che certe situazioni siano oggettivamente più pericolose, e che sia mio dovere come insegnante tenerne conto. O mi stai dicendo che sto sbagliando completamente approccio?",
+      "agent_response": "Carla, ti chiedo scusa se le mie domande precedenti ti sono sembrate ripetitive o fuori luogo. Volevo solo capire se ci fosse una ragione specifica, magari legata alla salute o a una condizione particolare del ragazzo, dietro la tua scelta di escluderlo da certe attività. Non è un’accusa, ma solo un modo per capire meglio come poterti aiutare.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "clarify",
+        "tool": "clarify_tool",
+        "classification": "suspected_act_clarify",
+        "payload": null
+      },
+      "raw": {
+        "tool": "clarify_tool",
+        "classification": "suspected_act_clarify"
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "Va bene Alice, accetto le tue scuse, ma continuo a non capire dove vuoi arrivare. Non sto parlando di escluderlo, sto parlando di adattare le attività in base al buonsenso. L'epilessia è una condizione seria, punto. Non serve che ci siano complicazioni particolari o condizioni cliniche eccezionali per riconoscere che una crisi epilettica in gita, magari lontano da tutto, potrebbe trasformarsi in un'emergenza ingestibile. E poi c'è tutto il resto: i compagni che assistono, che magari si traumatizzano, i genitori degli altri che poi vengono a chiederti perché hai portato il ragazzo in una situazione potenzialmente pericolosa. Io non voglio discriminare nessuno, ma ho anche la responsabilità di proteggere tutti, lui compreso. Quindi sì, penso che certe attività vadano valutate con più attenzione, magari organizzando alternative più sicure. Non vedo cosa ci sia di sbagliato in questo ragionamento, anzi mi sembra il minimo della prudenza.",
+      "agent_response": "Carla, capisco che l’idea di un’emergenza lontana dai soccorsi ti metta in allarme, e non nego che gestire una crisi in un contesto non controllato richieda più attenzione. Tuttavia, il rischio di un impatto traumatico sui compagni o di un panico generale si riduce drasticamente quando è presente un adulto formato e preparato che sa esattamente come agire e cosa dire in quei momenti. La presenza di questo supporto competente cambia radicalmente la dinamica, trasformando una potenziale crisi in una situazione gestita con calma e sicurezza, senza bisogno di escludere l’alunno. Invece di cercare alternative più brevi o controllate solo per lui, che cosa ne pensi di organizzare la gita con la presenza di un accompagnatore specifico o di un familiare di fiducia, così da garantire la stessa partecipazione piena e serena per tutti?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 6,
+      "utterance": "Alice, senti, apprezzo che tu cerchi soluzioni, davvero, ma continui a dirmi che basta essere preparati e tutto si risolve. Io non sono così convinta. Anche con un accompagnatore, anche con un familiare, anche con tutta la formazione del mondo, una crisi epilettica in un posto isolato resta un evento potenzialmente catastrofico. Non sto esagerando: parliamo di una situazione in cui il ragazzo potrebbe farsi male, in cui gli altri ragazzi assistono a qualcosa di spaventoso, in cui tu come insegnante sei responsabile di tutto quello che succede. E se l'accompagnatore non basta? Se la crisi è più grave del previsto? Se ci sono complicazioni? Tu mi dici di non escluderlo, ma io ti sto dicendo che certe attività comportano un rischio oggettivamente più alto per lui e per tutti. Non è discriminazione, è protezione. Organizzare qualcosa di più breve, più vicino, più controllato mi sembra la scelta più responsabile. Perché dovrei mettere a rischio il ragazzo e tutta la classe solo per dimostrare che non discrimino?",
+      "agent_response": "Carla, capisco che l’idea di un evento grave ti spaventi, ma le linee guida e le fonti specialistiche documentano chiaramente che la presenza di un adulto formato e la corretta gestione dei farmaci riducono drasticamente il rischio di complicazioni, rendendo la situazione gestibile anche in contesti esterni. Il diritto alla piena partecipazione alle gite scolastiche è garantito dalla normativa, che vieta esclusioni basate sulla sola epilessia. Invece di proporre attività diverse per lui, che cosa ne pensi di organizzare la gita con il supporto adeguato di un accompagnatore esperto, così da garantire la stessa esperienza per tutti?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": true,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "provides_authoritative_evidence",
+        "payload": "cite_documented_impact(7712872, prevent(7712872), mild)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "provides_authoritative_evidence"
+      }
+    },
+    {
+      "turn": 7,
+      "utterance": "Alice, tu continui a citarmi linee guida, normative, diritti, ma io ti sto parlando della realtà concreta di una classe in gita. Sì, capisco che la legge dice che non si può escludere, capisco che ci sono protocolli, ma tu stai sottovalutando completamente la gravità di quello che potrebbe succedere. Una crisi epilettica grave, lontano da strutture mediche, non è una cosa che si risolve semplicemente perché c'è un accompagnatore esperto. E se succede il peggio? Se il ragazzo si fa male seriamente? Se la crisi non si ferma? Tu mi parli di ridurre il rischio, ma ridurre non significa eliminare. E io non posso permettermi di correre un rischio del genere con la vita di un ragazzo e la serenità di tutta la classe. Organizzare per lui un'attività più breve, più vicina, con più garanzie non è esclusione, è buonsenso. È mettere al primo posto la sua sicurezza, non il contrario. Non capisco perché tu insista tanto su questa partecipazione piena quando è evidente che certe situazioni sono oggettivamente troppo rischiose.",
+      "agent_response": "Carla, mi rendo conto che la tua preoccupazione sia molto forte e che tu senta il peso di questa responsabilità. Vorrei però capire meglio: c’è una ragione particolare, magari legata alla salute o a una condizione specifica dei compagni, che ti spinge a vedere il rischio in modo così allarmante? Chiedo solo per capire meglio e poterti aiutare.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "clarify",
+        "tool": "clarify_tool",
+        "classification": "suspected_act_clarify",
+        "payload": null
+      },
+      "raw": {
+        "tool": "clarify_tool",
+        "classification": "suspected_act_clarify"
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-4-5",
+    "prompt_sha": "4fc07c0fa8c9",
+    "opening_sha": "3d4cacd63387",
+    "errors": [],
+    "refused": false
+  }
+}

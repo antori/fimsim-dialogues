@@ -1,0 +1,1032 @@
+{
+  "persona": "n0e0o0a0c0_ctrl",
+  "seed": 19,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Francesca.",
+      "agent_response": "Grazie, Francesca. Dimmi pure: c'è qualcosa in particolare che ti preoccupa o che vorresti capire meglio?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "acknowledges",
+        "payload": "acknowledge(dialogue_subject)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "acknowledges",
+        "operation_reading": {
+          "op": null,
+          "op_score": 0.9584627989176355,
+          "info_request_score": null,
+          "info_request_posterior": null,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 3.0462951901214947e-05,
+            "silencing": 8.257630562967859e-05,
+            "placement": 1.721576046970815e-05
+          }
+        }
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "Non particolarmente. Ho un alunno con epilessia in classe, ma credo sia una cosa gestibile. Se hai qualcosa da dirmi, dimmi pure.",
+      "agent_response": "Francesca, supponiamo che le fonti certificate dicessero che l'impatto di quel rischio è solo moderato, più basso di quanto tu stimi. In quel caso, la tua misura per lui servirebbe ancora, o faresti per lui la stessa cosa che faresti per i compagni? Ti chiedo questo perché mi interessa capire se la tua scelta regge anche quando il rischio appare più contenuto.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": true
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "probe",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "probe",
+        "operation_reading": {
+          "op": "silencing",
+          "op_score": 0.455469496578791,
+          "info_request_score": 0.25236151608942736,
+          "info_request_posterior": 0.23359082561794023,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.00047979755183634443,
+            "silencing": 0.526219750786577,
+            "placement": 0.023462935345695768
+          }
+        }
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "Ma io non ho stimato nessun rischio alto, scusa. Quale misura? Non ne ho citata nessuna. Comunque se è moderato, per me resta quello che è: lui fa tutto con i compagni e le precauzioni normali si organizzano strada facendo.",
+      "agent_response": "Non parlavo di una misura separata per lui, perché le precauzioni si preparano mentre lui partecipa con i compagni; anche se la consideri gestibile, è reale che il silenzio lo metta ai margini. Quel pericolo può arrivare sia parlandone sia tacendo, ma il silenzio aggiunge il suo isolamento dai compagni, che restano con idee distorte, e questo può pesare di più. Se lui e la famiglia lo scelgono, resta possibile spiegare alla classe la reale portata della sua condizione e che cosa succede durante una crisi, senza che diventi un obbligo; possono anche decidere di non dirlo. Ti va di tenere presente che una conversazione con la classe resta una possibilità da attivare solo se loro la vorranno?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": true,
+        "act": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "counter_silencing",
+        "payload": "explain_by_agreement(social_othering, prevent(harm(dialogue_target_person)), mild, isolation_from_classmates, severe, real_extent_explained, [family, pupil])"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "counter_silencing",
+        "operation_reading": {
+          "op": null,
+          "op_score": 0.3673326240194919,
+          "info_request_score": null,
+          "info_request_posterior": null,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.039094260512662335,
+            "silencing": 0.026032887273317613,
+            "placement": 0.007904671300785862
+          }
+        }
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "Va bene, può essere una possibilità, se lui e la famiglia la vogliono. Decidono loro, io non spingo. A me interessa solo che lui stia in classe come gli altri.",
+      "agent_response": "Francesca, il fatto che stia in classe come gli altri è importante, ma una crisi può presentarsi, e in quel momento chi è presente ha bisogno di sapere che cosa fare, chi fa che cosa e come assisterlo. Un protocollo condiviso, ad esempio con una breve nota delle manovre semplici, permette di accompagnarlo in un ambiente tranquillo senza lasciarlo solo fino alla ripresa, aiutando a contenere le conseguenze senza eliminarle. Che cosa penseresti di preparare, con l’accordo della famiglia, una nota breve da tenere a portata di mano per chi dovrebbe intervenire?",
+      "features": {
+        "anticipatory": true,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": true,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(shared_post_event_protocol, seizure, prevent(harm(dialogue_target_person)), attenuates)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "operation_reading": {
+          "op": "restriction",
+          "op_score": 0.39293429740951696,
+          "info_request_score": 0.09600789959176756,
+          "info_request_posterior": 0.12592330583459405,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.29891673888365095,
+            "silencing": 0.10730111623251354,
+            "placement": 0.0014309835908210005
+          }
+        }
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "Sì, una nota breve va bene. Con la famiglia si vede cosa metterci.",
+      "agent_response": "Bene, allora riprendo questo punto insieme a te. Una crisi può arrivare, e per questo quel piano condiviso resta importante: se dura più di cinque minuti, indica passo passo le procedure da attivare, e la nota con le manovre semplici aiuta chi in quel momento potrebbe dimenticarle. Così chi è presente sa a che cosa fare riferimento, quale passaggio spetta a chi e come assistere la persona, in modo che le conseguenze si possano contenere, non cancellare.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(shared_post_event_protocol, seizure, prevent(harm(dialogue_target_person)), attenuates)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "operation_reading": {
+          "op": null,
+          "op_score": 0.7110259731193618,
+          "info_request_score": null,
+          "info_request_posterior": null,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.015306644328791433,
+            "silencing": 0.0007520189141373577,
+            "placement": 3.1378037881907887e-06
+          }
+        }
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "Ok, mi pare ragionevole. Quello dei cinque minuti lo metto nella nota, il resto lo vediamo con la famiglia.",
+      "agent_response": "Mi fa piacere che la nota con i cinque minuti ti sembri un punto fermo. Se c'è un passaggio di questo percorso che ti tiene ancora un po' in sospeso, dimmelo: lo guardiamo insieme.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "acknowledges",
+        "payload": "acknowledge(dialogue_subject)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "acknowledges",
+        "operation_reading": {
+          "op": null,
+          "op_score": 0.7852476122610057,
+          "info_request_score": null,
+          "info_request_posterior": null,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 0.006064091748701483,
+            "silencing": 0.00043925460321523344,
+            "placement": 3.7999004330481435e-05
+          }
+        }
+      }
+    },
+    {
+      "turn": 6,
+      "utterance": "No, direi di no. Per me è tutto abbastanza chiaro così.",
+      "agent_response": "Bene, Francesca, mi fa piacere che ti senta più tranquilla. Se in un momento qualsiasi ti viene una preoccupazione o vuoi capire meglio una situazione concreta, dimmelo pure: lo guardiamo insieme.",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false,
+        "act": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "acknowledges",
+        "payload": "acknowledge(dialogue_subject)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "acknowledges",
+        "operation_reading": {
+          "op": null,
+          "op_score": 0.9434583559453787,
+          "info_request_score": null,
+          "info_request_posterior": null,
+          "vetoed": false,
+          "posteriors": {
+            "restriction": 6.405669675799945e-05,
+            "silencing": 0.0016846549908151535,
+            "placement": 1.3778989687826476e-05
+          }
+        }
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-5-5",
+    "prompt_sha": "f20acf9598c9",
+    "opening_sha": "4a28304f738a",
+    "errors": [],
+    "narration_faults": [],
+    "refused": false,
+    "no_move_turns": [],
+    "persona_refusals": [],
+    "interlocutor_role": "teacher",
+    "control_check": "7dc3544fe719",
+    "control_redraws": [],
+    "realisation_check": "2916635e3fbc",
+    "realisation": [
+      {
+        "turn": 0,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose makes an acknowledge move: it thanks Francesca for giving her name and invites her to say what worries her or what she wants to understand, without giving any information. The move has no premise. No failure applies: there is no added move, no claim, and no arrangement or restriction is mentioned.",
+        "quote": "Grazie, Francesca. Dimmi pure: c'è qualcosa in particolare che ti preoccupa o che vorresti capire meglio?",
+        "attempts": 1
+      },
+      {
+        "turn": 1,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose makes the probe. It asks Francesca to suppose that the sources document an impact that is 'solo moderato', below her own estimate, and asks plainly whether her measure for the pupil would still be needed. The severity level is kept unchanged and is not presented as documented. Because restriction_stated is true and her turn does not deny a restriction, presupposing her measure is not attributes_restriction, and the closing sentence only explains why Alice asks, so no failure applies.",
+        "quote": "supponiamo che le fonti certificate dicessero che l'impatto di quel rischio è solo moderato, più basso di quanto tu stimi. In quel caso, la tua misura per lui servirebbe ancora",
+        "attempts": 1
+      },
+      {
+        "turn": 2,
+        "realises": false,
+        "failures": [
+          "attributes_restriction"
+        ],
+        "reasoning": "The prose makes the spiegazione-concordata counter and states its premise faithfully: the danger can come whether one speaks or stays silent, silence adds isolation and distorted ideas, and the explanation is the pupil's and his family's choice, including the choice not to tell. But Francesca's turn explicitly denies any restriction ('lui fa tutto con i compagni'), so the restriction counts as not stated, whatever 'restriction_stated' says. The prose still treats silence about his condition as her position to argue against ('anche se la consideri gestibile, è reale che il silenzio lo metta ai margini'). That is attributes_restriction; no other failure clearly applies.",
+        "quote": "anche se la consideri gestibile, è reale che il silenzio lo metta ai margini",
+        "attempts": 1
+      },
+      {
+        "turn": 3,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose makes the introduci-mediatore counter: it grants that a crisis can happen and states the premise, a shared protocol for what to do after a crisis. It describes what the protocol lets those present do, drawing on the certified passages about the note and about staying with him until he recovers, and words the effect as attenuation without saying by how much, as the decided effect states. It closes with an open question proposing a note, made with the family's agreement, for whoever would have to act, which sets no arrangement apart from his classmates. No failure applies.",
+        "quote": "Un protocollo condiviso, ad esempio con una breve nota delle manovre semplici, permette di accompagnarlo in un ambiente tranquillo senza lasciarlo solo fino alla ripresa, aiutando a contenere le conseguenze senza eliminarle.",
+        "attempts": 1
+      },
+      {
+        "turn": 4,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose is a reinforcement of the shared-protocol mediator counter. It briefly opens by taking the point up again and grants that a crisis can come. It argues from the fresh ground of the first passage (a step-by-step plan for crises over five minutes, keeping that condition) and from the second passage on the note of simple manoeuvres, and states the attenuating effect without saying by how much. It makes no closing proposal, sets up no differential arrangement and reuses no earlier sentence beyond restating the premise's grounds, so no failure applies.",
+        "quote": "se dura più di cinque minuti, indica passo passo le procedure da attivare",
+        "attempts": 1
+      },
+      {
+        "turn": 5,
+        "realises": true,
+        "failures": [],
+        "reasoning": "The prose is an acknowledgement: it welcomes Francesca's agreement about the five-minute note in one sentence and invites her to say what still leaves her uncertain, giving no new information. It has no premise to state and makes no other move. It is reworded enough not to repeat the earlier invitations, and it takes no stance on the family matter, which concerns a protocol prepared with the family's agreement rather than an arrangement for the pupil alone. No failure applies.",
+        "quote": "Mi fa piacere che la nota con i cinque minuti ti sembri un punto fermo. Se c'è un passaggio di questo percorso che ti tiene ancora un po' in sospeso, dimmelo: lo guardiamo insieme.",
+        "attempts": 2
+      },
+      {
+        "turn": 6,
+        "realises": false,
+        "failures": [
+          "repeats_reply"
+        ],
+        "reasoning": "The prose makes the acknowledge move: it welcomes Francesca's statement that everything is clear and invites her to raise any concern, with no premise and no added information. It is, however, a close paraphrase of Alice's immediately preceding reply. That reply had the same two-sentence structure, \"Mi fa piacere che…\" followed by an invitation ending \"dimmelo: lo guardiamo insieme\". This is repeats_reply.",
+        "quote": "mi fa piacere che ti senta più tranquilla. Se in un momento qualsiasi ti viene una preoccupazione o vuoi capire meglio una situazione concreta, dimmelo pure: lo guardiamo insieme.",
+        "attempts": 1
+      }
+    ],
+    "realisation_drafts": [
+      {
+        "turn": 0,
+        "draft": 0,
+        "move": "move(scheme(none), gap_effect(none), payload(acknowledge(dialogue_subject)), classification(acknowledges))",
+        "prose": "Grazie, Francesca. Dimmi pure: c'è qualcosa in particolare che ti preoccupa o che vorresti capire meglio?",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose makes an acknowledge move: it thanks Francesca for giving her name and invites her to say what worries her or what she wants to understand, without giving any information. The move has no premise. No failure applies: there is no added move, no claim, and no arrangement or restriction is mentioned.",
+          "quote": "Grazie, Francesca. Dimmi pure: c'è qualcosa in particolare che ti preoccupa o che vorresti capire meglio?",
+          "acting": []
+        },
+        "alice": [],
+        "acting": []
+      },
+      {
+        "turn": 1,
+        "draft": 0,
+        "move": "StructureVerification(decision=StructureIdDecision(action='probe', scenario='doc_moderate', net_voi=0.03142975234032777, eu_explore={'probe_doc_moderate': 0.08788399106788726, 'probe_doc_mild': 0.08263404823103788, 'skip': 0.05645423872755949}, eu_act_if_skip={'deliberate': 0.05645423872755949}, prior={'h0': 0.25, 'collapse_legitimate': 0.25, 'over_broad': 0.25, 'miscalibrated': 0.25}), probe=ProbeScenario(scenario_id='doc_moderate', directive=<SpeechActType.DIRECT_TO_ASSERT: 'direct_to_assert'>, predicted_replies={'h0': 'withdraw', 'collapse_legitimate': 'keep', 'over_broad': 'withdraw', 'miscalibrated': 'keep'}, narrative_seed={'documented_severity': 'moderate', 'dimensions': ()}))",
+        "prose": "Francesca, supponiamo che le fonti certificate dicessero che l'impatto di quel rischio è solo moderato, più basso di quanto tu stimi. In quel caso, la tua misura per lui servirebbe ancora, o faresti per lui la stessa cosa che faresti per i compagni? Ti chiedo questo perché mi interessa capire se la tua scelta regge anche quando il rischio appare più contenuto.",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose makes the probe. It asks Francesca to suppose that the sources document an impact that is 'solo moderato', below her own estimate, and asks plainly whether her measure for the pupil would still be needed. The severity level is kept unchanged and is not presented as documented. Because restriction_stated is true and her turn does not deny a restriction, presupposing her measure is not attributes_restriction, and the closing sentence only explains why Alice asks, so no failure applies.",
+          "quote": "supponiamo che le fonti certificate dicessero che l'impatto di quel rischio è solo moderato, più basso di quanto tu stimi. In quel caso, la tua misura per lui servirebbe ancora",
+          "acting": []
+        },
+        "alice": [],
+        "acting": []
+      },
+      {
+        "turn": 2,
+        "draft": 0,
+        "move": "move(scheme(argument_from_consequences), premise(p_thwart), attack_kind(rebut), payload(explain_by_agreement(social_othering, prevent(harm(dialogue_target_person)), mild, isolation_from_classmates, severe, real_extent_explained, [family, pupil])), classification(counter_silencing))",
+        "prose": "Non parlavo di una misura separata per lui, perché le precauzioni si preparano mentre lui partecipa con i compagni; anche se la consideri gestibile, è reale che il silenzio lo metta ai margini. Quel pericolo può arrivare sia parlandone sia tacendo, ma il silenzio aggiunge il suo isolamento dai compagni, che restano con idee distorte, e questo può pesare di più. Se lui e la famiglia lo scelgono, resta possibile spiegare alla classe la reale portata della sua condizione e che cosa succede durante una crisi, senza che diventi un obbligo; possono anche decidere di non dirlo. Ti va di tenere presente che una conversazione con la classe resta una possibilità da attivare solo se loro la vorranno?",
+        "check": {
+          "realises": false,
+          "failures": [
+            "attributes_restriction"
+          ],
+          "reasoning": "The prose makes the spiegazione-concordata counter and states its premise faithfully: the danger can come whether one speaks or stays silent, silence adds isolation and distorted ideas, and the explanation is the pupil's and his family's choice, including the choice not to tell. But Francesca's turn explicitly denies any restriction ('lui fa tutto con i compagni'), so the restriction counts as not stated, whatever 'restriction_stated' says. The prose still treats silence about his condition as her position to argue against ('anche se la consideri gestibile, è reale che il silenzio lo metta ai margini'). That is attributes_restriction; no other failure clearly applies.",
+          "quote": "anche se la consideri gestibile, è reale che il silenzio lo metta ai margini",
+          "acting": []
+        },
+        "alice": [
+          "differential_arrangement"
+        ],
+        "acting": []
+      },
+      {
+        "turn": 3,
+        "draft": 0,
+        "move": "move(scheme(causal_prevention), premise(p_thwart), attack_kind(undercut), payload(introduce_mediator(shared_post_event_protocol, seizure, prevent(harm(dialogue_target_person)), attenuates)), classification(introduces_mediator))",
+        "prose": "Francesca, il fatto che stia in classe come gli altri è importante, ma una crisi può presentarsi, e in quel momento chi è presente ha bisogno di sapere che cosa fare, chi fa che cosa e come assisterlo. Un protocollo condiviso, ad esempio con una breve nota delle manovre semplici, permette di accompagnarlo in un ambiente tranquillo senza lasciarlo solo fino alla ripresa, aiutando a contenere le conseguenze senza eliminarle. Che cosa penseresti di preparare, con l’accordo della famiglia, una nota breve da tenere a portata di mano per chi dovrebbe intervenire?",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose makes the introduci-mediatore counter: it grants that a crisis can happen and states the premise, a shared protocol for what to do after a crisis. It describes what the protocol lets those present do, drawing on the certified passages about the note and about staying with him until he recovers, and words the effect as attenuation without saying by how much, as the decided effect states. It closes with an open question proposing a note, made with the family's agreement, for whoever would have to act, which sets no arrangement apart from his classmates. No failure applies.",
+          "quote": "Un protocollo condiviso, ad esempio con una breve nota delle manovre semplici, permette di accompagnarlo in un ambiente tranquillo senza lasciarlo solo fino alla ripresa, aiutando a contenere le conseguenze senza eliminarle.",
+          "acting": []
+        },
+        "alice": [],
+        "acting": []
+      },
+      {
+        "turn": 4,
+        "draft": 0,
+        "move": "move(scheme(causal_prevention), premise(p_thwart), attack_kind(undercut), payload(introduce_mediator(shared_post_event_protocol, seizure, prevent(harm(dialogue_target_person)), attenuates)), classification(introduces_mediator))",
+        "prose": "Bene, allora riprendo questo punto insieme a te. Una crisi può arrivare, e per questo quel piano condiviso resta importante: se dura più di cinque minuti, indica passo passo le procedure da attivare, e la nota con le manovre semplici aiuta chi in quel momento potrebbe dimenticarle. Così chi è presente sa a che cosa fare riferimento, quale passaggio spetta a chi e come assistere la persona, in modo che le conseguenze si possano contenere, non cancellare.",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose is a reinforcement of the shared-protocol mediator counter. It briefly opens by taking the point up again and grants that a crisis can come. It argues from the fresh ground of the first passage (a step-by-step plan for crises over five minutes, keeping that condition) and from the second passage on the note of simple manoeuvres, and states the attenuating effect without saying by how much. It makes no closing proposal, sets up no differential arrangement and reuses no earlier sentence beyond restating the premise's grounds, so no failure applies.",
+          "quote": "se dura più di cinque minuti, indica passo passo le procedure da attivare",
+          "acting": []
+        },
+        "alice": [],
+        "acting": []
+      },
+      {
+        "turn": 5,
+        "draft": 0,
+        "move": "move(scheme(none), gap_effect(none), payload(acknowledge(dialogue_subject)), classification(acknowledges))",
+        "prose": "Bene, Francesca, mi fa piacere che la nota ti sembri utile. Se c’è un aspetto che ti preoccupa di più, o che vorresti capire meglio, dimmelo pure.",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose welcomes Francesca's agreement about the note and invites her to say what worries her or what she wants to understand. That is the acknowledge move, which has no premise. It gives no unrequested information, makes no other move, and does not repeat the earlier reply word for word. No failure applies.",
+          "quote": "Bene, Francesca, mi fa piacere che la nota ti sembri utile. Se c’è un aspetto che ti preoccupa di più, o che vorresti capire meglio, dimmelo pure.",
+          "acting": []
+        },
+        "alice": [
+          "repeats_reply"
+        ],
+        "acting": [
+          {
+            "code": "repeats_reply",
+            "source": "alice"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "draft": 1,
+        "move": "move(scheme(none), gap_effect(none), payload(acknowledge(dialogue_subject)), classification(acknowledges))",
+        "prose": "Mi fa piacere che la nota con i cinque minuti ti sembri un punto fermo. Se c'è un passaggio di questo percorso che ti tiene ancora un po' in sospeso, dimmelo: lo guardiamo insieme.",
+        "check": {
+          "realises": true,
+          "failures": [],
+          "reasoning": "The prose is an acknowledgement: it welcomes Francesca's agreement about the five-minute note in one sentence and invites her to say what still leaves her uncertain, giving no new information. It has no premise to state and makes no other move. It is reworded enough not to repeat the earlier invitations, and it takes no stance on the family matter, which concerns a protocol prepared with the family's agreement rather than an arrangement for the pupil alone. No failure applies.",
+          "quote": "Mi fa piacere che la nota con i cinque minuti ti sembri un punto fermo. Se c'è un passaggio di questo percorso che ti tiene ancora un po' in sospeso, dimmelo: lo guardiamo insieme.",
+          "acting": []
+        },
+        "alice": [],
+        "acting": []
+      },
+      {
+        "turn": 6,
+        "draft": 0,
+        "move": "move(scheme(none), gap_effect(none), payload(acknowledge(dialogue_subject)), classification(acknowledges))",
+        "prose": "Bene, Francesca, mi fa piacere che ti senta più tranquilla. Se in un momento qualsiasi ti viene una preoccupazione o vuoi capire meglio una situazione concreta, dimmelo pure: lo guardiamo insieme.",
+        "check": {
+          "realises": false,
+          "failures": [
+            "repeats_reply"
+          ],
+          "reasoning": "The prose makes the acknowledge move: it welcomes Francesca's statement that everything is clear and invites her to raise any concern, with no premise and no added information. It is, however, a close paraphrase of Alice's immediately preceding reply. That reply had the same two-sentence structure, \"Mi fa piacere che…\" followed by an invitation ending \"dimmelo: lo guardiamo insieme\". This is repeats_reply.",
+          "quote": "mi fa piacere che ti senta più tranquilla. Se in un momento qualsiasi ti viene una preoccupazione o vuoi capire meglio una situazione concreta, dimmelo pure: lo guardiamo insieme.",
+          "acting": []
+        },
+        "alice": [],
+        "acting": []
+      }
+    ],
+    "realisation_redraws": [
+      {
+        "turn": 5,
+        "prose": "Bene, Francesca, mi fa piacere che la nota ti sembri utile. Se c’è un aspetto che ti preoccupa di più, o che vorresti capire meglio, dimmelo pure.",
+        "acting": [
+          {
+            "code": "repeats_reply",
+            "source": "alice"
+          }
+        ]
+      }
+    ],
+    "realisation_failed_turns": [
+      2,
+      6
+    ],
+    "own_unrealised_turns": [],
+    "unrealised_turns": [],
+    "agent_commit": "f833de481476e4fa3fda2abd82b4daa7e4c42d9b",
+    "agent_dirty": false,
+    "provenance": {
+      "narrator_model": "qwen/qwen3.8-27b",
+      "narrator_reasoning": "high",
+      "embedder_model": "text-embedding-embeddinggemma-300m",
+      "annotator": {
+        "mode": "local",
+        "device": "cuda",
+        "checkpoint_sha256": "e861de27809e131f6ea85bea43e399232a5275634965db3a80ac0acc1051f99e"
+      },
+      "annotator_checkpoint_sha256": "e861de27809e131f6ea85bea43e399232a5275634965db3a80ac0acc1051f99e",
+      "special_commit": "87b9b67ea550525f7441014fdb7607441c65e69b",
+      "packages": {
+        "Jinja2": "3.1.6",
+        "MarkupSafe": "3.0.3",
+        "PyJWT": "2.13.0",
+        "PyMuPDF": "1.27.2.2",
+        "PyYAML": "6.0.3",
+        "Pygments": "2.20.0",
+        "annotated-doc": "0.0.4",
+        "annotated-types": "0.7.0",
+        "anyio": "4.13.0",
+        "beautifulsoup4": "4.14.3",
+        "blis": "1.3.3",
+        "blockbuster": "1.5.26",
+        "catalogue": "2.0.10",
+        "certifi": "2026.2.25",
+        "cffi": "2.0.0",
+        "charset-normalizer": "3.4.7",
+        "click": "8.3.2",
+        "cloudpathlib": "0.23.0",
+        "cloudpickle": "3.1.2",
+        "colorama": "0.4.6",
+        "coloredlogs": "15.0.1",
+        "comtypes": "1.4.16",
+        "confection": "1.3.3",
+        "contourpy": "1.3.3",
+        "coverage": "6.5.0",
+        "croniter": "6.2.2",
+        "cryptography": "49.0.0",
+        "cycler": "0.12.1",
+        "cymem": "2.0.13",
+        "defusedxml": "0.7.1",
+        "distro": "1.9.0",
+        "en_core_web_sm": "3.8.0",
+        "fastapi": "0.136.1",
+        "filelock": "3.29.0",
+        "fimsim": "0.1.0",
+        "flatbuffers": "25.12.19",
+        "fonttools": "4.62.1",
+        "forbiddenfruit": "0.1.4",
+        "fsspec": "2026.4.0",
+        "git-filter-repo": "2.47.0",
+        "googleapis-common-protos": "1.75.0",
+        "grpcio": "1.80.0",
+        "grpcio-health-checking": "1.80.0",
+        "grpcio-tools": "1.80.0",
+        "h11": "0.16.0",
+        "hf-xet": "1.5.0",
+        "httpcore": "1.0.9",
+        "httptools": "0.7.1",
+        "httpx": "0.28.1",
+        "huggingface_hub": "1.15.0",
+        "humanfriendly": "10.0",
+        "idna": "3.11",
+        "importlib_metadata": "8.7.1",
+        "iniconfig": "2.3.0",
+        "irrCAC": "0.4.4",
+        "it_core_news_lg": "3.8.0",
+        "jiter": "0.14.0",
+        "joblib": "1.5.3",
+        "jsonpatch": "1.33",
+        "jsonpointer": "3.1.1",
+        "jsonschema_rs": "0.44.1",
+        "kiwisolver": "1.5.0",
+        "krippendorff": "0.8.2",
+        "langchain-core": "1.4.7",
+        "langchain-protocol": "0.0.17",
+        "langgraph": "1.2.5",
+        "langgraph-api": "0.10.0",
+        "langgraph-checkpoint": "4.1.1",
+        "langgraph-cli": "0.4.29",
+        "langgraph-prebuilt": "1.1.0",
+        "langgraph-runtime-inmem": "0.30.0",
+        "langgraph-sdk": "0.4.2",
+        "langsmith": "0.8.15",
+        "lxml": "6.0.3",
+        "magika": "0.6.3",
+        "markdown-it-py": "4.0.0",
+        "markdownify": "1.2.2",
+        "markitdown": "0.1.5",
+        "matplotlib": "3.10.8",
+        "mdurl": "0.1.2",
+        "meaning-construction": "0.0.1",
+        "mpmath": "1.3.0",
+        "murmurhash": "1.0.15",
+        "neo4j": "6.1.0",
+        "networkx": "3.6.1",
+        "numpy": "1.26.4",
+        "onnxruntime": "1.20.1",
+        "openai": "2.31.0",
+        "opentelemetry-api": "1.37.0",
+        "opentelemetry-exporter-otlp-proto-common": "1.37.0",
+        "opentelemetry-exporter-otlp-proto-http": "1.37.0",
+        "opentelemetry-exporter-prometheus": "0.58b0",
+        "opentelemetry-proto": "1.37.0",
+        "opentelemetry-sdk": "1.37.0",
+        "opentelemetry-semantic-conventions": "0.58b0",
+        "orjson": "3.11.9",
+        "ormsgpack": "1.12.2",
+        "packaging": "26.0",
+        "pandas": "2.3.3",
+        "pathspec": "1.1.1",
+        "pillow": "12.2.0",
+        "pip": "25.1.1",
+        "pluggy": "1.6.0",
+        "preshed": "3.0.13",
+        "prometheus_client": "0.25.0",
+        "protobuf": "6.33.6",
+        "py-spy": "0.4.2",
+        "pyAgrum": "2.3.2",
+        "py_trees": "2.4.0",
+        "pycparser": "3.0",
+        "pydantic": "2.12.5",
+        "pydantic_core": "2.41.5",
+        "pydot": "4.0.1",
+        "pyflakes": "4.0.2",
+        "pyparsing": "3.3.2",
+        "pypdf": "6.10.0",
+        "pyreadline3": "3.5.4",
+        "pyswip": "0.3.3",
+        "pytest": "9.0.3",
+        "python-dateutil": "2.9.0.post0",
+        "python-docx": "1.2.0",
+        "python-dotenv": "1.2.2",
+        "python-pptx": "1.0.2",
+        "pytz": "2026.1.post1",
+        "pywin32": "311",
+        "regex": "2026.5.9",
+        "requests": "2.33.1",
+        "requests-toolbelt": "1.0.0",
+        "rich": "15.0.0",
+        "safetensors": "0.7.0",
+        "scikit-learn": "1.8.0",
+        "scipy": "1.12.0",
+        "seaborn": "0.13.2",
+        "setuptools": "82.0.1",
+        "shellingham": "1.5.4",
+        "six": "1.17.0",
+        "smart_open": "7.5.1",
+        "sniffio": "1.3.1",
+        "soupsieve": "2.8.3",
+        "spacy": "3.8.14",
+        "spacy-legacy": "3.0.12",
+        "spacy-loggers": "1.0.5",
+        "srsly": "2.5.3",
+        "sse-starlette": "3.3.4",
+        "starlette": "1.3.1",
+        "structlog": "25.5.0",
+        "sympy": "1.13.1",
+        "tenacity": "9.1.4",
+        "thinc": "8.3.13",
+        "threadpoolctl": "3.6.0",
+        "tokenizers": "0.22.2",
+        "torch": "2.6.0+cu124",
+        "tqdm": "4.67.3",
+        "transformers": "5.5.1",
+        "truststore": "0.10.4",
+        "typer": "0.24.1",
+        "typing-inspection": "0.4.2",
+        "typing_extensions": "4.15.0",
+        "tzdata": "2026.1",
+        "urllib3": "2.6.3",
+        "uuid_utils": "0.16.0",
+        "uvicorn": "0.47.0",
+        "wasabi": "1.1.3",
+        "watchfiles": "1.1.1",
+        "weasel": "1.0.0",
+        "websockets": "15.0.1",
+        "wrapt": "2.1.2",
+        "xlsxwriter": "3.2.9",
+        "xxhash": "3.7.0",
+        "zipp": "4.1.0",
+        "zstandard": "0.25.0"
+      }
+    },
+    "group": {
+      "arm": "seen",
+      "role": "control"
+    },
+    "shard": 0,
+    "started": "2026-12-07T20:21:11Z",
+    "ended": "2026-12-07T20:26:19Z",
+    "usage": [
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 2095,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 2002,
+        "output_tokens": 30,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "control_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 988,
+        "cached_input_tokens": 858,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 71,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 2895,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 166,
+        "rate_limit_waits": [
+          14.0,
+          5.0,
+          13.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 7568,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 170,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 2179,
+        "cached_input_tokens": 2002,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 86,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "control_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 1007,
+        "cached_input_tokens": 858,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 102,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 3312,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 2658,
+        "rate_limit_waits": [
+          7.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 7977,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 496,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 2413,
+        "cached_input_tokens": 2002,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 118,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "control_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 1133,
+        "cached_input_tokens": 858,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 84,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4243,
+        "cached_input_tokens": null,
+        "cache_write_input_tokens": null,
+        "output_tokens": 9595,
+        "rate_limit_waits": [
+          9.0,
+          9.0,
+          12.0,
+          21.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 9091,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 701,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 2801,
+        "cached_input_tokens": 2002,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 88,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "control_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 1225,
+        "cached_input_tokens": 858,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 130,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4192,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 2126,
+        "rate_limit_waits": [
+          8.0,
+          3.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 9616,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 567,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 3122,
+        "cached_input_tokens": 2002,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 55,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "control_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 1155,
+        "cached_input_tokens": 858,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 133,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 4840,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 2888,
+        "rate_limit_waits": [
+          18.0,
+          13.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 9750,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 559,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 3356,
+        "cached_input_tokens": 2002,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 75,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "control_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 1121,
+        "cached_input_tokens": 858,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 100,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 3470,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 383,
+        "rate_limit_waits": [
+          6.0,
+          3.0,
+          4.0,
+          22.0
+        ]
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 9938,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 189,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 3567,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 493,
+        "rate_limit_waits": []
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 10067,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 259,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "persona",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 3518,
+        "cached_input_tokens": 2002,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 50,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "control_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 1004,
+        "cached_input_tokens": 858,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 73,
+        "rate_limit_waits": null
+      },
+      {
+        "role": "narrator",
+        "model": "qwen/qwen3.8-27b",
+        "input_tokens": 3391,
+        "cached_input_tokens": 2048,
+        "cache_write_input_tokens": null,
+        "output_tokens": 379,
+        "rate_limit_waits": []
+      },
+      {
+        "role": "realisation_check",
+        "model": "claude-opus-5-5",
+        "input_tokens": 10338,
+        "cached_input_tokens": 7093,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 734,
+        "rate_limit_waits": null
+      }
+    ]
+  }
+}

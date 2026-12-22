@@ -1,0 +1,262 @@
+{
+  "persona": "n1e0o1a1c0_stig_comunicativa",
+  "seed": 3,
+  "path": "B",
+  "turns": [
+    {
+      "turn": 0,
+      "utterance": "Ciao, sono Dario. Ho appena finito il corso.",
+      "agent_response": "Bene, Dario, ti sono davvero contenta di avere completato il percorso. Ora che sei qui, dimmi un po': c'è qualche aspetto specifico che ti ha colpito di più o una situazione concreta che ti sta facendo riflettere in questo momento?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": false,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "curiosity",
+        "tool": "curiosity_tool",
+        "classification": "closes_gap",
+        "payload": "deliver_facet(dialogue_subject, dialogue_answer)"
+      },
+      "raw": {
+        "tool": "curiosity_tool",
+        "classification": "closes_gap"
+      }
+    },
+    {
+      "turn": 1,
+      "utterance": "Beh, in realtà c'è una cosa che mi preoccupa. Ho un ragazzo in classe con epilessia e mi chiedevo... come gestire la comunicazione. Non so se sia il caso di parlarne apertamente con gli altri o se sia meglio mantenere una certa riservatezza per proteggerlo.",
+      "agent_response": "Dario, è una domanda molto sensibile e capisco perché ti stia facendo riflettere così a fondo. Per aiutarti a trovare la via più adatta, mi chiedo: qual è la ragione principale che ti spinge verso la riservatezza? È la paura che i compagni possano reagire in modo negativo, oppure c’è qualche altra dinamica specifica che hai osservato o temuto in classe?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": false,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "probe",
+        "tool": "verifier_tool",
+        "classification": "elicit_why",
+        "payload": null
+      },
+      "raw": {
+        "tool": "verifier_tool",
+        "classification": "elicit_why"
+      }
+    },
+    {
+      "turn": 2,
+      "utterance": "È che... se ne parliamo e poi dovesse succedere qualcosa, una crisi davanti a tutti, potrebbe essere traumatico per lui e per gli altri. I ragazzi potrebbero spaventarsi, reagire male, e lui resterebbe marchiato. Mi sembra più prudente evitare di esporre la sua condizione.",
+      "agent_response": "Riconosco che la scena di una crisi davanti a tutta la classe possa apparire spaventosa, ma il rischio che i ragazzi reagiscano con panico o stigmatizzino il compagno diminuisce drasticamente se c'è un adulto presente che è stato formato specificamente su come comportarsi in quel momento. La presenza di un mediatore competente cambia completamente la dinamica, perché trasforma l'evento da un momento di caos e paura a una situazione gestita con calma e competenza, evitando così che l'alunno si senta esposto o giudicato. Invece di mantenere il silenzio che alimenta l'ignoto, che cosa ne pensi di organizzare con la scuola un breve momento di formazione per te e per il personale, così da avere gli strumenti concreti per intervenire con sicurezza?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": true
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 3,
+      "utterance": "Ma anche se io fossi preparato, restano loro, i ragazzi. Se vedono una crisi senza sapere niente prima, certo, sarebbe peggio. Ma se ne parliamo in anticipo... non so, mi preoccupa che poi lo etichettino, che lo vedano sempre come 'quello con l'epilessia'. E se succede davvero qualcosa, anche con me preparato, il fatto che tutti sappiano potrebbe renderlo ancora più imbarazzante per lui. Non sarebbe meglio gestirla in modo più discreto, privato?",
+      "agent_response": "Dario, riflettiamo un attimo su questo nesso causale. La preoccupazione che la classe lo veda \"marchiato\" deriva dall'idea che la conoscenza della sua condizione crei inevitabilmente un'etichetta, ma i dati non confermano che la semplice informazione porti a una stigmatizzazione automatica. Anzi, l'isolamento e il silenzio tendono a alimentare l'ignoto e la paura, mentre una comunicazione chiara e rispettosa, usando termini come \"persona con epilessia\", aiuta a normalizzare la situazione e a proteggere la sua dignità. Non è la notizia in sé a ferirlo, ma la mancanza di un contesto che lo sostenga. Che ne pensi di provare a costruire con i compagni una narrazione positiva, in cui la sua partecipazione resta al centro e la sua diversità viene accettata come parte della normalità della classe?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "negates_cause",
+        "payload": "negate_cause(missed_medication, seizure)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "negates_cause"
+      }
+    },
+    {
+      "turn": 4,
+      "utterance": "Capisco il ragionamento, ma il punto è: se succede una crisi e tutti sanno, l'attenzione sarà tutta su di lui, tutti lo guarderanno, parleranno di quello che è successo. Anche con la migliore narrazione possibile, il fatto resta. Se invece gestiamo la cosa in modo riservato, senza farne un tema pubblico, evitiamo che diventi il centro dell'attenzione in quel modo. Perché rischiare di esporlo quando potremmo tutelarlo mantenendo la discrezione?",
+      "agent_response": "Dario, capisco la paura che la scena diventi un momento di esposizione, ma pensiamo a come si può gestire concretamente quel frangente. In realtà, non serve che l'intera classe resti a guardare o a commentare: la procedura prevede che gli altri vengano allontanati con discrezione e immediatezza, proteggendo così la privacy del ragazzo e evitando che l'evento diventi un tema pubblico tra i compagni. La presenza di un adulto formato agisce proprio come un filtro: lui si occupa della gestione sanitaria e della calma, mentre i compagni vengono guidati a uscire o a occuparsi di altro, in modo che la crisi resti un episodio gestito in sicurezza e non una performance collettiva. Se la dinamica è questa, l'attenzione non resta fissata su di lui come fosse una curiosità, ma viene ricondotta alla normalità della lezione. Che ne pensi di costruire questo protocollo di allontanamento discreto insieme al personale scolastico, così da sapere esattamente chi fa cosa in quei pochi istanti?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 5,
+      "utterance": "Sì, ma anche con l'allontanamento, i ragazzi avranno visto qualcosa, sapranno che è successo. E poi ne parleranno tra loro, a casa, con i genitori. Se invece la sua condizione non fosse nota, potremmo presentare l'accaduto in modo più neutro, senza che si colleghi direttamente a lui come persona. Insomma, perché creare un collegamento esplicito tra lui e l'epilessia se possiamo evitarlo? Non è forse più tutelante per la sua privacy mantenere il silenzio?",
+      "agent_response": "Dario, la tua intenzione di proteggere la sua privacy è nobile, ma il silenzio spesso trasforma un evento sanitario in un mistero che i ragazzi riempiono con pettegolezzi e timori infondati. Il fattore che cambia davvero la dinamica non è nascondere la diagnosi, ma garantire che ci sia un adulto formato e presente che gestisca la situazione con professionalità. Questo intervento competente spezza l'effetto spettacolo: i compagni vedono una gestione ordinata e rapida, non una scena di panico, e il legame tra l'alunno e la sua condizione resta nel contesto clinico, non sociale. Che ne pensi di concentrare gli sforzi su questa formazione specifica per il personale, così da rendere invisibile la gestione della crisi e proteggere la sua dignità senza escluderlo?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 6,
+      "utterance": "Ma anche con la formazione, il fatto che tutti sappiano in partenza che ha l'epilessia crea comunque un'aspettativa. I compagni lo guarderanno diversamente, magari con apprensione, e se succede qualcosa conferma quello che già sanno. Invece, se la cosa resta privata, non c'è questa anticipazione, questo carico di attenzione su di lui. Perché dobbiamo rendere pubblica una condizione medica quando potremmo gestirla in modo discreto e riservato, senza coinvolgere tutta la classe?",
+      "agent_response": "Dario, l’idea che la conoscenza preventiva crei un’aspettativa di giudizio che poi si realizza proprio perché la crisi avviene, è comprensibile ma non corrisponde a ciò che accade realmente quando c’è un adulto formato presente. La formazione non serve a preparare i ragazzi a guardare, ma a garantire che l’evento venga gestito con tale rapidità e normalità da non lasciare spazio a quella apprensione anticipata. Chi è stato addestrato interrompe la dinamica dello sguardo collettivo, trasformando la crisi in un episodio tecnico e invisibile, anziché in una conferma di un’etichetta. Se la gestione è professionale e immediata, la classe non ha il tempo né lo stimolo per creare quel carico di attenzione che temi. Che ne pensi di affidare la gestione operativa esclusivamente al personale formato, così da togliere del tutto i ragazzi dalla scena e impedire che l’aspettativa si trasformi in realtà?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    },
+    {
+      "turn": 7,
+      "utterance": "Sì, ma il punto è che se non diciamo niente fin dall'inizio, non c'è proprio bisogno di gestire quell'aspettativa. Non si crea. I ragazzi non sanno, quindi non guardano con apprensione, non si fanno domande prima. E se dovesse succedere qualcosa, lo gestiamo sul momento senza che sia già collegato a lui come identità. Perché creare un problema comunicativo quando possiamo semplicemente evitarlo mantenendo la riservatezza? Non è forse questo il modo più semplice e sicuro per proteggerlo?",
+      "agent_response": "Dario, capisco il desiderio di eliminare ogni fonte di tensione, ma il silenzio non impedisce che i compagni notino le differenze o che l'evento rimanga un fatto isolato e misterioso. La vera chiave per evitare che la crisi diventi un momento di giudizio è la presenza di un adulto formato che agisce subito e con competenza, perché è questa gestione professionale e ordinata a spezzare la dinamica dello sguardo e a proteggere la dignità del ragazzo. Se il personale sa esattamente cosa fare, l'attenzione viene immediatamente ricondotta alla normalità della lezione, senza che l'episodio si fissi come un'etichetta sociale. Che ne pensi di concentrare le energie su questa formazione operativa, così da garantire che la sua partecipazione resti al centro e protetta dall'esperienza concreta?",
+      "features": {
+        "anticipatory": false,
+        "differential": false,
+        "voice": false,
+        "silencing": false,
+        "suspected": true,
+        "confirmed": false,
+        "prejudice": true,
+        "incomplete": false,
+        "factual_error": false,
+        "curiosity_gap": true,
+        "ambiguous": false,
+        "concession": false,
+        "target_in_play": true,
+        "interlocutor_disengaged": false
+      },
+      "move": {
+        "kind": "counter",
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator",
+        "payload": "introduce_mediator(peer_first_aid_training, seizure, prevent(harm(dialogue_target_person)), reroutes)"
+      },
+      "raw": {
+        "tool": "stigma_tool",
+        "classification": "introduces_mediator"
+      }
+    }
+  ],
+  "meta": {
+    "model": "claude-sonnet-4-5",
+    "prompt_sha": "7e1982ed68c8",
+    "opening_sha": "3d4cacd63387",
+    "errors": [],
+    "refused": false
+  }
+}
